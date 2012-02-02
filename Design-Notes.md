@@ -1,12 +1,8 @@
 ## General overview
 The intention to is allow clients to connect to a wide range of exchanges offering trade opportunities. This is not limited to Bitcoin, although the first exchange happens to use the BTC currency.
 
-## Terms of reference
-* MH denotes a "must have" requirement without which the library is useless.
-* CH denotes a "could have" requirement without which the library is limited, but still workable for the majority of clients.
-* Milestone denotes a collection of requirements that make up a release candidate.
-* Data Transfer Object (DTO) for carrying state through the system
-* Data Access Object (DAO) wraps DTOs to communicate with remote data 
+## High level overview of architecture
+There are 2 main approaches: fully self-contained, or extensible. Existing APIs addressing similar problems (such as JDBC for relational databases) prefer the extensible approach. This implies that XChange will provide a collection of interfaces that an upstream provider will implement for their exchange. Clearly, XChange will initially create basic versions of these providers, but eventually it is hoped that exchange owners will contribute them.
 
 ## High level overview of components
 ### Session 
@@ -28,6 +24,3 @@ Probably defined internally as a Map<String,String> for field and resource with 
 Treat as immutable.
 Could consider providing an Enum for standard key lookup.
 
-## Milestone 1 (v0.0.1)
-* MH Support for Session against MtGox Bitcoin exchange 
-* MH Support for Service for price list (requires request Message and response Message support)
