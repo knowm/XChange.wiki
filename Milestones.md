@@ -1,4 +1,4 @@
-Developers should refer to the Design Notes page for implementation details.
+Developers should refer to the [Design Notes](https://github.com/timmolter/XChange/wiki/Design-Notes) page for implementation details.
 
 ## Terms of reference
 * MH denotes a "must have" requirement without which the library is useless.
