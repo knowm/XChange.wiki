@@ -2,11 +2,11 @@
 The intention to is allow clients to connect to a wide range of exchanges offering trade opportunities. This is not limited to Bitcoin, although the first exchange happens to use the BTC currency.
 
 ## Terms of reference
-MH denotes a "must have" requirement without which the library is useless.
-CH denotes a "could have" requirement without which the library is limited, but still workable for the majority of clients.
-Milestone denotes a collection of requirements that make up a release candidate.
-Data Transfer Object (DTO) for carrying state through the system
-Data Access Object (DAO) wraps DTOs to communicate with remote data 
+* MH denotes a "must have" requirement without which the library is useless.
+* CH denotes a "could have" requirement without which the library is limited, but still workable for the majority of clients.
+* Milestone denotes a collection of requirements that make up a release candidate.
+* Data Transfer Object (DTO) for carrying state through the system
+* Data Access Object (DAO) wraps DTOs to communicate with remote data 
 
 ## High level overview of components
 ### Session 
