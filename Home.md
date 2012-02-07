@@ -5,8 +5,8 @@ that everyone can benefit from improvements in one central location.
 In short, we invite pull requests.
 
 ## Team
-[Tim Molter](https://github.com/timmolter) Lead developer
-[Gary Rowe](https://github.com/gary-rowe) Contributing developer
+* [Tim Molter](https://github.com/timmolter) Lead developer
+* [Gary Rowe](https://github.com/gary-rowe) Contributing developer
 
 ## Where next?
 Why not clone the repo and get some data out of an exchange? [See here for Java build instructions](https://github.com/timmolter/XChange/wiki/Java-Build-Instructions)
