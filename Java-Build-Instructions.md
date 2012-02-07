@@ -10,33 +10,33 @@ If you want to include XChange in your projects, you will need to reference one 
 Maven repositories. These are listed in the parent pom.xml. Typically you would reference the
 XChange artifacts as follows:
 
-> <!-- XChange core API -->
-> <dependency>
->   <groupId>com.xeiam.xchange</groupId>
->   <artifactId>xchange</artifactId>
->   <version>0.0.1-SNAPSHOT</version>
-> </dependency>
-> <!-- XChange MtGox Exchange support -->
-> <dependency>
->   <groupId>com.xeiam.xchange</groupId>
->   <artifactId>xchange-mtgox</artifactId>
->   <version>0.0.1-SNAPSHOT</version>
-> </dependency>
+    <!-- XChange core API -->
+    <dependency>
+      <groupId>com.xeiam.xchange</groupId>
+      <artifactId>xchange</artifactId>
+      <version>0.0.1-SNAPSHOT</version>
+    </dependency>
+    <!-- XChange MtGox Exchange support -->
+    <dependency>
+      <groupId>com.xeiam.xchange</groupId>
+      <artifactId>xchange-mtgox</artifactId>
+      <version>0.0.1-SNAPSHOT</version>
+    </dependency>
 
 The XChange Java artifacts are currently hosted in the BitCoinJ Nexus repository here:
 
-> <repositories>
->    <repository>
->      <id>xchange-release</id>
->      <releases/>
->      <url>http://nexus.bitcoinj.org/content/repositories/releases</url>
->    </repository>
->    <repository>
->      <id>xchange-snapshot</id>
->      <snapshots/>
->      <url>http://nexus.bitcoinj.org/content/repositories/snapshots</url>
->    </repository>
->  </repositories>
+    <repositories>
+      <repository>
+        <id>xchange-release</id>
+        <releases/>
+        <url>http://nexus.bitcoinj.org/content/repositories/releases</url>
+      </repository>
+      <repository>
+        <id>xchange-snapshot</id>
+        <snapshots/>
+        <url>http://nexus.bitcoinj.org/content/repositories/snapshots</url>
+      </repository>
+    </repositories>
 
 ## Taking it for a test drive
 
