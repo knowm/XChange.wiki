@@ -1,7 +1,7 @@
 XChange Java is built with Maven 3.0.3+ (although earlier versions may work) as a reactor project.
 To build everything you need, simply enter
 
-> mvn clean package
+    mvn clean package
 
 at the command line.
 
