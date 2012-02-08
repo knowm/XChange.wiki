@@ -22,6 +22,12 @@ XChange artifacts as follows:
       <artifactId>xchange-mtgox</artifactId>
       <version>0.0.1-SNAPSHOT</version>
     </dependency>
+    <!-- XChange Intersango Exchange support -->
+    <dependency>
+      <groupId>com.xeiam.xchange</groupId>
+      <artifactId>xchange-intersango</artifactId>
+      <version>0.0.1-SNAPSHOT</version>
+    </dependency>
 
 The XChange Java artifacts are currently hosted in the BitCoinJ Nexus repository here:
 
