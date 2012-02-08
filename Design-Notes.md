@@ -7,9 +7,7 @@ The intention to is allow clients to connect to a wide range of exchanges offeri
 Two approaches were considered: fully self-contained, or extensible. Existing APIs addressing similar problems (such as JDBC for relational databases) demonstrated that the extensible approach is the better choice. This implied that XChange should provide a collection of interfaces that someone will need to implement for their exchange. Clearly, XChange will initially create early versions of these providers, but eventually it is hoped that exchange owners themselves will contribute them. **This is actively encouraged**.
 
 ## Considering WADL
-To assist in the creation of the underlying exchange provider implementations, XChange could provide a WADL document for each exchange. This could then be used as the basis for creating a fresh RESTful client by a language-specific application. Thus, XChange can use it to create exchange providers in Java, whereas another project targeting a different language (such as PHP or Ruby) can use it to generate their own clients. 
-
-At present, this approach is not well supported and may be sidelined since WADL is not commonly used among the known exchanges. Also, not all exchanges rely on REST for their interface - many use a hybrid REST/SOAP web service approach or even the FIX protocol. 
+Our initial thoughts were to provide WADL documents to assist in the creation of the underlying exchange provider implementations. However, repsonses to [this question on StackExchange](http://programmers.stackexchange.com/q/133145/7167), indicated that it was probably a non-starter.
 
 ## Considering FIX
 Another method for interacting with exchanges is the widely-used FIX protocol. This is a text-field based protocol that operates over HTTP and is rather complex to implement and work with. The role of XChange is to simplify access to the main operations of an exchange and so XChange offers it's own abstractions, but does support FIX under the covers.
