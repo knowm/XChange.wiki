@@ -8,5 +8,8 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * Data Access Object (DAO) wraps DTOs to communicate with remote data 
 
 ## Milestone 1 (v0.0.1)
-* MH Support for Session against MtGox Bitcoin exchange 
-* MH Support for Service for price list (requires request Message and response Message support)
+* MH Support for Exchange against MtGox Bitcoin exchange (implies support for ExchangeSpecification)
+* MH Support for MarketDataService (blocking) for MtGox market data
+* MH Support for TradingService (blocking) for managing trade orders securely with MtGox (buy, sell, cancel etc)
+* MH Support for FundingService (blocking) for managing fund transfers securely with MtGox (limited deposit, full withdrawal)
+* CH Support for StreamingMarketDataService for MtGox market data (implies support for streaming infrastructure, Message etc)
