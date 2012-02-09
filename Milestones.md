@@ -10,6 +10,6 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 ## Milestone 1 (v0.0.1)
 * MH Support for Exchange against MtGox Bitcoin exchange (implies support for ExchangeSpecification)
 * MH Support for MarketDataService (blocking) for MtGox market data
-* MH Support for TradingService (blocking) for managing trade orders securely with MtGox (buy, sell, cancel etc)
-* MH Support for FundingService (blocking) for managing fund transfers securely with MtGox (limited deposit, full withdrawal)
+* CH Support for TradingService (blocking) for managing trade orders securely with MtGox (buy, sell, cancel etc)
+* CH Support for FundingService (blocking) for managing fund transfers securely with MtGox (limited deposit, full withdrawal)
 * CH Support for StreamingMarketDataService for MtGox market data (implies support for streaming infrastructure, Message etc)
