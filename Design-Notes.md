@@ -6,12 +6,6 @@ The intention to is allow clients to connect to a wide range of exchanges offeri
 ## High level overview of architecture
 Two approaches were considered: fully self-contained, or extensible. Existing APIs addressing similar problems (such as JDBC for relational databases) demonstrated that the extensible approach is the better choice. This implied that XChange should provide a collection of interfaces that someone will need to implement for their exchange. Clearly, XChange will initially create early versions of these providers, but eventually it is hoped that exchange owners themselves will contribute them. **This is actively encouraged**.
 
-## Considering WADL
-Our initial thoughts were to provide WADL documents to assist in the creation of the underlying exchange provider implementations. However, repsonses to [this question on StackExchange](http://programmers.stackexchange.com/q/133145/7167), indicated that it was probably a non-starter.
-
-## Considering FIX
-Another method for interacting with exchanges is the widely-used FIX protocol. This is a text-field based protocol that operates over HTTP and is rather complex to implement and work with. The role of XChange is to simplify access to the main operations of an exchange and so XChange offers it's own abstractions, but does support FIX under the covers.
-
 ## High level overview of components
 The following are the main components that developers will interact with, typically in the order presented below.
 
