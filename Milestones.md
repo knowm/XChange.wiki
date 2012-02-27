@@ -16,5 +16,5 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * CH Support for FundingService (blocking) for managing fund transfers securely with MtGox (limited deposit, full withdrawal)
 
 ## Milestone 3 (v1.2.0)
-* CH Support for StreamingMarketDataService for MtGox market data (implies support for streaming infrastructure, Message etc)
+* MH Support for StreamingMarketDataService for MtGox market data (implies support for streaming infrastructure, Message etc)
 * CH Support for managing multiple exchanges to arbitrage best buy/sell prices for merchants/traders
