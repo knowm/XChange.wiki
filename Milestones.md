@@ -7,10 +7,14 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * Data Transfer Object (DTO) for carrying state through the system
 * Data Access Object (DAO) wraps DTOs to communicate with remote data 
 
-## Milestone 1 (v0.0.1)
+## Milestone 1 (v1.0.0)
 * MH Support for Exchange against MtGox Bitcoin exchange (implies support for ExchangeSpecification)
 * MH Support for MarketDataService (blocking) for MtGox market data
-* CH Support for TradingService (blocking) for managing trade orders securely with MtGox (buy, sell, cancel etc)
+
+## Milestone 2 (v1.1.0)
+* MH Support for TradingService (blocking) for managing trade orders securely with MtGox (buy, sell, cancel etc)
 * CH Support for FundingService (blocking) for managing fund transfers securely with MtGox (limited deposit, full withdrawal)
+
+## Milestone 3 (v1.2.0)
 * CH Support for StreamingMarketDataService for MtGox market data (implies support for streaming infrastructure, Message etc)
 * CH Support for managing multiple exchanges to arbitrage best buy/sell prices for merchants/traders
