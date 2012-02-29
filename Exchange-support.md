@@ -12,10 +12,10 @@ X | No support due to exchange limitations
 Exchange | Type | Basic market data | Streaming market data | Trading | Fund transfer 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Mt Gox](https://mtgox.com) | Bitcoin | Y | P (2) | P (1) | P (1)  
-[Intersango](https://intersango.com) | Bitcoin | Y | N | N | N  
-[Imcex](https://imcex.com) | Bitcoin | Y | N | N | N  
+[Intersango](https://intersango.com) | Bitcoin | N | N | N | N  
+[Imcex](https://imcex.com) | Bitcoin | N | N | N | N  
 
 ## Brokers
 Exchange | Type | Basic market data | Streaming market data | Trading | Fund transfer 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Interactive Brokers](https://interactivebrokers.com) | Stocks • Options • Futures • Forex • Bonds | Y | Y  | Y | Y  
+[Interactive Brokers](https://interactivebrokers.com) | Stocks • Options • Futures • Forex • Bonds | N | N  | N | N  
