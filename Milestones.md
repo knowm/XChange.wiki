@@ -4,17 +4,20 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH denotes a "must have" requirement without which the library is useless.
 * CH denotes a "could have" requirement without which the library is limited, but still workable for the majority of clients.
 * Milestone denotes a collection of requirements that make up a release candidate.
-* Data Transfer Object (DTO) for carrying state through the system
-* Data Access Object (DAO) wraps DTOs to communicate with remote data 
 
-## Milestone 1 (v1.0.0)
-* MH Support for Exchange against MtGox Bitcoin exchange (implies support for ExchangeSpecification)
-* MH Support for MarketDataService (blocking) for MtGox market data
+## Milestone 1 (v1.0.0) (released May 23, 2012)
+* MH Core API
+* MH Polling API
+* MH Support for MtGox Bitcoin Exchange (public) polling market data (ticker, depth, trades, etc.)
+* MH Support for MtGox Bitcoin Exchange (private) polling trade data (account info, market order, limit order, cancel order open orders, etc.)
 
-## Milestone 2 (v1.1.0)
-* MH Support for TradingService (blocking) for managing trade orders securely with MtGox (buy, sell, cancel etc)
-* CH Support for FundingService (blocking) for managing fund transfers securely with MtGox (limited deposit, full withdrawal)
+## Milestone 2 (v2.0.0)
+* MH Streaming API
+* MH Support for MtGox Bitcoin Exchange (public) streaming market (ticker, depth, trades, etc.)
+* MH Support for MtGox Bitcoin Exchange (private) streaming  trade data (account info, market order, limit order, cancel order open orders, etc.)
+* CH Support for Intersango Bitcoin Exchange (public) polling/streaming market data (ticker, depth, trades, etc.)
+* CH Support for Intersango Bitcoin Exchange (private) polling/streaming trade data (account info, market order, limit order, cancel order open orders, etc.)
 
-## Milestone 3 (v1.2.0)
-* MH Support for StreamingMarketDataService for MtGox market data (implies support for streaming infrastructure, Message etc)
-* CH Support for managing multiple exchanges to arbitrage best buy/sell prices for merchants/traders
+## Milestone 2 (v3.0.0)
+* MH Support for Interactive Brokers Bitcoin Exchange (public/private) polling/streaming market 
+* ???
