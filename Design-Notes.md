@@ -18,14 +18,20 @@ Is responsible for creating Exchange implementations based on details provided i
 ### Exchange 
 The main point of interaction. Consuming applications will use this to access the various services supported by the exchange by calling one of the supporting getters.
 
-## Under development...
-What follows is still a work in progress so expect it to change 
-
 ### ExchangeService
 The entry point to an exchange service (e.g. listing market prices against a particular symbol etc). could be synchronous (blocking) or asynchronous (non-blocking) depending on the requirement.
 
 ### Message
-The DTO for encoding a message to and from the exchange. 
-Probably defined internally as a Map<String,String> for field and resource with appropriate getEntryAsXXX() methods to support different expected internal representations (e.g. JSON, double, text, etc).
-Treat as immutable.
-Could consider providing an Enum for standard key lookup, but this may be limiting.
+Standard DTOs for encoding a message to and from the exchange. Treated as immutable.
+
+## Under development...
+What follows is still a work in progress so expect it to change 
+
+### Streaming
+Currently working on streaming market and trade data.
+
+### Exchanges
+Planning on adding support for Intersango and Interactive Brokers Exchanges
+
+## Where next?
+[See here for a list of completed and planned milestones](https://github.com/timmolter/XChange/wiki/Milestones)
