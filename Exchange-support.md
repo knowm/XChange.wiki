@@ -9,13 +9,12 @@ N | No support in place or planned (could be technical difficulty or workload)
 X | No support due to exchange limitations
 
 ## Exchanges
-Exchange | Type | Basic market data | Streaming market data | Trading | Fund transfer 
+Exchange | Type | Polling market data | Streaming market data | Trading | Fund transfer 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Mt Gox](https://mtgox.com) | Bitcoin | Y | P (2) | P (1) | P (1)  
-[Intersango](https://intersango.com) | Bitcoin | N | N | N | N  
-[Imcex](https://imcex.com) | Bitcoin | N | N | N | N  
+[Mt Gox](https://mtgox.com) | Bitcoin | Y | P (2) | Y | N  
+[Intersango](https://intersango.com) | Bitcoin | P (2) | P (2) | P (2) | N  
 
 ## Brokers
-Exchange | Type | Basic market data | Streaming market data | Trading | Fund transfer 
+Exchange | Type | Polling market data | Streaming market data | Trading | Fund transfer 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Interactive Brokers](https://interactivebrokers.com) | Stocks • Options • Futures • Forex • Bonds | N | N  | N | N  
+[Interactive Brokers](https://interactivebrokers.com) | Stocks • Options • Futures • Forex • Bonds | P(3) | P(3) | P(3) | N  
