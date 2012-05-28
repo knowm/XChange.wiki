@@ -22,6 +22,12 @@ XChange artifacts as follows:
       <artifactId>xchange-mtgox</artifactId>
       <version>1.0.0</version>
     </dependency>
+    <!-- XChange MtGox Exchange support -->
+    <dependency>
+      <groupId>com.xeiam.xchange</groupId>
+      <artifactId>xchange-examples</artifactId>
+      <version>1.0.0</version>
+    </dependency>
 
 The XChange Java artifacts are currently hosted in the BitCoinJ Nexus repository here:
 
@@ -40,7 +46,7 @@ The XChange Java artifacts are currently hosted in the BitCoinJ Nexus repository
 
 ## Taking it for a test drive
 
-Once you've cloned XChange, the first step to getting it to do something useful is to visit the xchange-mtgox module. Look for src/test/java/MtGoxDemo.java and run up main(). You'll see how XChange connects to the public MtGox market data API and obtains the latest prices. The key points to notice are how the Exchange is referenced and how each Exchange offers a collection of ExchangeServices. These services are the key to getting your data into and out of the exchange.
+Once you've cloned XChange, the first step to getting it to do something useful is to visit the xchange-mtgox module. Look for src/test/java/com.xeiam.xchange.examples.mtgox.v1.polling.TickerDemo.java and run up main(). You'll see how XChange connects to the public MtGox market data API and obtains the latest prices. The key points to notice are how the Exchange is referenced and how each Exchange offers a collection of ExchangeServices. These services are the key to getting your data into and out of the exchange.
 
 ## How does it all fit together?
 Why not take a look at the [design notes](https://github.com/timmolter/XChange/wiki/Design-Notes). 
