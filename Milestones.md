@@ -5,7 +5,7 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * CH denotes a "could have" requirement without which the library is limited, but still workable for the majority of clients.
 * Milestone denotes a collection of requirements that make up a release candidate.
 
-## Milestone 1 (v1.0.0) (released May 23, 2012)
+## Milestone 1 (v1.0.1) (released May 28, 2012)
 * MH Core API
 * MH Polling API
 * MH Support for MtGox Bitcoin Exchange (public) polling market data (ticker, depth, trades, etc.)
