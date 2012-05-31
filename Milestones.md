@@ -11,13 +11,13 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH Support for MtGox Bitcoin Exchange (public) polling market data (ticker, depth, trades, etc.)
 * MH Support for MtGox Bitcoin Exchange (private) polling trade data (account info, market order, limit order, cancel order open orders, etc.)
 
-## Milestone 2 (v2.0.0)
+## Milestone 2 (v1.1.0)
 * MH Streaming API
 * MH Support for MtGox Bitcoin Exchange (public) streaming market (ticker, depth, trades, etc.)
 * MH Support for MtGox Bitcoin Exchange (private) streaming  trade data (account info, market order, limit order, cancel order open orders, etc.)
 * CH Support for Intersango Bitcoin Exchange (public) polling/streaming market data (ticker, depth, trades, etc.)
 * CH Support for Intersango Bitcoin Exchange (private) polling/streaming trade data (account info, market order, limit order, cancel order open orders, etc.)
 
-## Milestone 2 (v3.0.0)
+## Milestone 2 (v1.2.0)
 * MH Support for Interactive Brokers Bitcoin Exchange (public/private) polling/streaming market 
 * ???
