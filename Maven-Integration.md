@@ -29,18 +29,18 @@ XChange artifacts as follows:
       <version>1.0.1</version>
     </dependency>
 
-The XChange Java artifacts are currently hosted in the BitCoinJ Nexus repository here:
+The XChange Java artifacts are currently hosted in the Xeiam Nexus repository here:
 
     <repositories>
       <repository>
         <id>xchange-release</id>
         <releases/>
-        <url>http://nexus.bitcoinj.org/content/repositories/releases</url>
+        <url>http://nexus.xeiam.com/content/repositories/releases</url>
       </repository>
       <repository>
         <id>xchange-snapshot</id>
         <snapshots/>
-        <url>http://nexus.bitcoinj.org/content/repositories/snapshots</url>
+        <url>http://nexus.xeiam.com/content/repositories/snapshots</url>
       </repository>
     </repositories>
 
