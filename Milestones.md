@@ -11,7 +11,7 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH Support for MtGox Bitcoin Exchange (public) polling market data (ticker, depth, trades, etc.)
 * MH Support for MtGox Bitcoin Exchange (private) polling trade data (account info, market order, limit order, cancel order open orders, etc.)
 
-## Milestone 2 (v1.1.0) (released August 26, 2012)
+## Milestone 3 (v1.1.0) (released August 26, 2012)
 * MH Streaming API
 * MH Support for MtGox Bitcoin Exchange (public) streaming market (ticker)
 
