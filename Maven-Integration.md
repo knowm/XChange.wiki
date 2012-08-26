@@ -14,19 +14,19 @@ XChange artifacts as follows:
     <dependency>
       <groupId>com.xeiam.xchange</groupId>
       <artifactId>xchange</artifactId>
-      <version>1.0.1</version>
+      <version>1.1.0</version>
     </dependency>
     <!-- XChange MtGox Exchange support -->
     <dependency>
       <groupId>com.xeiam.xchange</groupId>
       <artifactId>xchange-mtgox</artifactId>
-      <version>1.0.1</version>
+      <version>1.1.0</version>
     </dependency>
-    <!-- XChange MtGox Exchange support -->
+    <!-- XChange Example Code -->
     <dependency>
       <groupId>com.xeiam.xchange</groupId>
       <artifactId>xchange-examples</artifactId>
-      <version>1.0.1</version>
+      <version>1.1.0</version>
     </dependency>
 
 The XChange Java artifacts are currently hosted in the Xeiam Nexus repository here:
