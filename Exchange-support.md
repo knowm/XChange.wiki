@@ -11,7 +11,7 @@ X | No support due to exchange limitations
 ## Exchanges
 Exchange | Type | Polling market data | Streaming market data | Trading | Fund transfer 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Mt Gox](https://mtgox.com) | Bitcoin | Y | P (2) | Y | N  
+[Mt Gox](https://mtgox.com) | Bitcoin | Y | Y | Y | N  
 [Intersango](https://intersango.com) | Bitcoin | P (2) | P (2) | P (2) | N  
 
 ## Brokers
