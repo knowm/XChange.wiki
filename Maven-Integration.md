@@ -25,6 +25,11 @@ XChange artifacts as follows:
       <artifactId>xchange-cavirtex</artifactId>
       <version>1.0.0</version>
     </dependency>
+    <dependency>
+      <groupId>com.xeiam.xchange</groupId>
+      <artifactId>xchange-examples</artifactId>
+      <version>1.2.0</version>
+    </dependency>
 
 The XChange Java artifacts are currently hosted in the Xeiam Nexus repository here:
 
