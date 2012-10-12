@@ -9,5 +9,9 @@ In short, we invite pull requests.
 * [Gary Rowe](https://github.com/gary-rowe) Contributing developer
 * [Veken0m](https://github.com/veken0m/bitcoinium) Contributor
 
+## Projects Depending on XChange
+* [Multibit](https://github.com/jim618/multibit)
+* [Bitcoinium](https://github.com/veken0m/bitcoinium)
+
 ## Where next?
 Why not clone the repo and get some data out of an exchange? [See here for Java build instructions](https://github.com/timmolter/XChange/wiki/Maven-Integration)
