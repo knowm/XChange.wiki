@@ -7,6 +7,7 @@ In short, we invite pull requests.
 ## Team
 * [Tim Molter](https://github.com/timmolter) Lead developer
 * [Gary Rowe](https://github.com/gary-rowe) Contributing developer
+* [Veken0m](https://github.com/veken0m/bitcoinium) Contributor
 
 ## Where next?
 Why not clone the repo and get some data out of an exchange? [See here for Java build instructions](https://github.com/timmolter/XChange/wiki/Maven-Integration)
