@@ -12,7 +12,7 @@ X | No support due to exchange limitations
 Exchange | Type | Polling market data | Streaming market data | Trading | Fund transfer 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Mt Gox](https://mtgox.com) | Bitcoin | Y | Y | Y | N  
-[Ca Virtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N | N  
+[Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N | N  
 [Intersango](https://intersango.com) | Bitcoin | P (?) | P (?) | P (?) | N  
 
 ## Brokers
