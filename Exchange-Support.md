@@ -11,14 +11,14 @@ X | No support due to exchange limitations
 ## Exchanges
 Exchange | Type | Polling market data | Streaming market data | Trading | Fund transfer 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Mt Gox](https://mtgox.com) | Bitcoin | Y | Y | Y | P(N)  
+[Mt Gox](https://mtgox.com) | Bitcoin | Y | Y | Y | P(4)  
 [Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N | N  
 
 
 ## Data Providers
 Provider | Type | Polling market data | Streaming market data | Trading | Fund transfer 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Open Exchange Rates](http://openexchangerates.org/) | Exchange Rates | P(?) | N | N | N
+[Open Exchange Rates](http://openexchangerates.org/) | Exchange Rates | P(4) | N | N | N
 
 ## Brokers
 Broker | Type | Polling market data | Streaming market data | Trading | Fund transfer 
