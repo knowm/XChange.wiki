@@ -11,11 +11,16 @@ X | No support due to exchange limitations
 ## Exchanges
 Exchange | Type | Polling market data | Streaming market data | Trading | Fund transfer 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Mt Gox](https://mtgox.com) | Bitcoin | Y | Y | Y | N  
+[Mt Gox](https://mtgox.com) | Bitcoin | Y | Y | Y | P(N)  
 [Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N | N  
-[Intersango](https://intersango.com) | Bitcoin | P (?) | P (?) | P (?) | N  
+
+
+## Data Providers
+Provider | Type | Polling market data | Streaming market data | Trading | Fund transfer 
+------------- | ------------- | ------------- | ------------- | ------------- | -------------   
+[Open Exchange Rates](http://openexchangerates.org/) | Exchange Rates | P(?) | N | N | N
 
 ## Brokers
-Exchange | Type | Polling market data | Streaming market data | Trading | Fund transfer 
+Broker | Type | Polling market data | Streaming market data | Trading | Fund transfer 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Interactive Brokers](https://interactivebrokers.com) | Stocks • Options • Futures • Forex • Bonds | P(?) | P(?) | P(?) | N  
