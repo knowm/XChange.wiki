@@ -8,7 +8,7 @@ In short, we invite pull requests.
 * [Tim Molter](https://github.com/timmolter) Lead developer
 * [Gary Rowe](https://github.com/gary-rowe) Contributing developer
 * [Veken0m](https://github.com/veken0m/bitcoinium) Contributor
-* [phedny](https://github.com/phedny)
+* [phedny](https://github.com/phedny) Contributor
 
 ## Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
