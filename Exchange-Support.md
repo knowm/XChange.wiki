@@ -13,7 +13,7 @@ Exchange | Type | Polling market data | Streaming market data | Trading | Fund t
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Mt Gox](https://mtgox.com) | Bitcoin | Y | Y | Y | P(4)  
 [Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N | N  
-[BTC-E](https://btc-e.com/) | Bitcoin | coming in release 1.3.0 | N | N | N  
+[BTC-E](https://btc-e.com/) | Bitcoin | P(4) | N | N | N  
 
 
 ## Data Providers
