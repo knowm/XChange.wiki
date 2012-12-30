@@ -20,6 +20,7 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 
 ## Milestone 4 (v1.3.0)
 * MH Support for Open Exchange Rates
+* MH Support for BTC-E Exchange
 * CH Support for MtGox Bitcoin Exchange (private) funds transfer
 * CH Support for MtGox Bitcoin Exchange (public) streaming market (depth, trades, etc.)
 * CH Support for MtGox Bitcoin Exchange (private) streaming  rade data (account info, market order, limit order, cancel order open orders, etc.)
