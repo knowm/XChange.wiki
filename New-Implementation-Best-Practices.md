@@ -17,3 +17,9 @@ Create JUnit tests to verify that the file-->Object works.
 
 # Step 6
 Then you make your adapter to take the provider-specific DTO and convert it into an XChange DTO. And unit test that too (see MtGoxAdapterTest.java)!
+
+# Step 7
+Put in all together in an exchange service class, such as MtGoxPollingMarketDataService.java.
+
+# Step 8
+In the module "xchange-examples", add example classes to demo the new exchange API capabilities.
