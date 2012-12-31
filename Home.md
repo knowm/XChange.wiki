@@ -10,7 +10,7 @@ In short, we invite pull requests.
 * [Veken0m](https://github.com/veken0m/bitcoinium) Contributor
 * [phedny](https://github.com/phedny) Contributor
 
-## Projects Depending on XChange
+## Known Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
 * [Bitcoinium](https://github.com/veken0m/bitcoinium)
 
