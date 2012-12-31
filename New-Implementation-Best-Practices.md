@@ -23,3 +23,6 @@ Put in all together in an exchange service class, such as MtGoxPollingMarketData
 
 # Step 8
 In the module "xchange-examples", add example classes to demo the new exchange API capabilities.
+
+# Step 9
+Submit a pull request against the **develop** branch.
