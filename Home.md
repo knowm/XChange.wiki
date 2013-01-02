@@ -9,6 +9,7 @@ In short, we invite pull requests.
 * [Gary Rowe](https://github.com/gary-rowe) Contributing developer
 * [Veken0m](https://github.com/veken0m/bitcoinium) Contributor
 * [phedny](https://github.com/phedny) Contributor
+* [mmazi](https://github.com/mmazi) Contributor
 
 ## Known Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
