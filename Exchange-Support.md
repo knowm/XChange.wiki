@@ -15,12 +15,13 @@ Exchange | Type | Polling market data | Streaming market data | Trading | Fund t
 [Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N | N  
 [BTC-E](https://btc-e.com/) | Bitcoin | P(4) | N | N | N  
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | P(4) | N | N | N  
-
+[CampBX](https://campbx.com/) | Bitcoin | P(4) | N | N | N  
 
 ## Data Providers
 Provider | Type | Polling market data | Streaming market data | Trading | Fund transfer 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Open Exchange Rates](http://openexchangerates.org/) | Exchange Rates | P(4) | N | N | N
+[Bitcoin Charts](http://bitcoincharts.com/) | Exchange Rates | P(4) | N | N | N
 
 ## Brokers
 Broker | Type | Polling market data | Streaming market data | Trading | Fund transfer 
