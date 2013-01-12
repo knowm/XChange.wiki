@@ -19,4 +19,4 @@ XChange is library providing a simple and consistent API for interacting with a 
 * [Bitcoinium](https://github.com/veken0m/bitcoinium)
 
 # What's Next?
-Now go ahead and [study some examples](http://xeiam.com/xchange_examplecode.jsp), [download the thing](http://xeiam.com/xchange_changelog.jsp) and [provide feedback](https://github.com/timmolter/XChange/issues).
+Now go ahead and check out the [supported exchanges and data providers](https://github.com/timmolter/XChange/wiki/Exchange-Support).
