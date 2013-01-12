@@ -31,5 +31,5 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 ## Milestone 5 (v1.4.0)
 * CH Support for MtGox Bitcoin Exchange (public) streaming market (depth, trades, etc.)
 * CH Support for MtGox Bitcoin Exchange (private) streaming trade data (account info, market order, limit order, cancel order open orders, etc.)
-* CH Support for Interactive Brokers Bitcoin Exchange (public/private) polling/streaming market 
+* CH Support for Interactive Brokers (public/private) polling/streaming market 
 * ???
