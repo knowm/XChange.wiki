@@ -1,28 +1,28 @@
 If you'd like to add a new exchange, broker, or market data provider to XChange, you've come to the right page. Here we outline the steps for creating a new implementation from the ground up. It's actually not too hard and there are already lots of examples to copy and paste from as you go.
 
-# Step 1
+## Step 1
 Familiarize yourself with the data provider's API. What data is provided? What API to they have? In which format is the data returned? Do you need a login or key? Are there limitations on how often you can query the data? Create a file called api-specification.txt and take some notes.
 
-# Step 2
+## Step 2
 Create a new Maven module for the data provider. Update the pom.xml file using existing pom.xml files as a template.
 
-# Step 3
+## Step 3
 Get actual data and store it in a file in the project under test/resources. For example, see example-ticker-data.json. You can use http://jsonformatter.curiousconcept.com/#jsonformatter to format it nice.
 
-# Step 4
+## Step 4
 For each data file, create a corresponding Java object (DTO) that will contain all the data in the file. You can use http://jsongen.byingtondesign.com/ to speed up the process. Oh and make it immutable (see MtGoxTicker.java).
 
-# Step 5
+## Step 5
 Create JUnit tests to verify that the file-->Object works.
 
-# Step 6
+## Step 6
 Then you make your adapter to take the provider-specific DTO and convert it into an XChange DTO. And unit test that too (see MtGoxAdapterTest.java)!
 
-# Step 7
+## Step 7
 Put in all together in an exchange service class, such as MtGoxPollingMarketDataService.java.
 
-# Step 8
+## Step 8
 In the module "xchange-examples", add example classes to demo the new exchange API capabilities.
 
-# Step 9
+## Step 9
 Submit a pull request against the **develop** branch.
