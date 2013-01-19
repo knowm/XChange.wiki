@@ -31,8 +31,7 @@ Broker | Type | Polling market data | Streaming market data | Trading | Fund tra
 ## Potential Candidates
 
 ### VirWox  
-They have an API: https://www.virwox.com/developers.php  
-The JAX-RS framework in XChange doesn't currently support JSON-serialized parameters that are required to access this API (but it can be hand-coded of course). It's not too much work to add this though.  
+API documentation: https://www.virwox.com/developers.php
 
 ### btcde, btc24, btcchina  
 these don't seem to provide any kind of REST api.  
