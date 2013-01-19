@@ -38,9 +38,9 @@ The JAX-RS framework in XChange doesn't currently support JSON-serialized parame
 these don't seem to provide any kind of REST api.  
 
 ### Bitcoin central  
-https://bitcoin-central.net/s/api?locale=en -- looks like a nice and rich REST API. Requires HTTP Basic authentication which is now supported in our REST framework. Also requires json-encoded http post body for most api calls, which we don't support yet.
+https://bitcoin-central.net/s/api?locale=en -- looks like a nice and rich REST API. Requires HTTP Basic authentication and json-encoded http request bodies which are both now supported in our REST framework. 
 
-This seems like a good candidate for next exchange to be implemented. Account info (ballance, deposit address) is already implemented. 
+This is partially implemented (balance, deposit address, place order, list orders (partially), cancel order). Finishing it should be straightforward.
 
 ### bitfloor  
 https://bitfloor.com/docs/api (REST + streaming)  
