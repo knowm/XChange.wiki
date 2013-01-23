@@ -16,6 +16,7 @@ Exchange | Type | Polling Market Data | Streaming Market Data | Trading | Accoun
 [BTC-E](https://btc-e.com/) | Bitcoin | Y | N | Y | Y  
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | N | Y | Y  
 [CampBX](https://campbx.com/) | Bitcoin | Y | N | N | N  
+[Bitcoin Central](https://bitcoin-central.net/) | Bitcoin | P(5) | N | N | N  
 
 ## Data Providers
 Provider | Type | Polling market data | Streaming market data | Trading | Fund transfer 
