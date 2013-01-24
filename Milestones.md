@@ -18,7 +18,7 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 ## Milestone 3 (v1.2.0) (released October 11, 2012)
 * MH Support for Canadian Virtual Exchange (public) polling market data (ticker, depth, trades)
 
-## Milestone 4 (v1.3.0)
+## Milestone 4 (v1.3.0) (released January 16, 2013)
 * MH Support for Open Exchange Rates
 * MH Support for BTC-E Exchange
 * MH Support for MtGox funds transfer
