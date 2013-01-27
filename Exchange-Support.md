@@ -9,25 +9,25 @@ N | No support in place or planned (could be technical difficulty or workload)
 X | No support due to exchange limitations
 
 ## Exchanges
-Exchange | Type | Polling Market Data | Streaming Market Data | Trading | Account 
+Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Mt Gox](https://mtgox.com) | Bitcoin | Y | Y | Y | Y  
-[Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N | N  
-[BTC-E](https://btc-e.com/) | Bitcoin | Y | N | Y | Y  
-[Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | N | Y | Y  
-[CampBX](https://campbx.com/) | Bitcoin | Y | N | N | N  
-[Bitcoin Central](https://bitcoin-central.net/) | Bitcoin | P(5) | N | N | N  
+[Mt Gox](https://mtgox.com) | Bitcoin | Y(Y)  | Y(N) | Y(N)  
+[Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y(N)  N(N) | N(N)  
+[BTC-E](https://btc-e.com/) | Bitcoin | Y(N) | Y(N) | Y(N)  
+[Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y(N) | Y(N) | Y(N)  
+[CampBX](https://campbx.com/) | Bitcoin | Y(N) | N(N) | N(N)  
+[Bitcoin Central](https://bitcoin-central.net/) | Bitcoin | P(5)(N) | P(5)(N) | P(5)(N)   
 
 ## Data Providers
-Provider | Type | Polling market data | Streaming market data | Trading | Fund transfer 
+Provider | Type | Market Data (Streaming) | Trading (Streaming)  | Fund transfer (Streaming)  
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Open Exchange Rates](http://openexchangerates.org/) | Fiat Exchange Rates | Y | N | N | N
-[Bitcoin Charts](http://bitcoincharts.com/) | Bitcoin Exchange Rates | Y | N | N | N
+[Open Exchange Rates](http://openexchangerates.org/) | Fiat Exchange Rates | Y(N) | N(N) | N(N)
+[Bitcoin Charts](http://bitcoincharts.com/) | Bitcoin Exchange Rates | Y(N) | N(N) | N(N)
 
 ## Brokers
-Broker | Type | Polling market data | Streaming market data | Trading | Fund transfer 
+Broker | Type | Polling market data | Trading | Fund transfer 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Interactive Brokers](https://interactivebrokers.com) | Stocks • Options • Futures • Forex • Bonds | P(?) | P(?) | P(?) | N  
+[Interactive Brokers](https://interactivebrokers.com) | Stocks • Options • Futures • Forex • Bonds | P(?) | P(?) | N  
 
 ## Potential Candidates
 
