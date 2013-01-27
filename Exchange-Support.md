@@ -12,17 +12,17 @@ X | No support due to exchange limitations
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Mt Gox](https://mtgox.com) | Bitcoin | Y(Y)  | Y(N) | Y(N)  
-[Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y(N) | N(N) | N(N)  
+[Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y(N) | N | N  
 [BTC-E](https://btc-e.com/) | Bitcoin | Y(N) | Y(N) | Y(N)  
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y(N) | Y(N) | Y(N)  
-[CampBX](https://campbx.com/) | Bitcoin | Y(N) | N(N) | N(N)  
+[CampBX](https://campbx.com/) | Bitcoin | Y(N) | N | N  
 [Bitcoin Central](https://bitcoin-central.net/) | Bitcoin | P(5)(N) | P(5)(N) | P(5)(N)   
 
 ## Data Providers
 Provider | Type | Market Data (Streaming) | Trading (Streaming)  | Fund transfer (Streaming)  
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Open Exchange Rates](http://openexchangerates.org/) | Fiat Exchange Rates | Y(N) | N(N) | N(N)
-[Bitcoin Charts](http://bitcoincharts.com/) | Bitcoin Exchange Rates | Y(N) | N(N) | N(N)
+[Open Exchange Rates](http://openexchangerates.org/) | Fiat Exchange Rates | Y(N) | N | N
+[Bitcoin Charts](http://bitcoincharts.com/) | Bitcoin Exchange Rates | Y(N) | N | N
 
 ## Brokers
 Broker | Type | Polling market data | Trading | Fund transfer 
