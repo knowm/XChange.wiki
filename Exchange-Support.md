@@ -12,7 +12,7 @@ X | No support due to exchange limitations
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Mt Gox](https://mtgox.com) | Bitcoin | Y(Y)  | Y(N) | Y(N)  
-[Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y(N)  N(N) | N(N)  
+[Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y(N) | N(N) | N(N)  
 [BTC-E](https://btc-e.com/) | Bitcoin | Y(N) | Y(N) | Y(N)  
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y(N) | Y(N) | Y(N)  
 [CampBX](https://campbx.com/) | Bitcoin | Y(N) | N(N) | N(N)  
