@@ -1,6 +1,6 @@
 If you'd like to add a new exchange, broker, or market data provider to XChange, you've come to the right page. Here we outline the steps for creating a new implementation from the ground up. It's actually not too hard and there are already lots of examples to copy and paste from as you go.
 
-#Please develop on the on the **develop** branch!
+#Please fork and develop on the on the "develop" branch!
 
 ## Step 1
 Familiarize yourself with the data provider's API. What data is provided? What API to they have? In which format is the data returned? Do you need a login or key? Are there limitations on how often you can query the data? Create a file called api-specification.txt and take some notes.
