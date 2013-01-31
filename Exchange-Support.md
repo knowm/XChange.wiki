@@ -28,6 +28,7 @@ Provider | Type | Market Data (Streaming) | Trading (Streaming)  | Fund transfer
 Broker | Type | Polling market data | Trading | Fund transfer 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Interactive Brokers](https://interactivebrokers.com) | Stocks • Options • Futures • Forex • Bonds | P(?) | P(?) | N  
+[Bloomberg](http://www.openbloomberg.com/open-api/) | Stocks • Options • Futures • Forex • Bonds | P(?) | P(?) | N  
 
 ## Potential Candidates
 
