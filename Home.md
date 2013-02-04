@@ -15,6 +15,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [Veken0m](https://github.com/veken0m/bitcoinium) Contributor
 * [phedny](https://github.com/phedny) Contributor
 * [mmazi](https://github.com/mmazi) Contributor
+* [Skipster555](https://github.com/Skipster555) Contributor
 
 ## Known Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
