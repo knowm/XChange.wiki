@@ -53,3 +53,6 @@ Seems straightforward to implement at first glance.
 ### Kapiton (SEK, Sweden)  
 https://kapiton.se/api  
 REST. Seems very straightforward to implement.  
+
+### Bitcurex
+https://bitcurex.com/reading-room/API
