@@ -56,3 +56,6 @@ REST. Seems very straightforward to implement.
 
 ### Bitcurex
 https://bitcurex.com/reading-room/API
+
+### Bitme
+http://bitme.github.com/rest/
