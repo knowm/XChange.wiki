@@ -15,8 +15,9 @@ Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Strea
 [Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y(N) | N | N  
 [BTC-E](https://btc-e.com/) | Bitcoin | Y(N) | Y(N) | Y(N)  
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y(N) | Y(N) | Y(N)  
-[CampBX](https://campbx.com/) | Bitcoin | Y(N) | N | N  
+[CampBX](https://campbx.com/) | Bitcoin | Y(N) | P(6)(N) | P(6)(N)  
 [Bitcoin Central](https://bitcoin-central.net/) | Bitcoin | P(6)(N) | P(6)(N) | P(6)(N)   
+[Bitfloor](https://bitfloor.com/) | Bitcoin | P(6)(N) | P(6)(N) | P(6)(N)   
 
 ## Data Providers
 Provider | Type | Market Data (Streaming) | Trading (Streaming)  | Fund transfer (Streaming)  
