@@ -8,16 +8,29 @@ P (N) | Planned for milestone N (see [milestones](https://github.com/timmolter/X
 N | No support in place or planned (could be technical difficulty or workload)
 X | No support due to exchange limitations
 
-## Exchanges
+## Exchanges Polling API
+Exchange | Type | Market Data | Trading  | Account
+------------- | ------------- | ------------- | ------------- | ------------- | -------------   
+[Mt Gox](https://mtgox.com) | Bitcoin | Y  | Y | Y  
+[Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N  
+[BTC-E](https://btc-e.com/) | Bitcoin | Y | Y | Y 
+[Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
+[CampBX](https://campbx.com/) | Bitcoin | Y | P(6) | P(6)  
+[Bitcoin Central](https://bitcoin-central.net/) | Bitcoin | P(6) | P(6) | P(6)   
+[Bitfloor](https://bitfloor.com/) | Bitcoin | P(6) | P(6) | P(6)   
+[Bitcoin-24](https://bitcoin-24.com/) | Bitcoin | P(6) | N | N   
+
+## Exchanges Streaming API
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Mt Gox](https://mtgox.com) | Bitcoin | Y(Y)  | Y(N) | Y(N)  
-[Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y(N) | N | N  
-[BTC-E](https://btc-e.com/) | Bitcoin | Y(N) | Y(N) | Y(N)  
-[Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y(N) | Y(N) | Y(N)  
-[CampBX](https://campbx.com/) | Bitcoin | Y(N) | P(6)(N) | P(6)(N)  
-[Bitcoin Central](https://bitcoin-central.net/) | Bitcoin | P(6)(N) | P(6)(N) | P(6)(N)   
-[Bitfloor](https://bitfloor.com/) | Bitcoin | P(6)(N) | P(6)(N) | P(6)(N)   
+[Mt Gox](https://mtgox.com) | Bitcoin | Y  | N | N  
+[Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | N | N | N  
+[BTC-E](https://btc-e.com/) | Bitcoin | N | N | N  
+[Bitstamp](https://www.bitstamp.net/) | Bitcoin | N | N | N 
+[CampBX](https://campbx.com/) | Bitcoin | Y | N | N  
+[Bitcoin Central](https://bitcoin-central.net/) | Bitcoin | N | N | N   
+[Bitfloor](https://bitfloor.com/) | Bitcoin | N | N | N   
+[Bitcoin-24](https://bitcoin-24.com/) | Bitcoin | N | N | N   
 
 ## Data Providers
 Provider | Type | Market Data (Streaming) | Trading (Streaming)  | Fund transfer (Streaming)  
