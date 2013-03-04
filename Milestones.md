@@ -32,8 +32,10 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH Bug Fixes
 
 ## Milestone 6 (v1.5.0)
+* MH Support for CampBX Exchange Streaming Trading and Account Data
 * MH Support for Bitcoin Central Exchange
 * MH Support for Bitfloor Exchange
+* MH Support for Bitcoin-24 Exchange
 * CH Support for MtGox Bitcoin Exchange (public) streaming market (depth, trades, etc.)
 * CH Support for MtGox Bitcoin Exchange (private) streaming trade data (account info, market order, limit order, cancel order open orders, etc.)
 * CH Support for Interactive Brokers (public/private) polling/streaming market 
