@@ -15,10 +15,10 @@ Exchange | Type | Market Data | Trading  | Account
 [Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N  
 [BTC-E](https://btc-e.com/) | Bitcoin | Y | Y | Y 
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
-[CampBX](https://campbx.com/) | Bitcoin | Y | P(6) | P(6)  
-[Bitcoin Central](https://bitcoin-central.net/) | Bitcoin | P(6) | P(6) | P(6)   
-[Bitfloor](https://bitfloor.com/) | Bitcoin | P(6) | P(6) | P(6)   
-[Bitcoin-24](https://bitcoin-24.com/) | Bitcoin | P(6) | N | N   
+[CampBX](https://campbx.com/) | Bitcoin | Y | Y | Y  
+[Bitcoin Central](https://bitcoin-central.net/) | Bitcoin | Y | Y | Y   
+[Bitfloor](https://bitfloor.com/) | Bitcoin | Y | Y | Y   
+[Bitcoin-24](https://bitcoin-24.com/) | Bitcoin | Y | N | N   
 
 ## Exchanges Streaming API
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
