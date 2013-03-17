@@ -46,6 +46,9 @@ Broker | Type | Polling market data | Trading | Fund transfer
 
 ## Potential Candidates
 
+### ICBIT
+Streaming API available: https://icbit.se/api
+
 ### VirWox  
 API documentation: https://www.virwox.com/developers.php
 
