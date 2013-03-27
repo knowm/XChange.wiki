@@ -62,11 +62,6 @@ API documentation: https://www.virwox.com/developers.php
 ### btcde, btcchina  
 these don't seem to provide any kind of REST api.  
 
-### Bitcoin central  
-https://bitcoin-central.net/s/api?locale=en -- looks like a nice and rich REST API. Requires HTTP Basic authentication and json-encoded http request bodies which are both now supported in our REST framework. 
-
-This is partially implemented (balance, deposit address, place order, list orders (partially), cancel order). Finishing it should be straightforward.
-
 ### bitfloor  
 https://bitfloor.com/docs/api (REST + streaming)  
 
