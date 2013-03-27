@@ -44,7 +44,14 @@ Broker | Type | Polling market data | Trading | Fund transfer
 [Interactive Brokers](https://interactivebrokers.com) | Stocks • Options • Futures • Forex • Bonds | P(?) | P(?) | N  
 [Bloomberg](http://www.openbloomberg.com/open-api/) | Stocks • Options • Futures • Forex • Bonds | P(?) | P(?) | N  
 
+
 ## Potential Candidates
+
+### Bitcoin-24
+
+Public data (ticker, order book, trades) is already implemented. Use API seems to exist too:
+https://github.com/paule76/btc24-php/blob/master/Btc24.php
+There seems to be no documentation though.
 
 ### ICBIT
 Streaming API available: https://icbit.se/api
@@ -52,7 +59,7 @@ Streaming API available: https://icbit.se/api
 ### VirWox  
 API documentation: https://www.virwox.com/developers.php
 
-### btcde, btc24, btcchina  
+### btcde, btcchina  
 these don't seem to provide any kind of REST api.  
 
 ### Bitcoin central  
