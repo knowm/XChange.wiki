@@ -23,7 +23,7 @@ Exchange | Type | Market Data | Trading  | Account
 ## Exchanges Streaming API
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Mt Gox](https://mtgox.com) | Bitcoin | Y  | N | N  
+[Mt Gox](https://mtgox.com) | Bitcoin | N(Broken socket.io API)  | N | N  
 [Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | N | N | N  
 [BTC-E](https://btc-e.com/) | Bitcoin | N | N | N  
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | N | N | N 
