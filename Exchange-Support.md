@@ -27,7 +27,7 @@ Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Strea
 [Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | N | N | N  
 [BTC-E](https://btc-e.com/) | Bitcoin | N | N | N  
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | N | N | N 
-[CampBX](https://campbx.com/) | Bitcoin | Y | N | N  
+[CampBX](https://campbx.com/) | Bitcoin | N | N | N  
 [Bitcoin Central](https://bitcoin-central.net/) | Bitcoin | N | N | N   
 [Bitfloor](https://bitfloor.com/) | Bitcoin | N | N | N   
 [Bitcoin-24](https://bitcoin-24.com/) | Bitcoin | N | N | N   
