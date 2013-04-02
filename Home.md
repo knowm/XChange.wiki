@@ -2,6 +2,7 @@
 XChange is a library providing a simple and consistent API for interacting with a diverse set of financial security exchanges, including support for Bitcoin. We invite pull requests.
 
 [[MtGoxFullDepth.png]]
+[Code for the above chart](https://github.com/timmolter/XChange/blob/develop/xchange-examples/src/main/java/com/xeiam/xchange/examples/charts/MtGoxOrderBookChartDemo.java)
 
 ## Wiki Pages
 * [Exchange Support](https://github.com/timmolter/XChange/wiki/Exchange-Support)  
