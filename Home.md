@@ -21,6 +21,8 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [vapapav](https://github.com/vapapav) Contributor
 * [vulicevic](https://github.com/vulicevic) Contributor
 * [Macarse](https://github.com/Macarse) Contributor
+* [jenskaufmann](https://github.com/jenskaufmann) Contributor
+* [drdozer](https://github.com/drdozer) Contributor
 
 ## Known Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
