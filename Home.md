@@ -23,6 +23,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [Macarse](https://github.com/Macarse) Contributor
 * [jenskaufmann](https://github.com/jenskaufmann) Contributor
 * [drdozer](https://github.com/drdozer) Contributor
+* [tom-muhm](https://github.com/tom-muhm) Contributor
 
 ## Known Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
