@@ -16,21 +16,15 @@ Exchange | Type | Market Data | Trading  | Account
 [BTC-E](https://btc-e.com/) | Bitcoin | Y | Y | Y 
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
 [CampBX](https://campbx.com/) | Bitcoin | Y | Y | Y  
-[Bitcoin Central](https://bitcoin-central.net/) | Bitcoin | Y | Y | Y   
-[Bitfloor](https://bitfloor.com/) | Bitcoin | Y | Y | Y   
-[Bitcoin-24](https://bitcoin-24.com/) | Bitcoin | Y | N | N   
 
 ## Exchanges Streaming API
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Mt Gox](https://mtgox.com) | Bitcoin | N(Broken socket.io API)  | N | N  
+[Mt Gox](https://mtgox.com) | Bitcoin | P(8)  | P(8) | P(8)  
 [Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | N | N | N  
 [BTC-E](https://btc-e.com/) | Bitcoin | N | N | N  
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | N | N | N 
 [CampBX](https://campbx.com/) | Bitcoin | N | N | N  
-[Bitcoin Central](https://bitcoin-central.net/) | Bitcoin | N | N | N   
-[Bitfloor](https://bitfloor.com/) | Bitcoin | N | N | N   
-[Bitcoin-24](https://bitcoin-24.com/) | Bitcoin | N | N | N   
 
 ## Data Providers
 Provider | Type | Market Data (Streaming) | Trading (Streaming)  | Fund transfer (Streaming)  
@@ -43,7 +37,6 @@ Broker | Type | Polling market data | Trading | Fund transfer
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Interactive Brokers](https://interactivebrokers.com) | Stocks • Options • Futures • Forex • Bonds | P(?) | P(?) | N  
 [Bloomberg](http://www.openbloomberg.com/open-api/) | Stocks • Options • Futures • Forex • Bonds | P(?) | P(?) | N  
-
 
 ## Potential Candidates
 
