@@ -21,10 +21,10 @@ Exchange | Type | Market Data | Trading  | Account
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Mt Gox](https://mtgox.com) | Bitcoin | P(8)  | P(8) | P(8)  
-[Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | N | N | N  
-[BTC-E](https://btc-e.com/) | Bitcoin | N | N | N  
-[Bitstamp](https://www.bitstamp.net/) | Bitcoin | N | N | N 
-[CampBX](https://campbx.com/) | Bitcoin | N | N | N  
+[Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | X | X | X  
+[BTC-E](https://btc-e.com/) | Bitcoin | X | X | X  
+[Bitstamp](https://www.bitstamp.net/) | Bitcoin | X | X | X 
+[CampBX](https://campbx.com/) | Bitcoin | X | X | X  
 
 ## Data Providers
 Provider | Type | Market Data (Streaming) | Trading (Streaming)  | Fund transfer (Streaming)  
