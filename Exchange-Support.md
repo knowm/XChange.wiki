@@ -8,7 +8,7 @@ P (N) | Planned for milestone N (see [milestones](https://github.com/timmolter/X
 N | No support in place or planned (could be technical difficulty or workload)
 X | No support due to exchange limitations
 
-## Exchanges Polling API
+## Exchanges (Polling API)
 Exchange | Type | Market Data | Trading  | Account
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Mt Gox](https://mtgox.com) | Bitcoin | Y  | Y | Y  
@@ -17,10 +17,10 @@ Exchange | Type | Market Data | Trading  | Account
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
 [CampBX](https://campbx.com/) | Bitcoin | Y | Y | Y  
 
-## Exchanges Streaming API
+## Exchanges (Streaming API)
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Mt Gox](https://mtgox.com) | Bitcoin | P(8)  | P(8) | P(8)  
+[Mt Gox](https://mtgox.com) | Bitcoin | Y  | Y | Y  
 [Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | X | X | X  
 [BTC-E](https://btc-e.com/) | Bitcoin | X | X | X  
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | X | X | X 
@@ -40,12 +40,6 @@ Broker | Type | Polling market data | Trading | Fund transfer
 
 ## Potential Candidates
 
-### Bitcoin-24
-
-Public data (ticker, order book, trades) is already implemented. Use API seems to exist too:
-https://github.com/paule76/btc24-php/blob/master/Btc24.php
-There seems to be no documentation though.
-
 ### ICBIT
 Streaming API available: https://icbit.se/api
 
@@ -54,9 +48,6 @@ API documentation: https://www.virwox.com/developers.php
 
 ### btcde, btcchina  
 these don't seem to provide any kind of REST api.  
-
-### bitfloor  
-https://bitfloor.com/docs/api (REST + streaming)  
 
 ### Intersango  
 https://intersango.com/api.php -- REST + streaming  
