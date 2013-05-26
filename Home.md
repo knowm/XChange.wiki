@@ -3,7 +3,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 
 [[MtGoxFullDepth.png]]
 
-[Code for the above chart](https://github.com/timmolter/XChange/blob/develop/xchange-examples/src/main/java/com/xeiam/xchange/examples/charts/MtGoxOrderBookChartDemo.java)
+[Code for the above chart](https://github.com/timmolter/XChange/blob/develop/xchange-examples/src/main/java/com/xeiam/xchange/examples/mtgox/v2/service/marketdata/polling/MtGoxOrderBookChartDemo.java)
 
 ## Wiki Pages
 * [Exchange Support](https://github.com/timmolter/XChange/wiki/Exchange-Support)  
