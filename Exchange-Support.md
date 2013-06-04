@@ -40,14 +40,19 @@ Broker | Type | Polling market data | Trading | Fund transfer
 
 ## Potential Candidates
 
-### ICBIT
-Streaming API available: https://icbit.se/api
+### btcchina  
+They don't seem to provide any API.
+
+### bitcoin.de
+They don't seem to provide any kind of REST api. Since they don't hold traders' funds and fiat payments must be done via international bank transfers, they are probably a less interesting trading platform.
+
+There is a forum discussion [here](https://forum.bitcoin.de/technik-entwicklung-sicherheit/447-api.html) (in German).
+
+### Bitcurex
+https://eur.bitcurex.com/reading-room/API
 
 ### VirWox  
 API documentation: https://www.virwox.com/developers.php
-
-### btcde, btcchina  
-these don't seem to provide any kind of REST api.  
 
 ### Intersango  
 https://intersango.com/api.php -- REST + streaming  
@@ -57,8 +62,8 @@ Seems straightforward to implement at first glance.
 https://kapiton.se/api  
 REST. Seems very straightforward to implement.  
 
-### Bitcurex
-https://bitcurex.com/reading-room/API
-
 ### Bitme
-http://bitme.github.com/rest/
+http://bitme.github.com/rest/ (outdated link?)
+
+### ICBIT
+Streaming API available: https://icbit.se/api
