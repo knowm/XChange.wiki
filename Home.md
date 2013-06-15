@@ -31,6 +31,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [Multibit](https://github.com/jim618/multibit)
 * [Bitcoinium](https://github.com/veken0m/bitcoinium)
 * [bitcoinium.com](http://bitcoinium.com/)
+* [biTrader](https://play.google.com/store/apps/details?id=ar.com.indiesoftware.bitrader)
 
 ## What's Next?
 Now go ahead and check out the [supported exchanges and data providers](https://github.com/timmolter/XChange/wiki/Exchange-Support).
