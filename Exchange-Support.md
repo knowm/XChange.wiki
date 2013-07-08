@@ -62,8 +62,8 @@ Seems straightforward to implement at first glance.
 https://kapiton.se/api  
 REST. Seems very straightforward to implement.  
 
-### Bitme
-http://bitme.github.com/rest/ (outdated link?)
+### BitBox
+http://inbitbox.github.io/rest/
 
 ### ICBIT
 Streaming API available: https://icbit.se/api
