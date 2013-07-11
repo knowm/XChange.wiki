@@ -44,6 +44,5 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH Support for MtGox Bitcoin Exchange (public) streaming market data (ticker, depth, trades, etc.)
 * MH Support for MtGox Bitcoin Exchange (private) streaming trade data (account info, market order, limit order, cancel order open orders, etc.)
 
-## Milestone 8 (v1.8.0)
-* CH Support for Interactive Brokers (public/private) polling/streaming market 
-* ???
+## Milestone 8 (v1.8.0)  (released July 11, 2013)
+* Mainly bugfixes and cleanup. See [changelog](http://xeiam.com/xchange_changelog.jsp).
