@@ -13,9 +13,12 @@ Exchange | Type | Market Data | Trading  | Account
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Mt Gox](https://mtgox.com) | Bitcoin | Y  | Y | Y  
 [Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N  
-[BTC-E](https://btc-e.com/) | Bitcoin | Y | Y | Y 
+[BTC-E](https://btc-e.com/) | Bitcoin | Y | P(9) | N 
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
 [CampBX](https://campbx.com/) | Bitcoin | Y | Y | Y  
+[Bitcurex](https://eur.bitcurex.com/) | Bitcoin | P(9) | N | N  
+[BTCChina](https://btcchina.com/) | Bitcoin | P(9) | P(9) | P(9)  
+
 
 ## Exchanges (Streaming API)
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
@@ -25,12 +28,15 @@ Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Strea
 [BTC-E](https://btc-e.com/) | Bitcoin | X | X | X  
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | X | X | X 
 [CampBX](https://campbx.com/) | Bitcoin | X | X | X  
+[Bitcurex](https://eur.bitcurex.com/) | Bitcoin | X | X | X  
+[BTCChina](https://btcchina.com/) | Bitcoin | X | X | X  
 
 ## Data Providers
 Provider | Type | Market Data (Streaming) | Trading (Streaming)  | Fund transfer (Streaming)  
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Open Exchange Rates](http://openexchangerates.org/) | Fiat Exchange Rates | Y(N) | N | N
-[Bitcoin Charts](http://bitcoincharts.com/) | Bitcoin Exchange Rates | Y(N) | N | N
+[Open Exchange Rates](http://openexchangerates.org/) | Fiat Exchange Rates | Y(N) | N/A | N/A
+[Bitcoin Charts](http://bitcoincharts.com/) | Bitcoin Exchange Rates | Y(N) | N/A | N/A
+[Blockchain](http://blockchain.info/) | Bitcoin BlockChain Info | N/A | N/A | N/A
 
 ## Brokers
 Broker | Type | Polling market data | Trading | Fund transfer 
@@ -40,16 +46,10 @@ Broker | Type | Polling market data | Trading | Fund transfer
 
 ## Potential Candidates
 
-### btcchina  
-They don't seem to provide any API.
-
 ### bitcoin.de
 They don't seem to provide any kind of REST api. Since they don't hold traders' funds and fiat payments must be done via international bank transfers, they are probably a less interesting trading platform.
 
 There is a forum discussion [here](https://forum.bitcoin.de/technik-entwicklung-sicherheit/447-api.html) (in German).
-
-### Bitcurex
-https://eur.bitcurex.com/reading-room/API
 
 ### VirWox  
 API documentation: https://www.virwox.com/developers.php
