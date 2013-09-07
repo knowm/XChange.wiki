@@ -47,7 +47,7 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 ## Milestone 8 (v1.8.0)  (released July 11, 2013)
 * Mainly bugfixes and cleanup. See [changelog](http://xeiam.com/xchange_changelog.jsp).
 
-## Milestone 8 (v1.9.0) 
+## Milestone 9 (v1.9.0) 
 * MH Bitstamp and BTC-E TradeHistory
 * MH BTC-China public MarketData API, private Trade and Account API
 * MH BitCurex public MarketData API
