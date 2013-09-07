@@ -28,6 +28,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [bolobox](https://github.com/bolobox) Contributor
 * [deveth0](https://github.com/deveth0) Contributor
 * [omnibrain](https://github.com/omnibrain) Contributor
+* [david-yam](https://github.com/david-yam) Contributor
 
 ## Known Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
