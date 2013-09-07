@@ -51,4 +51,4 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH Bitstamp and BTC-E TradeHistory
 * MH BTC-China public MarketData API, private Trade and Account API
 * MH BitCurex public MarketData API
-* Blockchain.info API
+* MH Blockchain.info API
