@@ -1,5 +1,7 @@
 If you'd like to add a new exchange, broker, or market data provider to XChange, you've come to the right page. Here we outline the steps for creating a new implementation from the ground up. It's actually not too hard and there are already lots of examples to copy and paste from as you go.
 
+**Note**: If you're using Eclipse, please import our code formatter [here](https://github.com/timmolter/XChange/blob/develop/etc/Xeiam%20Formatter%202013.05.17.xml).
+
 #Please fork and develop on the "develop" branch!
 
 ## Step 1
