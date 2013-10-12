@@ -49,6 +49,7 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 
 ## Milestone 9 (v1.9.0) 
 * MH Bitstamp and BTC-E TradeHistory
+* BTC-E Trade and Account API
 * MH BTC-China public MarketData API, private Trade and Account API
 * MH Kraken public MarketData API, private Trade and Account API
 * MH BitCurex public MarketData API
