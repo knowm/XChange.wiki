@@ -1,8 +1,8 @@
 Developers should refer to the [Design Notes](https://github.com/timmolter/XChange/wiki/Design-Notes) page for implementation details.
 
 ## Terms of reference
-* MH denotes a "must have" requirement without which the library is useless.
-* CH denotes a "could have" requirement without which the library is limited, but still workable for the majority of clients.
+* MH denotes a "must have" or planned requirement.
+* CH denotes a "could have" requirement that is "nice to have".
 * Milestone denotes a collection of requirements that make up a release candidate.
 
 ## Milestone 1 (v1.0.1) (released May 28, 2012)
