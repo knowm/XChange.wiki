@@ -13,12 +13,12 @@ Exchange | Type | Market Data | Trading  | Account
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Mt Gox](https://mtgox.com) | Bitcoin | Y  | Y | Y  
 [Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N  
-[BTC-E](https://btc-e.com/) | Bitcoin | Y | P(9) | P(9) 
+[BTC-E](https://btc-e.com/) | Bitcoin | Y | Y | Y 
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
 [CampBX](https://campbx.com/) | Bitcoin | Y | Y | Y  
-[Bitcurex](https://eur.bitcurex.com/) | Bitcoin | P(9) | N | N  
-[BTCChina](https://btcchina.com/) | Bitcoin | P(9) | P(9) | P(9)  
-[Kraken](https://www.kraken.com/) | Bitcoin | P(9) | P(9) | P(9)  
+[Bitcurex](https://eur.bitcurex.com/) | Bitcoin | Y | N | N  
+[BTCChina](https://btcchina.com/) | Bitcoin | Y | Y | Y  
+[Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y  
 
 ## Exchanges (Streaming API)
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
@@ -30,7 +30,7 @@ Provider | Type | Implemented?
 ------------- | ------------- | ------------- 
 [Open Exchange Rates](http://openexchangerates.org/) | Fiat Exchange Rates | Y 
 [Bitcoin Charts](http://bitcoincharts.com/) | Bitcoin Exchange Rates | Y 
-[Blockchain](http://blockchain.info/) | Bitcoin BlockChain Info | P(9) 
+[Blockchain](http://blockchain.info/) | Bitcoin BlockChain Info | Y 
 
 ## Brokers
 Broker | Type | Polling market data | Trading | Fund transfer 
