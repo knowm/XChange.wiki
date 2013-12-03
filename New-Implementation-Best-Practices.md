@@ -13,6 +13,15 @@ Create a new Maven module for the data provider. Update the pom.xml file using e
 ## Step 3
 Get actual data and store it in a file in the project under test/resources. For example, see example-ticker-data.json. You can use http://jsonformatter.curiousconcept.com/#jsonformatter to format it nice.
 
+To get the raw JSON returned from an API endpoint through XChange you first need a `logback.xml` file on your classpath. You can find an example `logback.xml` file in the `xchange-examples` module here: <https://github.com/timmolter/XChange/blob/develop/xchange-examples/src/main/resources/logback.xml>. Make sure the following line is UNCOMMENTED:
+
+    <logger name="si.mazi.rescu" level="TRACE" />
+
+You will then find the returned raw JSON logged to the console on the line beginning like this:
+
+    si.mazi.rescu.HttpTemplate - Response body: 
+
+
 ## Step 4
 For each data file, create a corresponding Java object (DTO) that will contain all the data in the file. You can use http://jsongen.byingtondesign.com/ to speed up the process. Oh and make it immutable (see MtGoxTicker.java).
 
