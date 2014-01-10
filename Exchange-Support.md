@@ -19,6 +19,7 @@ Exchange | Type | Market Data | Trading  | Account
 [Bitcurex](https://eur.bitcurex.com/) | Bitcoin | Y | N | N  
 [BTCChina](https://btcchina.com/) | Bitcoin | Y | Y | Y  
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y  
+[Bitfinex](https://bitfinex.com.com/) | Bitcoin | P(10) | P(10) | P(10)   
 
 ## Exchanges (Streaming API)
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
@@ -31,6 +32,8 @@ Provider | Type | Implemented?
 [Open Exchange Rates](http://openexchangerates.org/) | Fiat Exchange Rates | Y 
 [Bitcoin Charts](http://bitcoincharts.com/) | Bitcoin Exchange Rates | Y 
 [Blockchain](http://blockchain.info/) | Bitcoin BlockChain Info | Y 
+[Bitcoinium Web Service](http://bitcoinium.com/) | Bitcoin Exchange Marketdata | P(10) 
+[Bitcoin Average](http://bitcoinaverage.com/) | Bitcoin Exchange Marketdata | P(10) 
 
 ## Brokers
 Broker | Type | Polling market data | Trading | Fund transfer 
