@@ -55,5 +55,8 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH BitCurex public MarketData API
 * MH Blockchain.info API
 
-## Milestone 10 (v1.10.0)
-* MH ...
+## Milestone 10 (v2.0.0)
+* MH Bitcoinium WebService Marketdata API
+* MH BitcoinAverage WebService Marketdata API
+* MH Bitfinex WebService Marketdata API
+
