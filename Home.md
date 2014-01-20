@@ -35,6 +35,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [br0x](https://github.com/br0x) Contributor
 * [miofthena](https://github.com/miofthena) Contributor
 * [BYVoid](https://github.com/BYVoid) Contributor
+* [artvel](https://github.com/artvel) Contributor
 
 ## Known Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
