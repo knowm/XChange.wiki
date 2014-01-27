@@ -20,6 +20,7 @@ Exchange | Type | Market Data | Trading  | Account
 [BTCChina](https://btcchina.com/) | Bitcoin | Y | Y | Y  
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y  
 [Bitfinex](https://bitfinex.com.com/) | Bitcoin | P(10) | P(10) | P(10)   
+[Justcoin](https://justcoin.com/en/) | Bitcoin | P(10) | P(10) | P(10)   
 
 ## Exchanges (Streaming API)
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
