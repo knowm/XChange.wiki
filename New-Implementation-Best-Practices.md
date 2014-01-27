@@ -32,10 +32,10 @@ Create JUnit tests to verify that the file-->Object works.
 Then you make your adapter to take the provider-specific DTO and convert it into an XChange DTO. And unit test that too (see MtGoxAdapterTest.java)!
 
 ## Step 7
-Put in all together in an exchange service class, such as MtGoxPollingMarketDataService.java.
+Put in all together in two exchange service classes, such as BitcoiniumMarketDataService.java and BitcoiniumMarketDataServiceRaw.java. The *Raw class should fetch the JSON and deserialize it into exchange-specific DTOs. The non-*Raw class should use the *Raw class to get the exchange-specific DTOs and convert them to XChange-specific DTOs.
 
 ## Step 8
-In the module "xchange-examples", add example classes to demo the new exchange API capabilities.
+In the module "xchange-examples", add example classes to demo the new exchange API capabilities. See BitcoiniumMarketDataDemo.java.
 
 ## Step 9
 Submit a pull request against the **develop** branch.
