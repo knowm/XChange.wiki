@@ -59,4 +59,4 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH Bitcoinium WebService Marketdata API
 * MH BitcoinAverage WebService Marketdata API
 * MH Bitfinex WebService Marketdata API
-
+* MH Justcoin WebService Marketdata, Trades, Account API
