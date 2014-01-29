@@ -38,6 +38,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [artvel](https://github.com/artvel) Contributor
 * [senecaso](https://github.com/senecaso) Contributor
 * [jamespedwards42](https://github.com/jamespedwards42) Contributor
+* [mhillenbrand](https://github.com/mhillenbrand) Contributor
 
 ## Known Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
