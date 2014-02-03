@@ -39,6 +39,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [senecaso](https://github.com/senecaso) Contributor
 * [jamespedwards42](https://github.com/jamespedwards42) Contributor
 * [mhillenbrand](https://github.com/mhillenbrand) Contributor
+* [TSavo](https://github.com/TSavo) Contributor
 
 ## Known Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
