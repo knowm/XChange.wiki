@@ -50,7 +50,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 
 ## Bounties
 
-All bounties have been paid by donations to this project to the following Bitcoin address: 1MHMpzFxx4fRSaeYGSxhyEcgux7j4Gqwsc. The more that is donated, the more development will occur. While most of the code is contributed for free, offering a bounty definitely speeds things up. Feel free to [open up an issue](https://github.com/timmolter/XChange/issues?state=open) posting your own bounty as well!
+All bounties have been paid by donations to this project to the following Bitcoin address: [1MHMpzFxx4fRSaeYGSxhyEcgux7j4Gqwsc](https://blockchain.info/address/1MHMpzFxx4fRSaeYGSxhyEcgux7j4Gqwsc). The more that is donated, the more development will occur. While most of the code is contributed for free, offering a bounty definitely speeds things up. Feel free to [open up an issue](https://github.com/timmolter/XChange/issues?state=open) posting your own bounty as well!
 
 Bounty Hunter | Bounty Paid | Bounty Details 
 ------------- | -------------  | ------------- 
