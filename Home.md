@@ -40,12 +40,21 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [jamespedwards42](https://github.com/jamespedwards42) Contributor
 * [mhillenbrand](https://github.com/mhillenbrand) Contributor
 * [TSavo](https://github.com/TSavo) Contributor
+* [gnandiga](https://github.com/gnandiga) Contributor
 
 ## Known Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
 * [Bitcoinium](https://github.com/veken0m/bitcoinium)
 * [bitcoinium.com](http://bitcoinium.com/)
 * [biTrader](https://play.google.com/store/apps/details?id=ar.com.indiesoftware.bitrader)
+
+## Bounties
+
+All bounties have been paid by donations to this project to the following Bitcoin address: 1MHMpzFxx4fRSaeYGSxhyEcgux7j4Gqwsc. The more that is donated, the more development will occur. While most of the code is contributed for free, offering a bounty definitely speeds things up. Feel free to [open up an issue](https://github.com/timmolter/XChange/issues?state=open) posting your own bounty as well!
+
+Bounty Hunter | Bounty Paid | Bounty Details 
+------------- | -------------  | ------------- 
+[gnandiga](https://github.com/gnandiga) | 20 mBTC | <https://github.com/timmolter/XChange/issues/273>
 
 ## What's Next?
 Now go ahead and check out the [supported exchanges and data providers](https://github.com/timmolter/XChange/wiki/Exchange-Support).
