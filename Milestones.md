@@ -60,3 +60,7 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH BitcoinAverage WebService Marketdata API
 * MH Bitfinex WebService Marketdata API
 * MH Justcoin WebService Marketdata, Trades, Account API
+* MH Cryptsy WebService Marketdata, Trades, Account API
+* MH Vircurex WebService Marketdata, Trades, Account API
+* MH CryptoTrade WebService Marketdata, Trades, Account API
+* MH BTer WebService Marketdata, Trades, Account API
