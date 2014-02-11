@@ -25,6 +25,7 @@ Exchange | Type | Market Data | Trading  | Account
 [CryptoTrade](https://crypto-trade.com/) | Bitcoin | P(10) | P(10) | P(10)   
 [Vircurex](https://vircurex.com/) | Bitcoin | P(10) | P(10) | P(10)   
 [Bter](https://bter.com/) | Bitcoin | P(10) | P(10) | P(10)   
+[cex.io](https://cex.io/) | Bitcoin | P(10) | P(10) | P(10)   
 
 ## Exchanges (Streaming API)
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
