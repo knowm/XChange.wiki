@@ -64,3 +64,4 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH Vircurex WebService Marketdata, Trades, Account API
 * MH CryptoTrade WebService Marketdata, Trades, Account API
 * MH BTer WebService Marketdata, Trades, Account API
+* MH cex.io WebService Marketdata, Trades, Account API
