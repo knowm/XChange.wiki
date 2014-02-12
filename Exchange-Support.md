@@ -9,7 +9,7 @@ N | No support in place or planned (could be technical difficulty or workload)
 X | No support due to exchange limitations
 
 ## Exchanges (Polling API)
-Exchange | Type | Market Data | Trading  | Account
+Exchange | Type | Market Data | Trading  | Account | Notes
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Mt Gox](https://mtgox.com) | Bitcoin | Y  | Y | Y  
 [Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N  
@@ -25,7 +25,7 @@ Exchange | Type | Market Data | Trading  | Account
 [CryptoTrade](https://crypto-trade.com/) | Bitcoin | P(10) | P(10) | P(10)   
 [Vircurex](https://vircurex.com/) | Bitcoin | P(10) | P(10) | P(10)   
 [Bter](https://bter.com/) | Bitcoin | P(10) | P(10) | P(10)   
-[cex.io](https://cex.io/) | Bitcoin | P(10) | P(10) | P(10)   
+[cex.io](https://cex.io/) | Bitcoin | P(10) | P(10) | P(10) | missing demos, unit tests
 
 ## Exchanges (Streaming API)
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
