@@ -22,8 +22,8 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Bitfinex](https://bitfinex.com.com/) | Bitcoin | P(10) | P(10) | P(10)   
 [Justcoin](https://justcoin.com/en/) | Bitcoin | P(10) | P(10) | P(10)   
 [Cryptsy](https://www.cryptsy.com/) | Bitcoin | P(10) | P(10) | P(10)   
-[CryptoTrade](https://crypto-trade.com/) | Bitcoin | P(10) | P(10) | P(10)   
-[Vircurex](https://vircurex.com/) | Bitcoin | P(10) | P(10) | P(10)   
+[CryptoTrade](https://crypto-trade.com/) | Bitcoin | P(10) | P(10) | P(10) | missing demos, unit tests
+[Vircurex](https://vircurex.com/) | Bitcoin | P(10) | P(10) | P(10) | missing demos, unit tests
 [Bter](https://bter.com/) | Bitcoin | P(10) | P(10) | P(10)   
 [cex.io](https://cex.io/) | Bitcoin | P(10) | P(10) | P(10) | missing demos, unit tests
 
