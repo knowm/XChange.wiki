@@ -13,19 +13,19 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Mt Gox](https://mtgox.com) | Bitcoin | Y  | Y | Y  
 [Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N  
-[BTC-E](https://btc-e.com/) | Bitcoin | Y | Y | Y 
+[BTC-E](https://btc-e.com/) | Bitcoin, altcoins | Y | Y | Y 
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
 [CampBX](https://campbx.com/) | Bitcoin | Y | Y | Y  
 [Bitcurex](https://eur.bitcurex.com/) | Bitcoin | Y | N | N  
 [BTCChina](https://btcchina.com/) | Bitcoin | Y | Y | Y  
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y  
-[Bitfinex](https://bitfinex.com.com/) | Bitcoin | P(10) | P(10) | P(10)   
-[Justcoin](https://justcoin.com/en/) | Bitcoin | P(10) | P(10) | P(10)   
-[Cryptsy](https://www.cryptsy.com/) | Bitcoin | P(10) | P(10) | P(10)   
-[CryptoTrade](https://crypto-trade.com/) | Bitcoin | P(10) | P(10) | P(10) | missing demos, unit tests
-[Vircurex](https://vircurex.com/) | Bitcoin | P(10) | P(10) | P(10) | missing demos, unit tests
-[Bter](https://bter.com/) | Bitcoin | P(10) | P(10) | P(10)   
-[cex.io](https://cex.io/) | Bitcoin | P(10) | P(10) | P(10) | missing demos, unit tests
+[Bitfinex](https://bitfinex.com.com/) | BTC, LTC | P(10) | P(10) | P(10) | missing market data unit tests
+[Justcoin](https://justcoin.com/en/) | BTC, LTC | P(10) | P(10) | P(10)   
+[Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | P(10) | P(10) | P(10)   
+[CryptoTrade](https://crypto-trade.com/) | Bitcoin, altcoins | P(10) | P(10) | P(10) | missing demos, unit tests
+[Vircurex](https://vircurex.com/) | Bitcoin, altcoins | P(10) | P(10) | P(10) | missing demos, unit tests
+[Bter](https://bter.com/) | Bitcoin, altcoins | P(10) | P(10) | P(10) | missing demos, unit tests   
+[cex.io](https://cex.io/) | Bitcoin, altcoins | P(10) | P(10) | P(10) | missing demos, unit tests
 [coinbase](https://coinbase.com) | Bitcoin | P(10) | P(10) | P(10) |
 
 ## Exchanges (Streaming API)
