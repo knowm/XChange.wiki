@@ -26,6 +26,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Vircurex](https://vircurex.com/) | Bitcoin | P(10) | P(10) | P(10) | missing demos, unit tests
 [Bter](https://bter.com/) | Bitcoin | P(10) | P(10) | P(10)   
 [cex.io](https://cex.io/) | Bitcoin | P(10) | P(10) | P(10) | missing demos, unit tests
+[coinbaSE](https://cOINBASE.COM/) | Bitcoin | P(10) | P(10) | P(10) |
 
 ## Exchanges (Streaming API)
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
