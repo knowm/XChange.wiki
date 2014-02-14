@@ -61,6 +61,8 @@ Bounty Hunter | Bounty Paid | Bounty Details
 [gnandiga](https://github.com/gnandiga) | 20 mBTC | <https://github.com/timmolter/XChange/issues/273>
 [gnandiga](https://github.com/gnandiga) | 25 mBTC | <https://github.com/timmolter/XChange/issues/279>
 [jamespedwards42](https://github.com/jamespedwards42) | 25 mBTC | <https://github.com/timmolter/XChange/issues/278>
+[ObsessiveOrange](https://github.com/ObsessiveOrange) | 25 mBTC | <https://github.com/timmolter/XChange/issues/297>
+[br0x](https://github.com/br0x) | 25 mBTC | <https://github.com/timmolter/XChange/issues/298>
 
 ## What's Next?
 Now go ahead and check out the [supported exchanges and data providers](https://github.com/timmolter/XChange/wiki/Exchange-Support).
