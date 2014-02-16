@@ -45,6 +45,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [lexar](https://github.com/lexar) Contributor
 * [tbosman](https://github.com/tbosman) Contributor
 * [ObsessiveOrange](https://github.com/ObsessiveOrange) Contributor
+* [dhenry](https://github.com/dhenry) Contributor
 
 ## Known Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
