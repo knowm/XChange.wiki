@@ -11,7 +11,6 @@ X | No support due to exchange limitations
 ## Exchanges (Polling API)
 Exchange | Type | Market Data | Trading  | Account | Notes
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Mt Gox](https://mtgox.com) | Bitcoin | Y  | Y | Y  
 [Canadian Virtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N  
 [BTC-E](https://btc-e.com/) | Bitcoin, altcoins | Y | Y | Y 
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
@@ -31,7 +30,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 ## Exchanges (Streaming API)
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Mt Gox](https://mtgox.com) | Bitcoin | Y  | Y | Y  
+[Coinfloor](http://coinfloor.co.uk/) | Bitcoin | P(10)  | P(10) | P(10)  
 
 ## Data Providers
 Provider | Type | Implemented?  
