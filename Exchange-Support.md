@@ -18,13 +18,13 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Bitcurex](https://eur.bitcurex.com/) | Bitcoin | Y | N | N  
 [BTCChina](https://btcchina.com/) | Bitcoin | Y | Y | Y  
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y  
-[Bitfinex](https://bitfinex.com.com/) | BTC, LTC | P(10) | P(10) | P(10) | missing market data unit tests
+[Bitfinex](https://bitfinex.com.com/) | BTC, LTC | P(10) | P(10) | P(10) | missing some demos, unit tests
 [Justcoin](https://justcoin.com/en/) | BTC, LTC | P(10) | P(10) | P(10)   
 [Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | P(10) | P(10) | P(10)   
-[CryptoTrade](https://crypto-trade.com/) | Bitcoin, altcoins | P(10) | P(10) | P(10) | missing demos, unit tests
+[CryptoTrade](https://crypto-trade.com/) | Bitcoin, altcoins | P(10) | P(10) | P(10) | missing some demos
 [Vircurex](https://vircurex.com/) | Bitcoin, altcoins | P(10) | P(10) | P(10) | missing demos, unit tests
-[Bter](https://bter.com/) | Bitcoin, altcoins | P(10) | P(10) | P(10) | missing demos, unit tests   
-[cex.io](https://cex.io/) | Bitcoin, altcoins | P(10) | P(10) | P(10) | missing demos, unit tests
+[Bter](https://bter.com/) | Bitcoin, altcoins | P(10) | P(10) | P(10) |    
+[cex.io](https://cex.io/) | Bitcoin, altcoins | P(10) | P(10) | P(10) | missing unit tests
 [coinbase](https://coinbase.com) | Bitcoin | P(10) | P(10) | P(10) |
 
 ## Exchanges (Streaming API)
