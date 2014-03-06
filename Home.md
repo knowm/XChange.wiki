@@ -46,6 +46,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [tbosman](https://github.com/tbosman) Contributor
 * [ObsessiveOrange](https://github.com/ObsessiveOrange) Contributor
 * [dhenry](https://github.com/dhenry) Contributor
+* [whitslack](https://github.com/whitslack) Contributor
 
 ## Known Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
