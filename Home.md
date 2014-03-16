@@ -10,6 +10,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [Milestones](https://github.com/timmolter/XChange/wiki/Milestones)  
 * [Design Notes](https://github.com/timmolter/XChange/wiki/Design-Notes)  
 * [New Implementation Best Practices](https://github.com/timmolter/XChange/wiki/New-Implementation-Best-Practices)  
+*[Installing SSL Certificates into TrustStore](https://github.com/timmolter/XChange/wiki/Installing-SSL-Certificates-into-TrustStore)
 
 ## Team
 * [Tim Molter](https://github.com/timmolter) Lead developer
