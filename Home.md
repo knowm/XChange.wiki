@@ -48,12 +48,13 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [ObsessiveOrange](https://github.com/ObsessiveOrange) Contributor
 * [dhenry](https://github.com/dhenry) Contributor
 * [whitslack](https://github.com/whitslack) Contributor
+* [ryansundberg](https://github.com/ryansundberg) Contributor
+* [timolson](https://github.com/timolson) Contributor
 
 ## Known Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
 * [Bitcoinium](https://github.com/veken0m/bitcoinium)
 * [bitcoinium.com](http://bitcoinium.com/)
-* [biTrader](https://play.google.com/store/apps/details?id=ar.com.indiesoftware.bitrader)
 
 ## Bounties
 
