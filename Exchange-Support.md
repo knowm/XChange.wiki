@@ -23,7 +23,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [cex.io](https://cex.io/) | Bitcoin, altcoins | P(10) | P(10) | P(10) | missing unit tests
 [Coinbase](https://coinbase.com) | Bitcoin | P(10) | P(10) | P(10) |
 [CryptoTrade](https://crypto-trade.com/) | Bitcoin, altcoins | P(10) | P(10) | P(10) | missing some demos
-[Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | P(10) | P(10) | P(10)   
+[Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | P(11) | P(11) | P(11)   
 [Justcoin](https://justcoin.com/en/) | BTC, LTC | P(10) | P(10) | P(10)   
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y  
 [Vault of Satoshi](https://www.vaultofsatoshi.com/) | Bitcoin, altcoins | P(10) | N | N | missing demos
