@@ -33,6 +33,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Coinfloor](http://coinfloor.co.uk/) | Bitcoin, altcoins | P(10) | P(10) | P(10) |
+[Bitstamp](https://www.bitstamp.net/) | Bitcoin | P(10) | N | N |
 
 ## Data Providers
 Provider | Type | Implemented?  
