@@ -65,3 +65,7 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH CryptoTrade WebService Marketdata, Trades, Account API
 * MH BTer WebService Marketdata, Trades, Account API
 * MH cex.io WebService Marketdata, Trades, Account API
+
+## Milestone 11 (v2.1.0)
+
+* MH Cryptsy WebService Marketdata, Trades, Account API

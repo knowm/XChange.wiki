@@ -11,36 +11,36 @@ X | No support due to exchange limitations
 ## Exchanges (Polling API)
 Exchange | Type | Market Data | Trading  | Account | Notes
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[ANX](https://anxpro.com) | Bitcoin | P(10) | P(10) | P(10) 
+[ANX](https://anxpro.com) | Bitcoin | Y | Y | Y 
 [Bitcurex](https://eur.bitcurex.com/) | Bitcoin | Y | N | N  
-[Bitfinex](https://bitfinex.com.com/) | BTC, LTC | P(10) | P(10) | P(10) | missing some demos, unit tests
+[Bitfinex](https://bitfinex.com.com/) | BTC, LTC | Y | Y | Y | missing some demos, unit tests
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
 [BTCChina](https://btcchina.com/) | Bitcoin | Y | Y | Y  
 [BTC-E](https://btc-e.com/) | Bitcoin, altcoins | Y | Y | Y 
-[Bter](https://bter.com/) | Bitcoin, altcoins | P(10) | P(10) | P(10) |    
+[Bter](https://bter.com/) | Bitcoin, altcoins | Y | Y | Y |    
 [CampBX](https://campbx.com/) | Bitcoin | Y | Y | Y  
 [CaVirtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N  
-[cex.io](https://cex.io/) | Bitcoin, altcoins | P(10) | P(10) | P(10) | missing unit tests
-[Coinbase](https://coinbase.com) | Bitcoin | P(10) | P(10) | P(10) |
-[CryptoTrade](https://crypto-trade.com/) | Bitcoin, altcoins | P(10) | P(10) | P(10) | missing some demos
+[cex.io](https://cex.io/) | Bitcoin, altcoins | Y | Y | Y | missing unit tests
+[Coinbase](https://coinbase.com) | Bitcoin | Y | Y | Y |
+[CryptoTrade](https://crypto-trade.com/) | Bitcoin, altcoins | Y | Y | Y | missing some demos
 [Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | P(11) | P(11) | P(11)   
-[Justcoin](https://justcoin.com/en/) | BTC, LTC | P(10) | P(10) | P(10)   
+[Justcoin](https://justcoin.com/en/) | BTC, LTC | Y | Y | Y   
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y  
-[Vault of Satoshi](https://www.vaultofsatoshi.com/) | Bitcoin, altcoins | P(10) | N | N | missing demos
-[Vircurex](https://vircurex.com/) | Bitcoin, altcoins | P(10) | P(10) | P(10) | missing demos, unit tests
+[Vault of Satoshi](https://www.vaultofsatoshi.com/) | Bitcoin, altcoins | Y | N | N | missing demos
+[Vircurex](https://vircurex.com/) | Bitcoin, altcoins | Y | Y | Y | missing demos, unit tests
 
 ## Exchanges (Streaming API)
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Coinfloor](http://coinfloor.co.uk/) | Bitcoin, altcoins | P(10) | P(10) | P(10) |
-[Bitstamp](https://www.bitstamp.net/) | Bitcoin | P(10) | N | N |
+[Coinfloor](http://coinfloor.co.uk/) | Bitcoin, altcoins | Y | Y | Y |
+[Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | N | N |
 
 ## Data Providers
 Provider | Type | Implemented?  
 ------------- | ------------- | ------------- 
-[Bitcoin Average](http://bitcoinaverage.com/) | Bitcoin Exchange Marketdata | P(10) 
+[Bitcoin Average](http://bitcoinaverage.com/) | Bitcoin Exchange Marketdata | Y 
 [Bitcoin Charts](http://bitcoincharts.com/) | Bitcoin Exchange Rates | Y 
-[Bitcoinium Web Service](http://bitcoinium.com/) | Bitcoin Exchange Marketdata | P(10) 
+[Bitcoinium Web Service](http://bitcoinium.com/) | Bitcoin Exchange Marketdata | Y 
 [Blockchain](http://blockchain.info/) | Bitcoin BlockChain Info | Y 
 [Open Exchange Rates](http://openexchangerates.org/) | Fiat Exchange Rates | Y 
 
