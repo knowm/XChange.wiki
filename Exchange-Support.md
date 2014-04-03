@@ -11,7 +11,7 @@ X | No support due to exchange limitations
 ## Exchanges (Polling API)
 Exchange | Type | Market Data | Trading  | Account | Notes
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[ANX](https://anxpro.com) | Bitcoin | P(10) | P(10) | P(10) 
+[ANX](https://anxpro.com) | Bitcoin | Y | Y | Y 
 [Bitcurex](https://eur.bitcurex.com/) | Bitcoin | Y | N | N  
 [Bitfinex](https://bitfinex.com.com/) | BTC, LTC | P(10) | P(10) | P(10) | missing some demos, unit tests
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
