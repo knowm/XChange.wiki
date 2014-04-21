@@ -50,6 +50,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [whitslack](https://github.com/whitslack) Contributor
 * [ryansundberg](https://github.com/ryansundberg) Contributor
 * [timolson](https://github.com/timolson) Contributor
+* [sutra](https://github.com/sutra) Contributor
 
 ## Known Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
