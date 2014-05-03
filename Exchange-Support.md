@@ -13,7 +13,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [ANX](https://anxpro.com) | Bitcoin | Y | Y | Y 
 [Bitcurex](https://eur.bitcurex.com/) | Bitcoin | Y | N | N  
-[Bitfinex](https://bitfinex.com.com/) | BTC, LTC | Y | Y | Y | missing some demos, unit tests
+[Bitfinex](https://bitfinex.com/) | BTC, LTC | Y | Y | Y | missing some demos, unit tests
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
 [BTCChina](https://btcchina.com/) | Bitcoin | Y | Y | Y  
 [BTC-E](https://btc-e.com/) | Bitcoin, altcoins | Y | Y | Y 
