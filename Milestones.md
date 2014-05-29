@@ -47,7 +47,7 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 ## Milestone 8 (v1.8.0)  (released July 11, 2013)
 * Mainly bugfixes and cleanup. See [changelog](http://xeiam.com/xchange_changelog.jsp).
 
-## Milestone 9 (v1.9.0)   (released October 13, 2013)
+## Milestone 9 (v1.9.0)  (released October 13, 2013)
 * MH Bitstamp and BTC-E TradeHistory
 * MH BTC-E Trade and Account API
 * MH BTC-China public MarketData API, private Trade and Account API
@@ -55,7 +55,7 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH BitCurex public MarketData API
 * MH Blockchain.info API
 
-## Milestone 10 (v2.0.0)
+## Milestone 10 (v2.0.0)  (released April 1, 2014)
 * MH Bitcoinium WebService Marketdata API
 * MH BitcoinAverage WebService Marketdata API
 * MH Bitfinex WebService Marketdata API
@@ -69,3 +69,7 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 ## Milestone 11 (v2.1.0)
 
 * MH Cryptsy WebService Marketdata, Trades, Account API
+* MH Bitbay WebService Marketdata API
+* MH HitBTC WebService Marketdata, Trades, Account API
+* MH itbit WebService Marketdata, Trades, Account API
+* MH LakeBTC WebService Marketdata API
