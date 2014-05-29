@@ -28,10 +28,10 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y  
 [Vault of Satoshi](https://www.vaultofsatoshi.com/) | Bitcoin, altcoins | Y | N | N | missing demos
 [Vircurex](https://vircurex.com/) | Bitcoin, altcoins | Y | Y | Y | missing demos, unit tests
-[Bitbay](https://vircurex.com/) | Bitcoin, altcoins | P(11) | N | N | 
-[HitBTC](https://vircurex.com/) | Bitcoin, altcoins | P(11) | P(11) | P(11) | 
-[itbit](https://vircurex.com/) | Bitcoin, altcoins | P(11) | P(11) | P(11) | 
-[LakeBTC](https://vircurex.com/) | Bitcoin, altcoins | P(11) | N | N | 
+[Bitbay](https://bitbay.pl/) | Bitcoin, altcoins | P(11) | N | N | 
+[HitBTC](https://hitbtc.com/) | Bitcoin, altcoins | P(11) | P(11) | P(11) | 
+[itBit](https://www.itbit.com/) | Bitcoin, altcoins | P(11) | P(11) | P(11) | 
+[LakeBTC](https://lakebtc.com/) | Bitcoin, altcoins | P(11) | N | N | 
 
 ## Exchanges (Streaming API)
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
