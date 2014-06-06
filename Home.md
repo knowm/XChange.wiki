@@ -54,6 +54,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [nakedpony](https://github.com/nakedpony) Contributor
 * [lapoor](https://github.com/lapoor) Contributor
 * [kpysniak](https://github.com/kpysniak) Contributor
+* [mdeverdelhan](https://github.com/mdeverdelhan) Contributor
 
 ## Known Projects Depending on XChange
 * [Multibit](https://github.com/jim618/multibit)
