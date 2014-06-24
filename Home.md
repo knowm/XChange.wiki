@@ -62,7 +62,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [Multibit](https://github.com/jim618/multibit)
 * [Bitcoinium](https://github.com/veken0m/bitcoinium)
 * [bitcoinium.com](http://bitcoinium.com/)
-* [CoinTrader](https://github.com/timolson/cointrader)
+* [Coin Trader](https://github.com/timolson/cointrader)
 * [zTrader](https://play.google.com/store/apps/details?id=co.bandicoot.ztrader )
 
 ## Bounties
