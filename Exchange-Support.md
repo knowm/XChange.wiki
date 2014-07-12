@@ -48,6 +48,18 @@ Provider | Type | Implemented?
 [Blockchain](http://blockchain.info/) | Bitcoin BlockChain Info | Y 
 [Open Exchange Rates](http://openexchangerates.org/) | Fiat Exchange Rates | Y 
 
+## Demo Exchanges
+
+Exchanges in beta or next versions of existing APIs.
+
+Exchange | demo | docs | notes
+----- | ---- | ----- | ------
+ANX v2 | [ANX v2](http://anxv2.apiary.io) | [docs](http://docs.anxv2.apiary.io/)  | not really a demo but a server mockup. Traffic inspector available after signing up to apiary.io
+ANX v3 | [ANX v3](http://anxv3.apiary.io/) | [docs](http://docs.anxv3.apiary.io/) | see above
+Bitcurex 2.0 | [Bitcurex 2.0](http://betabitcurex.com) | [docs](https://betabitcurex.com/page/1479542-api/?lang=en) | Demo of future version, work in progress
+
+
+
 ## Potential Candidates
 
 ### bitcoin.de
