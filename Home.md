@@ -14,9 +14,15 @@ XChange is a library providing a simple and consistent API for interacting with 
 
 ## Team
 * [Tim Molter](https://github.com/timmolter) Lead developer
-* [Gary Rowe](https://github.com/gary-rowe) Contributing developer
-* [Veken0m](https://github.com/veken0m/bitcoinium) Contributing developer
-* [mmazi](https://github.com/mmazi) Contributing developer
+
+### Committers
+
+* [Gary Rowe](https://github.com/gary-rowe) Committer
+* [Veken0m](https://github.com/veken0m/bitcoinium) Committer
+* [mmazi](https://github.com/mmazi) Committer
+
+### Contributors
+
 * [phedny](https://github.com/phedny) Contributor
 * [Skipster555](https://github.com/Skipster555) Contributor
 * [vapapav](https://github.com/vapapav) Contributor
