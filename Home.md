@@ -18,6 +18,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 ### Committers
 
 * [jamespedwards42](https://github.com/jamespedwards42) Committer
+* [jheusser](https://github.com/jheusser) Contributor
 * [Gary Rowe](https://github.com/gary-rowe) Committer
 * [Veken0m](https://github.com/veken0m/bitcoinium) Committer
 * [mmazi](https://github.com/mmazi) Committer
@@ -39,7 +40,6 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [david-yam](https://github.com/david-yam) Contributor
 * [benehsv](https://github.com/benehsv) Contributor
 * [KaTXi](https://github.com/KaTXi) Contributor
-* [jheusser](https://github.com/jheusser) Contributor
 * [br0x](https://github.com/br0x) Contributor
 * [miofthena](https://github.com/miofthena) Contributor
 * [BYVoid](https://github.com/BYVoid) Contributor
