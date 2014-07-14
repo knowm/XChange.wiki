@@ -48,7 +48,7 @@ Provider | Type | Implemented?
 [Blockchain](http://blockchain.info/) | Bitcoin BlockChain Info | Y 
 [Open Exchange Rates](http://openexchangerates.org/) | Fiat Exchange Rates | Y 
 
-## Demo Exchanges
+## Non-production Exchanges
 
 Exchanges in beta or next versions of existing APIs.
 
