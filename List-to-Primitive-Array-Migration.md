@@ -1,3 +1,5 @@
+This migration effort is needed because of the following issue: https://github.com/timmolter/XChange/issues/517#issuecomment-50517495.
+
 Exchange | Owner | Complete?
 ------------- | ------------- | ------------- | 
 anx  |  |
