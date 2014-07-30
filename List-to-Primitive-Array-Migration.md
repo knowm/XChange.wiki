@@ -27,7 +27,7 @@ cryptonit  |  |
 cryptsy  |  |
 hitbtc  |  |
 itbit  |  |
-justcoin  |  |
+justcoin  |  jamespedwards42 |
 kraken  |  |
 lakebtc  |  |
 mintpal  |  |
