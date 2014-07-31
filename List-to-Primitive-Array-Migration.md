@@ -14,7 +14,7 @@ bitstamp  |  |
 bittrex  |  |
 blockchain  |  |
 btccentral  |  |
-btcchina  |  |
+btcchina  | [sutra](https://github.com/sutra) |
 btce  |  |
 btctrade  |  |
 bter  |  |
