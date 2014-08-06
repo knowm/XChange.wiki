@@ -15,6 +15,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Bitcurex](https://eur.bitcurex.com/) | Bitcoin | Y | N | N  
 [Bitfinex](https://bitfinex.com/) | BTC, LTC | Y | Y | Y | missing some demos, unit tests
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
+[Bittrex](https://www.bittrex.com/) | Altcoins | Y | Y | Y  
 [BTCChina](https://btcchina.com/) | Bitcoin | Y | Y | Y  
 [BTC-E](https://btc-e.com/) | Bitcoin, altcoins | Y | Y | Y 
 [Bter](https://bter.com/) | Bitcoin, altcoins | Y | Y | Y |    
@@ -23,9 +24,10 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [cex.io](https://cex.io/) | Bitcoin, altcoins | Y | Y | Y | missing unit tests
 [Coinbase](https://coinbase.com) | Bitcoin | Y | Y | Y |
 [CryptoTrade](https://crypto-trade.com/) | Bitcoin, altcoins | Y | Y | Y | missing some demos
-[Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | Y | Y | Y | No public MarketData support   
+[Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | Y | Y | Y | 
 [Justcoin](https://justcoin.com/en/) | BTC, LTC | Y | Y | Y   
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y  
+[Poloniex](https://poloniex.com/) | Altcoins | Y | Y | Y  
 [Vault of Satoshi](https://www.vaultofsatoshi.com/) | Bitcoin, altcoins | Y | N | N | missing demos
 [Vircurex](https://vircurex.com/) | Bitcoin, altcoins | Y | Y | Y | missing demos, unit tests
 [Bitbay](https://bitbay.pl/) | Bitcoin, altcoins | P(11) | N | N | 
