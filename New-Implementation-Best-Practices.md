@@ -23,13 +23,15 @@ You will then find the returned raw JSON logged to the console on the line begin
 
 
 ## Step 4
-For each data file, create a corresponding Java object (DTO) that will contain all the data in the file. You can use http://jsongen.byingtondesign.com/ to speed up the process. Oh and make it immutable (see [BitstampTicker.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitcoinium/src/main/java/com/xeiam/xchange/bitcoinium/dto/marketdata/BitcoiniumTicker.java)). There are examples of how to create DTOs that Jackson can unmarshall JSON into of varying complexity throughout the XChange project, so just look around for examples.
+For each data file, create a corresponding Java object (DTO) that will contain all the data in the file. You can use http://jsongen.byingtondesign.com/ to speed up the process. Oh and make it immutable (see [BitstampTicker.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/com/xeiam/xchange/bitstamp/dto/marketdata/BitstampTicker.java)). There are examples of how to create DTOs that Jackson can unmarshall JSON into of varying complexity throughout the XChange project, so just look around for examples.
 
 ## Step 5
-Create JUnit tests to verify that the file-->DTO works (see [BitcoiniumTickerJSONTest.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitcoinium/src/test/java/com/xeiam/xchange/bitcoinium/service/marketdata/BitcoiniumTickerJSONTest.java)).
+Create JUnit tests to verify that the file-->DTO works (see [TickerJSONTest.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/test/java/com/xeiam/xchange/bitstamp/service/marketdata/TickerJSONTest.java)).
 
 ## Step 6
-Then you make your adapter to take the provider-specific DTO and convert it into an XChange DTO. And unit test that too (see MtGoxAdapterTest.java)!
+Then you create an adapter class to take the provider-specific DTO (a raw DTO) and convert it into an XChange DTO. See [BitstampAdapters.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/com/xeiam/xchange/bitstamp/BitstampAdapters.java).
+
+And unit test that too (see [BitstampAdapterTest.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/test/java/com/xeiam/xchange/bitstamp/BitstampAdapterTest.java))!
 
 ## Step 7
 Put in all together in two exchange service classes, such as BitcoiniumMarketDataService.java and BitcoiniumMarketDataServiceRaw.java. The *Raw class should fetch the JSON and deserialize it into exchange-specific DTOs. The non-*Raw class should use the *Raw class to get the exchange-specific DTOs and convert them to XChange-specific DTOs.
