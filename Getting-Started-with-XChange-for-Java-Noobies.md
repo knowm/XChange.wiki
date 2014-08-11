@@ -53,7 +53,7 @@ XChange is a "multi-module" Maven project. In `xchange-parent`, you will find `p
 3. Dig down into `xchange-examples` --> `com.xeiam.xchange.examples.bitstamp.marketdata.TickerDemo.java`. 
 4. Run `com.xeiam.xchange.examples.bitstamp.marketdata.TickerDemo.java` by right-clicking on it in the tree view and choosing Run As --> Java Application
 
-Below is an annotated screenshot of the Eclipse IDE showing the above decribed elements.
+Below is an annotated screenshot of the Eclipse IDE showing the above described elements.
 
 [[Eclipse_Workspace.png]]
 
@@ -97,6 +97,8 @@ You should take the time to read up on how a Maven project is structured and why
 * `src/test/java`
 * `src/test/resources`
 
-The `resources` folders are for non-Java class files such as `*.properties` files of other config files. Also, inside of the `java` folders you should use Java packages to create heirarchy and organization. They are actually just folders but in Java, they are referred to as packages and within Eclipse, you can add new packages.
+The `resources` folders are for non-Java class files such as `*.properties` files of other config files. Also, inside of the `java` folders you should use Java packages to create hierarchy and organization. They are actually just folders but in Java, they are referred to as packages and within Eclipse, you can add new packages.
 
+# Final Word of Encouragement
 
+If you've never coded in Java and used tools such as Eclipse and Maven, you have a steep learning curve ahead of you. If you stick to it long enough though, it will all eventually be incredibly easy and it will all make sense.
