@@ -46,9 +46,9 @@ One of the first things you may want to do is import XChange into Eclipse and ru
 1. Open Eclipse
 2. File --> Import, Maven --> Existing Maven Projects. Choose XChange's source code on local computer and click through the import wizard.
 
-Eclipse will now import the entire XChange project, which is now pretty big and it will take a while. m2e will need some time to download all of XChange's dependencies. You shouldn't see any errors (little red X's) if it imported successfully. You can always try right-clicking on the `xchange-parent` folder and choosing Maven --> Update Project. 
+	Eclipse will now import the entire XChange project, which is now pretty big and it will take a while. m2e will need some time to download all of XChange's dependencies. You shouldn't see any errors (little red X's) if it imported successfully. You can always try right-clicking on the `xchange-parent` folder and choosing Maven --> Update Project. 
 
-XChange is a "multi-module" Maven project. In `xchange-parent`, you will find `pom.xml` and it references all the child modules, which all have their own `pom.xml`. 
+	XChange is a "multi-module" Maven project. In `xchange-parent`, you will find `pom.xml` and it references all the child modules, which all have their own `pom.xml`. 
 
 3. Dig down into `xchange-examples` --> `com.xeiam.xchange.examples.bitstamp.marketdata.TickerDemo.java`. 
 4. Run `com.xeiam.xchange.examples.bitstamp.marketdata.TickerDemo.java` by right-clicking on it in the tree view and choosing Run As --> Java Application
