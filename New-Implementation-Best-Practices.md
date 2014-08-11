@@ -37,7 +37,7 @@ And unit test that too (see [BitstampAdapterTest.java](https://github.com/timmol
 Put in all together in **two** exchange service classes, such as [BitstampMarketDataService.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/com/xeiam/xchange/bitstamp/service/polling/BitstampMarketDataService.java) and [BitstampMarketDataServiceRaw.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/com/xeiam/xchange/bitstamp/service/polling/BitstampMarketDataServiceRaw.java). The *Raw class should fetch the JSON and deserialize it into exchange-specific DTOs. The non-*Raw class should use the *Raw class to get the exchange-specific DTOs and convert them to XChange-specific DTOs.
 
 ## Step 8
-In the module "xchange-examples", add example classes to demo the new exchange API capabilities. See BitcoiniumMarketDataDemo.java.
+In the module "xchange-examples", add example classes to demo the new exchange API capabilities. See [TickerDemo.java](https://github.com/timmolter/XChange/blob/develop/xchange-examples/src/main/java/com/xeiam/xchange/examples/bitstamp/marketdata/TickerDemo.java).
 
 ## Step 9
 Submit a pull request against the **develop** branch.
