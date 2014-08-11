@@ -23,7 +23,7 @@ You will then find the returned raw JSON logged to the console on the line begin
 
 
 ## Step 4
-For each data file, create a corresponding Java object (DTO) that will contain all the data in the file. You can use http://jsongen.byingtondesign.com/ to speed up the process. Oh and make it immutable (see [BitstampTicker.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitcoinium/src/main/java/com/xeiam/xchange/bitcoinium/dto/marketdata/BitcoiniumTicker.java)).
+For each data file, create a corresponding Java object (DTO) that will contain all the data in the file. You can use http://jsongen.byingtondesign.com/ to speed up the process. Oh and make it immutable (see [BitstampTicker.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitcoinium/src/main/java/com/xeiam/xchange/bitcoinium/dto/marketdata/BitcoiniumTicker.java)). There are examples of how to create DTOs that Jackson can unmarshall JSON into of varying complexity throughout the XChange project, so just look around for examples.
 
 ## Step 5
 Create JUnit tests to verify that the file-->DTO works (see [BitcoiniumTickerJSONTest.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitcoinium/src/test/java/com/xeiam/xchange/bitcoinium/service/marketdata/BitcoiniumTickerJSONTest.java)).
