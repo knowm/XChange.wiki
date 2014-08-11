@@ -64,23 +64,23 @@ Below is an annotated screenshot of the Eclipse IDE showing the above described 
 3.	Check "create simple project". You could use default location or uncheck checkbox and select new location.
 4.	Write something to groupId and artifactId usch as `com.xeiam.xchange` and `xchange-parent`. Optionally fill Name & Description fields. Click finish.
 5.	Open pom.xml file. Add following code below within `<dependencies>`:
-
-`<dependency>`
-  `<groupId>com.xeiam.xchange</groupId>`
-  `<artifactId>xchange-bitstamp</artifactId>`
-  `<version>2.0.0</version>`
-`</dependency>`
-
+```xml
+<dependency>
+  <groupId>com.xeiam.xchange</groupId>
+  <artifactId>xchange-bitstamp</artifactId>
+  <version>2.0.0</version>
+</dependency>
+```
 	Now you can write code in your own custom Java classes that depend on the above dependencies. If you want to write code against the `BTCChina` code in XChange, you need to add a dependency for the `xchange-btcchina` dependency. Once you save your changes, m2e will download the jar from Maven Central, add it to your project and add it to the classpath automatically. 
 
 	BTW, you probably want to use the SNAPSHOT dependencies, which are the cutting edge development versions, which are built automatically for every push to the main XChange repo. They are hosted on Sonatype's snapshots repository. Just look at XChange's root pom.xml file to see what the current snapshot version is. Your dependency will then look like this instead:
 
 ```xml
-	<dependency>
-		<groupId>com.xeiam.xchange</groupId>
-		<artifactId>xchange-bitstamp</artifactId>
-		<version>2.1.0-SNAPSHOT</version>
-	</dependency>
+<dependency>
+  <groupId>com.xeiam.xchange</groupId>
+  <artifactId>xchange-bitstamp</artifactId>
+  <version>2.1.0-SNAPSHOT</version>
+</dependency>
 ```
 
 6.	`Save pom.xml`
