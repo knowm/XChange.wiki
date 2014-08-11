@@ -41,3 +41,6 @@ In the module "xchange-examples", add example classes to demo the new exchange A
 
 ## Step 9
 Submit a pull request against the **develop** branch.
+
+# A Note About Error Handling
+
