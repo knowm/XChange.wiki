@@ -2,7 +2,7 @@ If you'd like to add a new exchange, broker, or market data provider to XChange,
 
 **Note**: If you're using Eclipse, please import our code formatter [here](https://github.com/timmolter/XChange/blob/develop/etc/Xeiam%20Formatter%202013.05.17.xml). If you're using IntelliJ, you can try using the Eclipse code formatter file with the [Eclipse Code Formatter Plugin](http://plugins.jetbrains.com/plugin/6546?pr=idea).
 
-#Please fork and develop on the "develop" branch!
+# Please fork and develop on the "develop" branch!
 
 ## Step 1
 Familiarize yourself with the data provider's API. What data is provided? What API to they have? In which format is the data returned? Do you need a login or key? Are there limitations on how often you can query the data? Create a file called api-specification.txt and take some notes.
@@ -44,3 +44,4 @@ Submit a pull request against the **develop** branch.
 
 # A Note About Error Handling
 
+The REST client that XChange uses (ResCU) provides a nice mechanism for handling returned JSON that has a different format than the expected valid JSON. See [this Wiki page](https://github.com/mmazi/rescu/wiki/Exception-handling) for more information.
