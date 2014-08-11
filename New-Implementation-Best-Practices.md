@@ -23,7 +23,7 @@ You will then find the returned raw JSON logged to the console on the line begin
 
 
 ## Step 4
-For each data file, create a corresponding Java object (DTO) that will contain all the data in the file. You can use http://jsongen.byingtondesign.com/ to speed up the process. Oh and make it immutable (see MtGoxTicker.java).
+For each data file, create a corresponding Java object (DTO) that will contain all the data in the file. You can use http://jsongen.byingtondesign.com/ to speed up the process. Oh and make it immutable (see [BitstampTicker.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitcoinium/src/main/java/com/xeiam/xchange/bitcoinium/dto/marketdata/BitcoiniumTicker.java)).
 
 ## Step 5
 Create JUnit tests to verify that the file-->Object works.
