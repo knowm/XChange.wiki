@@ -26,7 +26,7 @@ You will then find the returned raw JSON logged to the console on the line begin
 For each data file, create a corresponding Java object (DTO) that will contain all the data in the file. You can use http://jsongen.byingtondesign.com/ to speed up the process. Oh and make it immutable (see [BitstampTicker.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/com/xeiam/xchange/bitstamp/dto/marketdata/BitstampTicker.java)). There are examples of how to create DTOs that Jackson can unmarshall JSON into of varying complexity throughout the XChange project, so just look around for examples.
 
 ## Step 5
-Create JUnit tests to verify that the file-->DTO works (see [TickerJSONTest.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/test/java/com/xeiam/xchange/bitstamp/service/marketdata/TickerJSONTest.java)).
+Create JUnit tests to verify that the raw JSON to unmarshalled DTO works. See [TickerJSONTest.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/test/java/com/xeiam/xchange/bitstamp/service/marketdata/TickerJSONTest.java).
 
 ## Step 6
 Then you create an adapter class to take the provider-specific DTO (a raw DTO) and convert it into an XChange DTO. See [BitstampAdapters.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/com/xeiam/xchange/bitstamp/BitstampAdapters.java).
