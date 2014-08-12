@@ -5,13 +5,6 @@ XChange is a library providing a simple and consistent API for interacting with 
 
 [Code for the above chart](https://github.com/timmolter/XChange/blob/develop/xchange-examples/src/main/java/com/xeiam/xchange/examples/bitstamp/marketdata/DepthChartDemo.java)
 
-## Wiki Pages
-* [Exchange Support](https://github.com/timmolter/XChange/wiki/Exchange-Support)  
-* [Milestones](https://github.com/timmolter/XChange/wiki/Milestones)  
-* [Design Notes](https://github.com/timmolter/XChange/wiki/Design-Notes)  
-* [New Implementation Best Practices](https://github.com/timmolter/XChange/wiki/New-Implementation-Best-Practices)  
-* [Installing SSL Certificates into TrustStore](https://github.com/timmolter/XChange/wiki/Installing-SSL-Certificates-into-TrustStore)
-
 ## Team
 * [Tim Molter](https://github.com/timmolter) Lead developer
 
