@@ -12,7 +12,7 @@ X | No support due to exchange limitations
 Exchange | Type | Market Data | Trading  | Account | Notes
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [ANX](https://anxpro.com) | Bitcoin | Y | Y | Y 
-[Bitcurex](https://eur.bitcurex.com/) | Bitcoin | Y | N | N  
+[Bitcurex](https://bitcurex.com/) | Bitcoin | Y | N | N  
 [Bitfinex](https://bitfinex.com/) | BTC, LTC | Y | Y | Y | missing some demos, unit tests
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
 [Bittrex](https://www.bittrex.com/) | Altcoins | Y | Y | Y  
@@ -58,7 +58,6 @@ Exchange | demo | docs | notes
 ----- | ---- | ----- | ------
 ANX v2 | [ANX v2](http://anxv2.apiary.io) | [docs](http://docs.anxv2.apiary.io/)  | not really a demo but a server mockup. Traffic inspector available after signing up to apiary.io
 ANX v3 | [ANX v3](http://anxv3.apiary.io/) | [docs](http://docs.anxv3.apiary.io/) | see above
-Bitcurex 2.0 | [Bitcurex 2.0](http://betabitcurex.com) | [docs](https://betabitcurex.com/page/1479542-api/?lang=en) | Demo of future version, work in progress
 HitBTC | [Demo](http://demo-api.hitbtc.com/) | n/a | n/a
 
 
