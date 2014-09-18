@@ -40,6 +40,7 @@ Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Strea
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Coinfloor](http://coinfloor.co.uk/) | Bitcoin, altcoins | Y | Y | Y |
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | X | X |
+[HitBTC](https://hitbtc.com/) | Bitcoin, altcoins | N | N | X
 
 ## Data Providers
 Provider | Type | Implemented?  
@@ -58,7 +59,7 @@ Exchange | demo | docs | notes
 ----- | ---- | ----- | ------
 ANX v2 | [ANX v2](http://anxv2.apiary.io) | [docs](http://docs.anxv2.apiary.io/)  | not really a demo but a server mockup. Traffic inspector available after signing up to apiary.io
 ANX v3 | [ANX v3](http://anxv3.apiary.io/) | [docs](http://docs.anxv3.apiary.io/) | Server mockup for future release
-HitBTC | [Demo](http://demo-api.hitbtc.com/) | n/a | n/a
+HitBTC | [Demo](http://demo-api.hitbtc.com/) |[docs](http://hitbtc-com.github.io/hitbtc-api/) | 
 
 
 ## Potential Candidates
