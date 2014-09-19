@@ -38,6 +38,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 ## Exchanges (Streaming API)
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
+[Bitfinex](https://bitfinex.com/) | BTC, LTC | N | N | X |
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | X | X |
 [BTCChina](https://btcchina.com/) | Bitcoin | N | N | N  
 [Coinfloor](http://coinfloor.co.uk/) | Bitcoin, altcoins | Y | Y | Y |
