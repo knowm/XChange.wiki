@@ -25,7 +25,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Coinbase](https://coinbase.com) | Bitcoin | Y | Y | Y |
 [CryptoTrade](https://crypto-trade.com/) | Bitcoin, altcoins | Y | Y | Y | missing some demos
 [Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | Y | Y | Y | 
-[Justcoin](https://justcoin.com/en/) | BTC, LTC | Y | Y | Y   
+[Justcoin](https://justcoin.com/) | BTC, LTC | Y | Y | Y   
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y  
 [Poloniex](https://poloniex.com/) | Altcoins | Y | Y | Y  
 [Vault of Satoshi](https://www.vaultofsatoshi.com/) | Bitcoin, altcoins | Y | N | N | missing demos
@@ -38,9 +38,12 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 ## Exchanges (Streaming API)
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[Coinfloor](http://coinfloor.co.uk/) | Bitcoin, altcoins | Y | Y | Y |
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | X | X |
+[BTCChina](https://btcchina.com/) | Bitcoin | N | N | N  
+[Coinfloor](http://coinfloor.co.uk/) | Bitcoin, altcoins | Y | Y | Y |
+[Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | N | X | X | 
 [HitBTC](https://hitbtc.com/) | Bitcoin, altcoins | N | N | X
+[LakeBTC](https://lakebtc.com/) | Bitcoin, altcoins | N | X | X | 
 
 ## Data Providers
 Provider | Type | Implemented?  
