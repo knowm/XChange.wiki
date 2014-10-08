@@ -73,6 +73,11 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH HitBTC WebService Marketdata, Trades, Account API
 * MH itbit WebService Marketdata, Trades, Account API
 * MH LakeBTC WebService Marketdata API
+* MH BitKonan WebService Marketdata API
+* MH BitMarket WebService Marketdata API
+* MH BitVC WebService Marketdata, Trades, Account API
+* MH BTCCentral WebService Marketdata API
+* MH BTCTrade WebService Marketdata, Trades, Account API
 
 ## Milestone 12 (v2.2.0) 
 
