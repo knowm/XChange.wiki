@@ -12,12 +12,18 @@ X | No support due to exchange limitations
 Exchange | Type | Market Data | Trading  | Account | Notes
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [ANX](https://anxpro.com) | Bitcoin | Y | Y | Y 
+[Bitbay](https://bitbay.pl) | Bitcoin | Y | N | N 
 [Bitcurex](https://bitcurex.com/) | Bitcoin | Y | N | N  
 [Bitfinex](https://bitfinex.com/) | BTC, LTC | Y | Y | Y | missing some demos, unit tests
+[BitKonan](https://bitkonan.com/) | Bitcoin | Y | N | N | 
+[BitMarket](https://bitmarket.pl) | Bitcoin | Y | N | N | 
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
 [Bittrex](https://www.bittrex.com/) | Altcoins | Y | Y | Y  
+[BitVC](https://www.bitvc.com/) | Bitcoin | Y | Y | Y  | missing demos, unit tests
+[BTCCentral](https://paymium.com/) | Bitcoin | Y | N | N  
 [BTCChina](https://btcchina.com/) | Bitcoin | Y | Y | Y  
 [BTC-E](https://btc-e.com/) | Bitcoin, altcoins | Y | Y | Y 
+[BTCTrade](https://www.btctrade.com/) | Bitcoin, altcoins | Y | Y | Y 
 [Bter](https://bter.com/) | Bitcoin, altcoins | Y | Y | Y |    
 [CampBX](https://campbx.com/) | Bitcoin | Y | Y | Y  
 [CaVirtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N  
