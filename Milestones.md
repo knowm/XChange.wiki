@@ -66,10 +66,14 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH BTer WebService Marketdata, Trades, Account API
 * MH cex.io WebService Marketdata, Trades, Account API
 
-## Milestone 11 (v2.1.0)
+## Milestone 11 (v2.1.0)  (released October 8, 2014)
 
 * MH Cryptsy WebService Marketdata, Trades, Account API
 * MH Bitbay WebService Marketdata API
 * MH HitBTC WebService Marketdata, Trades, Account API
 * MH itbit WebService Marketdata, Trades, Account API
 * MH LakeBTC WebService Marketdata API
+
+## Milestone 12 (v2.2.0) 
+
+...
