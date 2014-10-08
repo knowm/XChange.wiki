@@ -85,4 +85,5 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 
 ## Milestone 12 (v2.2.0) 
 
-...
+* MH AtlasATS WebService Marketdata, Trades, Account API
+
