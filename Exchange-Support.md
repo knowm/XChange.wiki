@@ -21,7 +21,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Bittrex](https://www.bittrex.com/) | Altcoins | Y | Y | Y  
 [BitVC](https://www.bitvc.com/) | Bitcoin | Y | Y | Y  | missing demos, unit tests
 [BTCCentral](https://paymium.com/) | Bitcoin | Y | N | N  
-[BTCChina](https://btcchina.com/) | Bitcoin | Y | Y | Y  
+[BTCChina](https://btcchina.com/) | BTCCNY, LTCCNY, LTCBTC | Y | Y | Y  
 [BTC-E](https://btc-e.com/) | Bitcoin, altcoins | Y | Y | Y 
 [BTCTrade](https://www.btctrade.com/) | Bitcoin, altcoins | Y | Y | Y 
 [Bter](https://bter.com/) | Bitcoin, altcoins | Y | Y | Y |    
@@ -49,7 +49,7 @@ Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Strea
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [Bitfinex](https://bitfinex.com/) | BTC, LTC | N | N | X |
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | X | X |
-[BTCChina](https://btcchina.com/) | Bitcoin | N | N | N  
+[BTCChina](https://btcchina.com/) | BTCCNY, LTCCNY, LTCBTC | Y(Ticker, Trade, Depth) | Y(Order Status Only) | Y(Account Balance)  
 [Coinfloor](http://coinfloor.co.uk/) | Bitcoin, altcoins | Y | Y | Y |
 [Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | N | X | X | 
 [HitBTC](https://hitbtc.com/) | Bitcoin, altcoins | N | N | X
