@@ -63,7 +63,8 @@ XChange is a library providing a simple and consistent API for interacting with 
 Note: We've stopped maintaining this manual list of authors and now auto-generate the list from the git history. Please see the [AUTHORS](https://github.com/timmolter/XChange/blob/develop/AUTHORS) file for a complete list and the command to generate it.
 
 ## Known Projects Depending on XChange
-* [Multibit](https://github.com/jim618/multibit)
+* [MultiBit HD](https://github.com/bitcoin-solutions/multibit-hd)
+* [MultiBit Classic](https://github.com/jim618/multibit)
 * [Bitcoinium](https://github.com/veken0m/bitcoinium)
 * [bitcoinium.com](http://bitcoinium.com/)
 * [Coin Trader](https://github.com/timolson/cointrader)
