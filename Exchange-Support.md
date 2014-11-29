@@ -20,6 +20,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
 [Bittrex](https://www.bittrex.com/) | Altcoins | Y | Y | Y  
 [BitVC](https://www.bitvc.com/) | Bitcoin | Y | Y | Y  | missing demos, unit tests
+[Bleutrade](https://bleutrade.com/) | Bitcoin, altcoins | Y | Y | Y  | missing some demos, unit tests
 [BTCCentral](https://paymium.com/) | Bitcoin | Y | N | N  
 [BTCChina](https://btcchina.com/) | BTCCNY, LTCCNY, LTCBTC | Y | Y | Y  
 [BTC-E](https://btc-e.com/) | Bitcoin, altcoins | Y | Y | Y 
