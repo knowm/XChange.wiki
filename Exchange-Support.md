@@ -12,7 +12,7 @@ X | No support due to exchange limitations
 Exchange | Type | Market Data | Trading  | Account | Notes
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [ANX](https://anxpro.com) | Bitcoin | Y | Y | Y 
-[Bitbay](https://bitbay.pl) | Bitcoin | Y | N | N 
+[Bitbay](https://bitbay.pl/) | Bitcoin, altcoins | Y | N | N | 
 [Bitcurex](https://bitcurex.com/) | Bitcoin | Y | N | N  
 [Bitfinex](https://bitfinex.com/) | BTC, LTC | Y | Y | Y | missing some demos, unit tests
 [BitKonan](https://bitkonan.com/) | Bitcoin | Y | N | N | 
@@ -32,7 +32,6 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Cryptonit](https://cryptonit.net) | Bitcoin | Y | N | N |
 [CryptoTrade](https://crypto-trade.com/) | Bitcoin, altcoins | Y | Y | Y | missing some demos
 [Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | Y | Y | Y | 
-[Bitbay](https://bitbay.pl/) | Bitcoin, altcoins | Y | N | N | 
 [HitBTC](https://hitbtc.com/) | Bitcoin, altcoins | Y | Y | Y | 
 [itBit](https://www.itbit.com/) | Bitcoin, altcoins | Y | Y | Y | 
 [Justcoin](https://justcoin.com/) | BTC, LTC | Y | Y | Y |
