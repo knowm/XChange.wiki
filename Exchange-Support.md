@@ -13,6 +13,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [ANX](https://anxpro.com) | Bitcoin | Y | Y | Y 
 [Bitbay](https://bitbay.pl/) | Bitcoin, altcoins | Y | N | N | 
+[BitcoinToYou](https://www.bitcointoyou.com/) | BTC, LTC | P(12) | P(12) | P(12) | 
 [Bitcurex](https://bitcurex.com/) | Bitcoin | Y | N | N  
 [Bitfinex](https://bitfinex.com/) | BTC, LTC | Y | Y | Y | missing some demos, unit tests
 [BitKonan](https://bitkonan.com/) | Bitcoin | Y | N | N | 
