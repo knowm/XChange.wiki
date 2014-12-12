@@ -86,4 +86,6 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 ## Milestone 12 (v2.2.0) 
 
 * CH AtlasATS WebService Marketdata, Trades, Account API
-
+* MH Bleutrade WebService Marketdata, Trades, Account API
+* MH BitcoinToYou WebService Marketdata, Trades, Account API
+* MH Mercado Bitcoin WebService Marketdata, Trades, Account API
