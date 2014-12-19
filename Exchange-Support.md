@@ -11,7 +11,8 @@ X | No support due to exchange limitations
 ## Exchanges (Polling API)
 Exchange | Type | Market Data | Trading  | Account | Notes
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[ANX](https://anxpro.com) | Bitcoin | Y | Y | Y 
+[ANXv2](https://anxpro.com) | BTC, altcoins | Y | Y | Y 
+[ANXv3](https://anxpro.com) | BTC, altcoins | N | N | N 
 [Bitbay](https://bitbay.pl/) | Bitcoin, altcoins | Y | N | N | 
 [BitcoinToYou](https://www.bitcointoyou.com/) | BTC, LTC | P(12) | P(12) | P(12) | 
 [Bitcurex](https://bitcurex.com/) | Bitcoin | Y | N | N  
@@ -49,6 +50,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 ## Exchanges (Streaming API)
 Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
+[ANXv3](https://anxpro.com) | BTC, altcoins | N | N | N
 [Bitfinex](https://bitfinex.com/) | BTC, LTC | N | N | X |
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | X | X |
 [BTCChina](https://btcchina.com/) | BTCCNY, LTCCNY, LTCBTC | Y(Ticker, Trade, Depth) | Y(Order Status Only) | Y(Account Balance)  
