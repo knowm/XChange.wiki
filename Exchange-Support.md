@@ -11,8 +11,10 @@ X | No support due to exchange limitations
 ## Exchanges (Polling API)
 Exchange | Type | Market Data | Trading  | Account | Notes
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
+
 [ANXv2](https://anxpro.com) | BTC, altcoins | Y | Y | Y 
 [ANXv3](https://anxpro.com) | BTC, altcoins | N | N | N 
+[AtlasATS](https://www.atlasats.com/) | BTC, altcoins | P(?) | P(?) | P(?) | some code roughed in, but not complete
 [Bitbay](https://bitbay.pl/) | Bitcoin, altcoins | Y | N | N | 
 [BitcoinToYou](https://www.bitcointoyou.com/) | BTC, LTC | P(12) | P(12) | P(12) | 
 [Bitcurex](https://bitcurex.com/) | Bitcoin | Y | N | N  
