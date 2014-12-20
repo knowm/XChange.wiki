@@ -42,6 +42,9 @@ In the module "xchange-examples", add example classes to demo the new exchange A
 ## Step 9
 Submit a pull request against the **develop** branch.
 
+## Step 10
+Update the [Exchange Support](https://github.com/timmolter/XChange/wiki/Exchange-Support) page.
+
 # A Note About Error Handling
 
 The REST client that XChange uses (ResCU) provides a nice mechanism for handling returned JSON that has a different format than the expected valid JSON. See [this Wiki page](https://github.com/mmazi/rescu/wiki/Exception-handling) for more information.
