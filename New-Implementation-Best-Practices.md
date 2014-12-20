@@ -1,7 +1,5 @@
 If you'd like to add a new exchange, broker, or market data provider to XChange, you've come to the right page. Here we outline the steps for creating a new implementation from the ground up. It's actually not too hard and there are already lots of examples to copy and paste from as you go.
 
-**Note**: If you're using Eclipse, please import our code formatter [here](https://github.com/timmolter/XChange/blob/develop/etc/Xeiam%20Formatter%202013.05.17.xml). If you're using IntelliJ, you can try using the Eclipse code formatter file with the [Eclipse Code Formatter Plugin](http://plugins.jetbrains.com/plugin/6546?pr=idea).
-
 # Please fork and develop on the "develop" branch!
 
 ## Step 1
@@ -40,9 +38,13 @@ Put in all together in **two** exchange service classes, such as [BitstampMarket
 In the module "xchange-examples", add example classes to demo the new exchange API capabilities. See [TickerDemo.java](https://github.com/timmolter/XChange/blob/develop/xchange-examples/src/main/java/com/xeiam/xchange/examples/bitstamp/marketdata/TickerDemo.java).
 
 ## Step 9
-Submit a pull request against the **develop** branch.
+
+[Format the Code](https://github.com/timmolter/XChange/wiki/Code-Style) with the provided XChange code style format profiles.
 
 ## Step 10
+Submit a pull request against the **develop** branch.
+
+## Step 11
 Update the [Exchange Support](https://github.com/timmolter/XChange/wiki/Exchange-Support) page.
 
 # A Note About Error Handling
