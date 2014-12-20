@@ -89,3 +89,4 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH Bleutrade WebService Marketdata, Trades, Account API
 * MH BitcoinToYou WebService Marketdata, Trades, Account API
 * MH Mercado Bitcoin WebService Marketdata, Trades, Account API
+* MH remove JustCoin module
