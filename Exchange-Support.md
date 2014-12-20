@@ -11,7 +11,6 @@ X | No support due to exchange limitations
 ## Exchanges (Polling API)
 Exchange | Type | Market Data | Trading  | Account | Notes
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-
 [ANXv2](https://anxpro.com) | BTC, altcoins | Y | Y | Y 
 [ANXv3](https://anxpro.com) | BTC, altcoins | N | N | N 
 [AtlasATS](https://www.atlasats.com/) | BTC | P(?) | P(?) | P(?) | some code roughed in, but not complete
