@@ -15,7 +15,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [ANXv3](https://anxpro.com) | BTC, altcoins | N | N | N 
 [AtlasATS](https://www.atlasats.com/) | BTC | P(?) | P(?) | P(?) | some code roughed in, but not complete
 [Bitbay](https://bitbay.pl/) | Bitcoin, altcoins | Y | N | N | no unit tests
-[BitcoinToYou](https://www.bitcointoyou.com/) | BTC, LTC | P(12) | P(12) | P(12) | 
+[BitcoinToYou](https://www.bitcointoyou.com/) | BTC, LTC | Y | Y | Y | 
 [Bitcurex](https://bitcurex.com/) | Bitcoin | Y | N | N  
 [Bitfinex](https://bitfinex.com/) | BTC, LTC | Y | Y | Y | missing some demos, unit tests
 [BitKonan](https://bitkonan.com/) | Bitcoin | Y | N | N | 
@@ -23,7 +23,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
 [Bittrex](https://www.bittrex.com/) | Altcoins | Y | Y | Y  
 [BitVC](https://www.bitvc.com/) | Bitcoin | Y | Y | Y  | missing demos, unit tests
-[Bleutrade](https://bleutrade.com/) | Bitcoin, altcoins | P(12) | P(12) | P(12)  | missing some demos, unit tests
+[Bleutrade](https://bleutrade.com/) | Bitcoin, altcoins | Y | Y | Y  | missing some demos, unit tests
 [BTCCentral](https://paymium.com/) | Bitcoin | Y | N | N  
 [BTCChina](https://btcchina.com/) | BTCCNY, LTCCNY, LTCBTC | Y | Y | Y  
 [BTC-E](https://btc-e.com/) | Bitcoin, altcoins | Y | Y | Y 
@@ -41,7 +41,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Justcoin](https://justcoin.com/) | BTC, LTC | ~~Y~~ | ~~Y~~ | ~~Y~~ |
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y |
 [LakeBTC](https://lakebtc.com/) | Bitcoin, altcoins | Y | N | N | 
-[Mercado Bitcoin](https://www.mercadobitcoin.net) | BTC, LTC | P(12) | P(12) | P(12) |
+[Mercado Bitcoin](https://www.mercadobitcoin.net) | BTC, LTC | Y | Y | Y |
 [MintPal](https://www.mintpal.com/) | Bitcoin, altcoins | Y | N | N | 
 [OKCoin](https://www.okcoin.com/) | Bitcoin, altcoins | Y | Y | Y | missing demos, unit tests
 [Poloniex](https://poloniex.com/) | Altcoins | Y | Y | Y  
