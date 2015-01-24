@@ -50,3 +50,7 @@ Update the [Exchange Support](https://github.com/timmolter/XChange/wiki/Exchange
 # A Note About Error Handling
 
 The REST client that XChange uses (ResCU) provides a nice mechanism for handling returned JSON that has a different format than the expected valid JSON. See [this Wiki page](https://github.com/mmazi/rescu/wiki/Exception-handling) for more information.
+
+# Some "Rules" to Follow for Consistency
+
+1. Never set a `Date` field in a DTO to `new Date()`. The timestamp fields represent "server" timestamps and not a client computer's system time.
