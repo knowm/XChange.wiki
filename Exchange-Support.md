@@ -41,7 +41,6 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y |
 [LakeBTC](https://lakebtc.com/) | Bitcoin, altcoins | Y | N | N | 
 [Mercado Bitcoin](https://www.mercadobitcoin.net) | BTC, LTC | Y | Y | Y |
-[MintPal](https://www.mintpal.com/) | Bitcoin, altcoins | Y | N | N | 
 [OKCoin](https://www.okcoin.com/) | Bitcoin, altcoins | Y | Y | Y | missing demos, unit tests
 [Poloniex](https://poloniex.com/) | Altcoins | Y | Y | Y  
 [Vault of Satoshi](https://www.vaultofsatoshi.com/) | Bitcoin, altcoins | Y | Y | Y | missing some demos
