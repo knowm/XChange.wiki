@@ -15,7 +15,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [ANXv3](https://anxpro.com) | BTC, altcoins | N | N | N 
 [Bitbay](https://bitbay.pl/) | Bitcoin, LTC | Y | N | N | no unit tests
 [BitcoinToYou](https://www.bitcointoyou.com/) | BTC, LTC | Y | Y | Y | 
-[Bitcurex](https://bitcurex.com/) | Bitcoin | Y | N | N  
+[Bitcurex](https://bitcurex.com/) | Bitcoin | Y | N | Y  
 [Bitfinex](https://bitfinex.com/) | BTC, LTC | Y | Y | Y | missing some demos, unit tests
 [BitKonan](https://bitkonan.com/) | Bitcoin | Y | N | N | 
 [BitMarket](https://bitmarket.pl) | Bitcoin | Y | N | N | 
