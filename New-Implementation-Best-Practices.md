@@ -3,7 +3,7 @@ If you'd like to add a new exchange, broker, or market data provider to XChange,
 # Please fork and develop on the "develop" branch!
 
 ## Step 1
-Familiarize yourself with the data provider's API. What data is provided? What API to they have? In which format is the data returned? Do you need a login or key? Are there limitations on how often you can query the data? Create a file called api-specification.txt and take some notes.
+Familiarize yourself with the data provider's API. What data is provided? What API do they have? In which format is the data returned? Do you need a login or key? Are there limitations on how often you can query the data? Create a file called api-specification.txt and take some notes.
 
 ## Step 2
 Create a new Maven module for the data provider. Update the pom.xml file using existing pom.xml files as a template.
