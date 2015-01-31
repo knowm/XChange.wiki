@@ -26,7 +26,7 @@ For each data file, create a corresponding Java object (DTO) that will contain a
 ## Step 5
 Create JUnit tests to verify that the raw JSON to unmarshalled DTO works. See [TickerJSONTest.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/test/java/com/xeiam/xchange/bitstamp/service/marketdata/TickerJSONTest.java). The project uses FEST assertions, so please use these as well. [Here is a link](https://github.com/joel-costigliola/fest-examples/blob/master/src/test/java/org/fest/assertions/examples/BasicAssertionsExamples.java) which shows lots of FEST assertion examples.
 
-Name all test classes with the follwing pattern: *"DTO class name"*Test.java, e.g. CoinfloorOrderbookTest.java.
+Name all test classes with the follwing pattern: *"DTO class name"*Test.java, e.g. *CoinfloorOrderbook*Test.java.
 
 ## Step 6
 Then you create an adapter class to take the provider-specific DTO (a raw DTO) and convert it into an XChange DTO. See [BitstampAdapters.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/com/xeiam/xchange/bitstamp/BitstampAdapters.java).
