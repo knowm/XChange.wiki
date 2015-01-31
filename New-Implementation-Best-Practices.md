@@ -26,7 +26,7 @@ For each data file, create a corresponding Java object (DTO) that will contain a
 ## Step 5
 Create JUnit tests to verify that the raw JSON to unmarshalled DTO works. See [TickerJSONTest.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/test/java/com/xeiam/xchange/bitstamp/service/marketdata/TickerJSONTest.java). The project uses FEST assertions, so please use these as well. [Here is a link](https://github.com/joel-costigliola/fest-examples/blob/master/src/test/java/org/fest/assertions/examples/BasicAssertionsExamples.java) which shows lots of FEST assertion examples.
 
-Name all test classes with the follwing pattern: *"DTO class name"*Test.java, e.g. *CoinfloorOrderbook*Test.java.
+Name all test classes with the following pattern: *"DTO class name"*Test.java, e.g. *CoinfloorOrderbook*Test.java.
 
 ## Step 6
 Then you create an adapter class to take the provider-specific DTO (a raw DTO) and convert it into an XChange DTO. See [BitstampAdapters.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/com/xeiam/xchange/bitstamp/BitstampAdapters.java).
@@ -37,16 +37,23 @@ And unit test that too (see [BitstampAdapterTest.java](https://github.com/timmol
 Put in all together in **two** exchange service classes, such as [BitstampMarketDataService.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/com/xeiam/xchange/bitstamp/service/polling/BitstampMarketDataService.java) and [BitstampMarketDataServiceRaw.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/com/xeiam/xchange/bitstamp/service/polling/BitstampMarketDataServiceRaw.java). The *Raw class should fetch the JSON and deserialize it into exchange-specific DTOs. The non-*Raw class should use the *Raw class to get the exchange-specific DTOs and convert them to XChange-specific DTOs.
 
 ## Step 8
+
 In the module "xchange-examples", add example classes to demo the new exchange API capabilities. See [TickerDemo.java](https://github.com/timmolter/XChange/blob/develop/xchange-examples/src/main/java/com/xeiam/xchange/examples/bitstamp/marketdata/TickerDemo.java).
 
 ## Step 9
 
-[Format the Code](https://github.com/timmolter/XChange/wiki/Code-Style) with the provided XChange code style format profiles.
+Create a single integration test class with a minimum of one test method that polls for a ticker at the exchange. This acts as an integration test for the exchange and catches any problems with the exchange itself. To run all unit tests WITHOUT running the integration test use `mvn clean test`. To run all unit tests WITH the integration test use `mvn clean verify`.
+
+Name all integration test classes with the following pattern: *"DTO class name"*Integration.java, e.g. *CoinfloorOrderbook*Test.java.
 
 ## Step 10
-Submit a pull request against the **develop** branch.
+
+[Format the Code](https://github.com/timmolter/XChange/wiki/Code-Style) with the provided XChange code style format profiles.
 
 ## Step 11
+Submit a pull request against the **develop** branch.
+
+## Step 12
 Update the [Exchange Support](https://github.com/timmolter/XChange/wiki/Exchange-Support) page.
 
 # A Note About Error Handling
