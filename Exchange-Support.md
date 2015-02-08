@@ -37,13 +37,11 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | Y | Y | Y | 
 [HitBTC](https://hitbtc.com/) | Bitcoin, altcoins | Y | Y | Y | 
 [itBit](https://www.itbit.com/) | Bitcoin, altcoins | Y | Y | Y | 
-[Justcoin](https://justcoin.com/) | BTC, LTC | ~~Y~~ | ~~Y~~ | ~~Y~~ |
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y |
 [LakeBTC](https://lakebtc.com/) | Bitcoin, altcoins | Y | N | N | 
 [Mercado Bitcoin](https://www.mercadobitcoin.net) | BTC, LTC | Y | Y | Y |
 [OKCoin](https://www.okcoin.com/) | Bitcoin, altcoins | Y | Y | Y | missing demos, unit tests
 [Poloniex](https://poloniex.com/) | Altcoins | Y | Y | Y  
-[Vault of Satoshi](https://www.vaultofsatoshi.com/) | Bitcoin, altcoins | Y | Y | Y | missing some demos
 [Vircurex](https://vircurex.com/) | Bitcoin, altcoins | Y | Y | Y | missing demos, unit tests
 
 ## Exchanges (Streaming API)
