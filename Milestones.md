@@ -83,7 +83,7 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH MintPal WebService Marketdata API
 * MH OKCoin WebService Marketdata, Trades, Account API
 
-## Milestone 12 (v2.2.0) 
+## Milestone 12 (v3.0.0)   (released February 8, 2015)
 
 * CH AtlasATS WebService Marketdata, Trades, Account API
 * MH Bleutrade WebService Marketdata, Trades, Account API
@@ -91,3 +91,6 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH Mercado Bitcoin WebService Marketdata, Trades, Account API
 * MH remove JustCoin module
 * MH remove Vault of Satoshi module
+* MH remove MintPal module
+
+## Milestone 13 (v3.1.0)
