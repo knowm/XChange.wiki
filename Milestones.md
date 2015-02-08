@@ -94,3 +94,5 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH remove MintPal module
 
 ## Milestone 13 (v3.1.0)
+
+* CH Bitso WebService Marketdata, Trades, Account API
