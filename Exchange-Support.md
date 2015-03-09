@@ -78,6 +78,10 @@ HitBTC | [Demo](http://demo-api.hitbtc.com/) |[docs](http://hitbtc-com.github.io
 
 ## Potential Candidates
 
+### cointrader.net
+a promising new exchange from the folks who launched the world's first bitcoin ATM in Vancouver
+API Documentation at http://docs.cointrader.apiary.io/
+
 ### bitcoin.de
 They don't seem to provide any kind of REST api. Since they don't hold traders' funds and fiat payments must be done via international bank transfers, they are probably a less interesting trading platform.
 
