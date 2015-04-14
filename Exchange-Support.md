@@ -33,6 +33,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [CaVirtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N  
 [cex.io](https://cex.io/) | Bitcoin, altcoins | Y | Y | Y | missing unit tests
 [Coinbase](https://coinbase.com) | Bitcoin | Y | Y | Y |
+[Coinmate](https://coinmate.io) | Bitcoin | Y | Y | Y |
 [Cryptonit](https://cryptonit.net) | Bitcoin | Y | N | N |
 [CryptoTrade](https://crypto-trade.com/) | Bitcoin, altcoins | Y | Y | Y | missing some demos
 [Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | Y | Y | Y | 
