@@ -24,7 +24,7 @@ You will then find the returned raw JSON logged to the console on the line begin
 For each data file, create a corresponding Java object (DTO) that will contain all the data in the file. You can use http://www.jsonschema2pojo.org/ to speed up the process. Oh, and make it immutable (see [BitstampTicker.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/com/xeiam/xchange/bitstamp/dto/marketdata/BitstampTicker.java)). There are examples of how to create DTOs that Jackson can unmarshall JSON into of varying complexity throughout the XChange project, so just look around for examples.
 
 ## Step 5
-Create JUnit tests to verify that the raw JSON to unmarshalled DTO works. See [TickerJSONTest.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/test/java/com/xeiam/xchange/bitstamp/service/marketdata/TickerJSONTest.java). The project uses FEST assertions, so please use these as well. [Here is a link](https://github.com/joel-costigliola/fest-examples/blob/master/src/test/java/org/fest/assertions/examples/BasicAssertionsExamples.java) which shows lots of FEST assertion examples.
+Create JUnit tests to verify that the raw JSON to unmarshalled DTO works. See [TickerJSONTest.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/test/java/com/xeiam/xchange/bitstamp/dto/marketdata/TickerJSONTest.java). The project uses FEST assertions, so please use these as well. [Here is a link](https://github.com/joel-costigliola/fest-examples/blob/master/src/test/java/org/fest/assertions/examples/BasicAssertionsExamples.java) which shows lots of FEST assertion examples.
 
 Name all test classes with the following pattern: *"DTO class name"*Test.java, e.g. *CoinfloorOrderbook*Test.java.
 
