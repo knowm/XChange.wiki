@@ -38,7 +38,7 @@ Put it all together in **two** exchange service classes, such as [BitstampMarket
 
 ## Step 8
 
-In the module "xchange-examples", add example classes to demo the new exchange API capabilities. See [TickerDemo.java](https://github.com/timmolter/XChange/blob/develop/xchange-examples/src/main/java/com/xeiam/xchange/examples/bitstamp/marketdata/TickerDemo.java).
+In the module "xchange-examples", add example classes to demo the new exchange API capabilities. See [TickerDemo.java](https://github.com/timmolter/XChange/blob/develop/xchange-examples/src/main/java/com/xeiam/xchange/examples/bitstamp/marketdata/BitstampTickerDemo.java).
 
 ## Step 9
 
