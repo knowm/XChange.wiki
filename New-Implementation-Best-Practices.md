@@ -42,7 +42,7 @@ In the module "xchange-examples", add example classes to demo the new exchange A
 
 ## Step 9
 
-Create a single integration test class with a minimum of one test method that polls for a ticker at the exchange. This acts as an integration test for the exchange and catches any problems with the exchange itself. To run all unit tests WITHOUT running the integration test use `mvn clean test`. To run all unit tests WITH the integration test use `mvn clean verify -DskipIntegrationTests=false`.
+Create a single integration test class with a minimum of one test method that polls for a ticker at the exchange. This acts as an integration test for the exchange and catches any problems with the exchange itself. When creating the test class, put `Integration` at the end of the class name (i.e. `AccountInfoFetchIntegration.java`). This is how to designate it as an integration test class. To run all unit tests WITHOUT running the integration test use `mvn clean test`. To run all unit tests WITH the integration test use `mvn clean verify -DskipIntegrationTests=false`.
 
 Name all integration test classes with the following pattern: *"DTO class name"*Integration.java, e.g. *CoinfloorOrderbook*Test.java.
 
