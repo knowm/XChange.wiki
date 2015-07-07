@@ -77,7 +77,7 @@ Exchange | demo | docs | notes
 ANX v2 | [ANX v2](http://anxv2.apiary.io) | [docs](http://docs.anxv2.apiary.io/)  | not really a demo but a server mockup. Traffic inspector available after signing up to apiary.io
 ANX v3 | [ANX v3](http://anxv3.apiary.io/) | [docs](http://docs.anxv3.apiary.io/) | Server mockup for future release
 HitBTC | [Demo](http://demo-api.hitbtc.com/) |[docs](http://hitbtc-com.github.io/hitbtc-api/) | 
-Cryptsy | | [Cryptsy v2](https://www.cryptsy.com/pages/apiv2) | Beta
+Cryptsy | | [v2](https://www.cryptsy.com/pages/apiv2) | Beta
 
 ## Potential Candidates
 
