@@ -42,6 +42,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y |
 [LakeBTC](https://lakebtc.com/) | Bitcoin, altcoins | Y | N | N | 
 [Mercado Bitcoin](https://www.mercadobitcoin.net) | BTC, LTC | Y | Y | Y |
+[meXBT](https://mexbt.com) | Bitcoin | Y | Y | Y |
 [OKCoin](https://www.okcoin.com/) | Bitcoin, altcoins | Y | Y | Y | missing demos, unit tests
 [Poloniex](https://poloniex.com/) | Altcoins | Y | Y | Y  
 [Vircurex](https://vircurex.com/) | Bitcoin, altcoins | Y | Y | Y | missing demos, unit tests
@@ -58,6 +59,7 @@ Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Strea
 [Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | N | X | X | 
 [HitBTC](https://hitbtc.com/) | Bitcoin, altcoins | N | N | X
 [LakeBTC](https://lakebtc.com/) | Bitcoin, altcoins | N | X | X | 
+[meXBT](https://mexbt.com/) | Bitcoin | Y | X | X | 
 
 ## Data Providers
 Provider | Type | Implemented?  
