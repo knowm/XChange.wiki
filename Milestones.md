@@ -93,6 +93,17 @@ Developers should refer to the [Design Notes](https://github.com/timmolter/XChan
 * MH remove Vault of Satoshi module
 * MH remove MintPal module
 
-## Milestone 13 (v3.1.0)
+## Milestone 13 (v3.1.0)   (released August 9, 2015)
 
-* CH Bitso WebService Marketdata, Trades, Account API
+* MH Bitso WebService Marketdata, Trades, Account API
+* MH Coinmate WebService Marketdata, Trades, Account API
+* MH Independent Reserve WebService Marketdata, Trades, Account API
+* MH Quoine WebService Marketdata, Trades, Account API
+* MH bitcoin.de WebService Marketdata, Trades, Account API
+* MH Coinbase WebService Marketdata, Trades, Account API
+* MH MexBT WebService Marketdata, Trades, Account API
+* MH GateCoin WebService Marketdata, Trades, Account API
+
+## Milestone 14 (v4.0.0)  
+
+see 4.0.0 Wishlist <https://github.com/timmolter/XChange/issues/933>
