@@ -13,12 +13,14 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------   
 [ANXv2](https://anxpro.com) | BTC, altcoins | Y | Y | Y 
 [ANXv3](https://anxpro.com) | BTC, altcoins | N | N | N 
+[Atlas ATS](https://atlasats.com) | BTC, altcoins | N | N | N | partial implementation only
 [Bitbay](https://bitbay.pl/) | Bitcoin, LTC | Y | N | N | no unit tests
-[BitcoinToYou](https://www.bitcointoyou.com/) | BTC, LTC | Y | Y | Y | 
+[bitcoin.de](https://bitcoin.de) | Bitcoin, LTC | Y | N | N | no unit tests
 [Bitcurex](https://bitcurex.com/) | Bitcoin | Y | N | N  
 [Bitfinex](https://bitfinex.com/) | BTC, LTC | Y | Y | Y | missing some demos, unit tests
 [BitKonan](https://bitkonan.com/) | Bitcoin | Y | N | N | 
 [BitMarket](https://bitmarket.pl) | Bitcoin | Y | N | N | 
+[Bitso](https://bitso.com) | Bitcoin | Y | N | N | 
 [Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | Y | Y  
 [Bittrex](https://www.bittrex.com/) | Altcoins | Y | Y | Y  
 [BitVC](https://www.bitvc.com/) | Bitcoin | Y | Y | Y  | missing demos, unit tests
@@ -32,19 +34,33 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [CampBX](https://campbx.com/) | Bitcoin | Y | Y | Y  
 [CaVirtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N  
 [cex.io](https://cex.io/) | Bitcoin, altcoins | Y | Y | Y | missing unit tests
+[Clevercoin](https://clevercoin.com/) | Bitcoin, altcoins | Y | Y | Y | missing unit tests
 [Coinbase](https://coinbase.com) | Bitcoin | Y | Y | Y |
+[Coinbase Exchange](https://coinbase.com) | Bitcoin | Y | Y | Y |
+[Coinfloor](https://coinfloor.co.uk/) | Bitcoin | Y | Y | Y |
 [Coinmate](https://coinmate.io) | Bitcoin | Y | Y | Y |
+[Coinsetter](https://www.coinsetter.com/) | Bitcoin | Y | Y | Y |
+[Cointrader](https://www.cointrader.net/) | Bitcoin | Y | Y | Y |
 [Cryptonit](https://cryptonit.net) | Bitcoin | Y | N | N |
-[CryptoTrade](https://crypto-trade.com/) | Bitcoin, altcoins | Y | Y | Y | missing some demos
 [Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | Y | Y | Y | 
+[EmpoEX](https://empoex.com/) | Bitcoin, LTC | Y | Y | Y | 
+[GateCoin](https://gatecoin.com/) | Bitcoin | Y | Y | Y | 
 [HitBTC](https://hitbtc.com/) | Bitcoin, altcoins | Y | Y | Y | 
+[Huobi](https://www.huobi.com/) | Bitcoin | Y | Y | Y | 
+[Independent Reserve](https://www.independentreserve.com/) | Bitcoin | Y | Y | Y | 
 [itBit](https://www.itbit.com/) | Bitcoin, altcoins | Y | Y | Y | 
+[Jubi](http://www.jubi.com/) | Bitcoin, altcoins | Y | N | N | 
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y |
 [LakeBTC](https://lakebtc.com/) | Bitcoin, altcoins | Y | N | N | 
+[LoyalBit](https://www.loyalbit.com/) | Bitcoin | Y | Y | Y | 
 [Mercado Bitcoin](https://www.mercadobitcoin.net) | BTC, LTC | Y | Y | Y |
 [meXBT](https://mexbt.com) | Bitcoin | Y | Y | Y |
 [OKCoin](https://www.okcoin.com/) | Bitcoin, altcoins | Y | Y | Y | missing demos, unit tests
 [Poloniex](https://poloniex.com/) | Altcoins | Y | Y | Y  
+[Quoine](https://www.quoine.com/) | Bitcoin | Y | Y | Y  
+[Ripple](https://ripple.com/) | Bitcoin, altcoins | Y | Y | Y  
+[Taurus](https://www.taurusexchange.com/) | Bitcoin | Y | Y | Y  
+[The Rock](https://www.therocktrading.com/) | Bitcoin, altcoins | Y | Y | Y  
 [Vircurex](https://vircurex.com/) | Bitcoin, altcoins | Y | Y | Y | missing demos, unit tests
 [Yacuna](https://yacuna.com/) | Bitcoin, altcoins | Y | N | N | Public market data only
 
