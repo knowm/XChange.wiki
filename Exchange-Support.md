@@ -124,3 +124,6 @@ http://inbitbox.github.io/rest/
 
 ### ICBIT
 Streaming API available: https://icbit.se/api
+
+### Crypto Facilities
+https://www.cryptofacilities.com/derivatives/HelpAPI
