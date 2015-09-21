@@ -63,3 +63,4 @@ The REST client that XChange uses (ResCU) provides a nice mechanism for handling
 # Some "Rules" to Follow for Consistency
 
 1. Never set a `Date` field in a DTO to `new Date()`. The timestamp fields represent "server" timestamps and not a client computer's system time.
+1. Please include exchange name (or specific component name) in the commit message, if it is not common. Like this: `[btce] Removed unnecessary code`
