@@ -130,3 +130,6 @@ https://www.cryptofacilities.com/derivatives/HelpAPI
 
 ### FoxBit
 https://foxbit.exchange/
+
+### c-cex.com 
+https://c-cex.com/t/api_pub.html?a=getmarkets
