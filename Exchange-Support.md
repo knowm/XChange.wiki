@@ -73,7 +73,7 @@ Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Strea
 [BTCChina](https://btcchina.com/) | BTCCNY, LTCCNY, LTCBTC | Y(Ticker, Trade, Depth) | Y(Order Status Only) | Y(Account Balance)  
 [Coinfloor](http://coinfloor.co.uk/) | Bitcoin, altcoins | Y | Y | Y |
 [Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | N | X | X | 
-[HitBTC](https://hitbtc.com/) | Bitcoin, altcoins | N | N | X
+[HitBTC](https://hitbtc.com/) | Bitcoin, altcoins | N(partial) | N | X
 [LakeBTC](https://lakebtc.com/) | Bitcoin, altcoins | N | X | X | 
 [meXBT](https://mexbt.com/) | Bitcoin | Y | X | X | 
 
