@@ -17,9 +17,20 @@ Is responsible for creating Exchange implementations based on details provided i
 The main point of interaction. This interface provided to consuming applications, which will use this to access the various services supported by the exchange by calling one of the supporting getters.  Exchanges may implement this interface by extending `BaseExchange`.
 
 ### ExchangeServices
-- `PollingMarketDataService`, `StreamingExchangeService`, `PollingTradeService`, `PollingAccountService`
+- `BasePollingService`
+  - `PollingMarketDataService`
+  - `PollingTradeService`
+  - `PollingAccountService`
+- `StreamingExchangeService`
 
-The entry point to an exchange service (e.g. listing market prices against a particular symbol etc). could be synchronous (blocking) or asynchronous (non-blocking) depending on the requirement.  Implementations of these services all extend `BaseExchangeService`, typically via `BasePollingExchangeService` or `BaseWebSocketExchangeService`.  A service is encouraged to have two implementations, one which provides the raw data from the exchange, and one which coerces this data into standard DTOs and implements one of these interfaces.
+Interfaces which are the entry point to an exchange service (e.g. listing market prices against a particular symbol etc), could be synchronous (blocking) or asynchronous (non-blocking) depending on the requirement.
+
+Implementations of these service extend provide base classes:
+- `BaseExchangeService`
+  - `BasePollingExchangeService`
+  - `BaseWebSocketExchangeService`
+
+A service is encouraged to have two implementations, one which provides the raw data from the exchange, and one which coerces this data into standard DTOs and implements one of the Service interfaces.
 
 ### DTOs
 Standard DTOs for encoding a message to and from the exchange. Treated as immutable.
