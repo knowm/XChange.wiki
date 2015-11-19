@@ -25,7 +25,7 @@ The main point of interaction. This interface provided to consuming applications
 
 Interfaces which are the entry point to an exchange service (e.g. listing market prices against a particular symbol etc), could be synchronous (blocking) or asynchronous (non-blocking) depending on the requirement.
 
-Implementations of these service extend provide base classes:
+Implementations of these service extend provided core base classes:
 - `BaseExchangeService`
   - `BasePollingExchangeService`
   - `BaseWebSocketExchangeService`
