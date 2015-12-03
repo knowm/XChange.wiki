@@ -17,4 +17,6 @@ The main code formatting aspects are as follows:
 | line breaks | Unix (\n) |
 | Continuation indent | 4 |
 
-
+## Instructions
+### IntelliJ IDEA
+Copy the file XChange_Idea_2014_12.xml to the config/codestyles subfolder of your Idea home directory.  Restart Idea, and set this scheme in File -> Settings -> Editor -> Code Style.
