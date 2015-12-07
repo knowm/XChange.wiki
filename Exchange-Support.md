@@ -41,6 +41,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Coinmate](https://coinmate.io) | Bitcoin | Y | Y | Y |
 [Coinsetter](https://www.coinsetter.com/) | Bitcoin | Y | Y | Y |
 [Cointrader](https://www.cointrader.net/) | Bitcoin | Y | Y | Y |
+[CryptoFacilities](https://www.cryptofacilities.com) | Bitcoin, derivatives | Y | Y | Y |
 [Cryptonit](https://cryptonit.net) | Bitcoin | Y | N | N |
 [Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | Y | Y | Y | 
 [EmpoEX](https://empoex.com/) | Bitcoin, LTC | Y | Y | Y | 
