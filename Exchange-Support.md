@@ -43,7 +43,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Cointrader](https://www.cointrader.net/) | Bitcoin | Y | Y | Y |
 [Crypto Facilities](https://www.cryptofacilities.com) | Bitcoin, derivatives | Y | Y | Y |
 [Cryptonit](https://cryptonit.net) | Bitcoin | Y | N | N |
-[Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | Y | Y | Y | 
+[Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | Y | Y | Y | Exchange is offline.
 [EmpoEX](https://empoex.com/) | Bitcoin, LTC | Y | Y | Y | 
 [GateCoin](https://gatecoin.com/) | Bitcoin | Y | Y | Y | 
 [HitBTC](https://hitbtc.com/) | Bitcoin, altcoins | Y | Y | Y | 
@@ -134,3 +134,6 @@ https://foxbit.exchange/
 
 ### c-cex.com 
 https://c-cex.com/t/api_pub.html?a=getmarkets
+
+### bit-x.com
+https://bit-x.com/guide/api
