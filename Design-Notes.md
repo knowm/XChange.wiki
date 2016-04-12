@@ -33,7 +33,17 @@ Implementations of these service extend provided core base classes:
 A service is encouraged to have two implementations, one which provides the raw data from the exchange, and one which coerces this data into standard DTOs and implements one of the Service interfaces.
 
 ### DTOs
-Standard DTOs for encoding a message to and from the exchange. Treated as immutable.
+Standard DTOs for encoding a message to and from the exchange. Treated as immutable. Note that null timestamps are common and not a bug. Timestamps in DTOs represent a timestamp given from the server's JSON response, and if it's not given, the DTO contains a null timestamp.
 
+### SynchronizedValueFactory
+
+The REST client that XChange uses is [ResCU](https://github.com/mmazi/rescu), which was originally integrated directly into XChange, but later split off into it's own separate library. Once nice feature that was later integrated into ResCU is nonce handling, required by many exchanges. The nonce factory used to create a nonce value. Allows services to accept a placeholder that is replaced with generated value just before message is serialized and sent. If a method of a rest accepts ValueFactory as a parameter, it's evaluated, the message is serialized and sent in a single synchronized block. 
+
+If required by the exchange, the XChange implementation should preferably use `SynchronizedValueFactory`. This requires two steps:
+
+1.  In the exchange's `BaseExchange` implementation (see `ANXExchange` for example) the `getNonceFactory()` should be implemented and a concrete `SynchronizedValueFactory<T>` instance should be returned. There are many `SynchronizedValueFactory<T>` implementations to chose from in `com.xeiam.xchange.utils.nonce`. 
+1. In the REST interface class (see `ANXV2` for example) the `SynchronizedValueFactory<T>` implementation should be passed as a parameter.
+
+  
 ## Where next?
 [See here for a list of completed and planned milestones](https://github.com/timmolter/XChange/wiki/Milestones)
