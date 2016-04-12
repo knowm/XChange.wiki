@@ -41,9 +41,10 @@ The REST client that XChange uses is [ResCU](https://github.com/mmazi/rescu), wh
 
 If required by the exchange, the XChange implementation should preferably use `SynchronizedValueFactory`. This requires two steps:
 
-1.  In the exchange's `BaseExchange` implementation (see `ANXExchange` for example) the `getNonceFactory()` should be implemented and a concrete `SynchronizedValueFactory<T>` instance should be returned. There are many `SynchronizedValueFactory<T>` implementations to chose from in `com.xeiam.xchange.utils.nonce`. 
+1. In the exchange's `BaseExchange` implementation (see `ANXExchange` for example) the `getNonceFactory()` should be implemented and a concrete `SynchronizedValueFactory<T>` instance should be returned. There are many `SynchronizedValueFactory<T>` implementations to chose from in `com.xeiam.xchange.utils.nonce`. 
 1. In the REST interface class (see `ANXV2` for example) the `SynchronizedValueFactory<T>` implementation should be passed as a parameter.
 
+Each `BaseExchange` implementation hard-codes a `SynchronizedValueFactory<T>` instance. If you want to **change the  `SynchronizedValueFactory<T>` instance used**, you'll need to create your own subclass of `BaseExchange` and provide your preferred `SynchronizedValueFactory<T>` instance by overriding the `getNonceFactory()` method to your liking, using a different nonce factory provided in `com.xeiam.xchange.utils.nonce` or one of your own implementations.
   
 ## Where next?
 [See here for a list of completed and planned milestones](https://github.com/timmolter/XChange/wiki/Milestones)
