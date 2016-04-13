@@ -37,7 +37,7 @@ Standard DTOs for encoding a message to and from the exchange. Treated as immuta
 
 ### SynchronizedValueFactory
 
-The REST client that XChange uses is [ResCU](https://github.com/mmazi/rescu), which was originally integrated directly into XChange, but later split off into it's own separate library. Once nice feature that was later integrated into ResCU is nonce handling, required by many exchanges. The nonce factory used to create a nonce value. Allows services to accept a placeholder that is replaced with generated value just before message is serialized and sent. If a method of a rest accepts ValueFactory as a parameter, it's evaluated, the message is serialized and sent in a single synchronized block. 
+The REST client that XChange uses is [ResCU](https://github.com/mmazi/rescu), which was originally integrated directly into XChange, but later split off into it's own separate library. One nice feature that was later integrated into ResCU is nonce handling, required by many exchanges. The nonce factory used to create a nonce value. Allows services to accept a placeholder that is replaced with generated value just before message is serialized and sent. If a method of a rest accepts ValueFactory as a parameter, it's evaluated, the message is serialized and sent in a single synchronized block. 
 
 If required by the exchange, the XChange implementation should preferably use `SynchronizedValueFactory`. This requires two steps:
 
