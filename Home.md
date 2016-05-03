@@ -69,6 +69,7 @@ Note: We've stopped maintaining this manual list of authors and now auto-generat
 * [bitcoinium.com](http://bitcoinium.com/)
 * [Coin Trader](https://github.com/timolson/cointrader)
 * [zTrader](https://play.google.com/store/apps/details?id=co.bandicoot.ztrader )
+* [BTCAvgWidget](https://play.google.com/store/apps/details?id=com.jmaciak.btcavgwidget)
 
 ## Bounties
 
