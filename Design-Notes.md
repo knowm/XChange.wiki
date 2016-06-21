@@ -18,7 +18,7 @@ The main point of interaction. This interface provided to consuming applications
 
 ### Exchange Metadata
 
-Exchange metadata such as currency pairs, max polling rates, scaling factors, fees, minimum amounts etc. is loaded and stored at the `Exchange` level as opposed to the `Service` level. The information is loaded at the time of the creation of the exchange, and is stored in a `ExchangeMetaData` object. A convenience method `List<CurrencyPair> getExchangeSymbols()` is provided to just access the `CurrencyPair`s. `ExchangeMetaData getExchangeMetaData()` can be called to get all the meta data.
+Exchange metadata such as currency pairs, max polling rates, scaling factors, fees, minimum amounts etc. is loaded and stored at the `Exchange` level as opposed to the `Service` level. The information is loaded at the time of the creation of the exchange, and is stored in a `ExchangeMetaData` object. A convenience method `List<CurrencyPair> getExchangeSymbols()` is provided to just access the `CurrencyPair`s. `exchange.getExchangeMetaData()` can be called to get all the meta data.
 
 Since different exchange provide different amounts of meta data via an API call ranging from none to everything (can be all in one API endpoint or a combination of several API endpoints), XChange handles this in the following way:
 
