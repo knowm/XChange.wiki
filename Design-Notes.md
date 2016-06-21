@@ -16,6 +16,18 @@ Is responsible for creating Exchange implementations based on details provided i
 ### Exchange 
 The main point of interaction. This interface provided to consuming applications, which will use this to access the various services supported by the exchange by calling one of the supporting getters.  Exchanges may implement this interface by extending `BaseExchange`.
 
+### Exchange Metadata
+
+Exchange metadata such as currency pairs, max polling rates, scaling factors, fees, minimum amounts etc. is loaded and stored at the `Exchange` level as opposed to the `Service` level. The information is loaded at the time of the creation of the exchange, and is stored in a `ExchangeMetaData` object. A convenience method `List<CurrencyPair> getExchangeSymbols()` is provided to just access the `CurrencyPair`s. `ExchangeMetaData getExchangeMetaData()` can be called to get all the meta data.
+
+Since different exchange provide different amounts of meta data via an API call ranging from none to everything (can be all in one API endpoint or a combination of several API endpoints), XChange handles this in the following way:
+
+1. During creation of the `Exchange`, a JSON file is loaded from the classpath, which is a hardcoded JSON structure containing the exchange's meta data. This is usually provided for exchanges that don't provide meta data via an API endpoint or they provide just limited data.
+1. During creation of the `Exchange`, a path to a JSON file can be given to override the default JSON file shipped with XChange. You may want to provide your own metadata file for several reasons including a) the shipped JSON file is outdated, b) you want to tweak the data for various reasons or c) the shipped JSON file is incomplete.
+1. During creation of the `Exchange`, `remoteInit()` is called. The exact implementation of this method can vary between exchanges, but the main idea is to load the meta data via remote API calls, to build the `ExchangeMetaData`. The implementations are encouraged to override the data loaded via the hard-coded JSON file and supplement data from the JSON file when/if it is missing from the API endpoint calls.
+
+Code that needs the meta data should call the access methods on the `Exchange` object.
+
 ### ExchangeServices
 - `BasePollingService`
   - `PollingMarketDataService`
