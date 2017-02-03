@@ -50,8 +50,8 @@ One of the first things you may want to do is import XChange into Eclipse and ru
 
 	XChange is a "multi-module" Maven project. In `xchange-parent`, you will find `pom.xml` and it references all the child modules, which all have their own `pom.xml`. 
 
-3. Dig down into `xchange-examples` --> `com.xeiam.xchange.examples.bitstamp.marketdata.TickerDemo.java`. 
-4. Run `com.xeiam.xchange.examples.bitstamp.marketdata.TickerDemo.java` by right-clicking on it in the tree view and choosing Run As --> Java Application
+3. Dig down into `xchange-examples` --> `org.knowm.xchange.examples.bitstamp.marketdata.TickerDemo.java`. 
+4. Run `org.knowm.xchange.examples.bitstamp.marketdata.TickerDemo.java` by right-clicking on it in the tree view and choosing Run As --> Java Application
 
 Below is an annotated screenshot of the Eclipse IDE showing the above described elements.
 
@@ -62,11 +62,11 @@ Below is an annotated screenshot of the Eclipse IDE showing the above described 
 1.	Open Eclipse
 2.	File --> New --> Project… -> Maven Project
 3.	Check "create simple project". You could use default location or uncheck checkbox and select new location.
-4.	Write something to groupId and artifactId usch as `com.xeiam.xchange` and `xchange-parent`. Optionally fill Name & Description fields. Click finish.
+4.	Write something to groupId and artifactId usch as `org.knowm.xchange` and `xchange-parent`. Optionally fill Name & Description fields. Click finish.
 5.	Open pom.xml file. Add following code below within `<dependencies>`:
 ```xml
 <dependency>
-  <groupId>com.xeiam.xchange</groupId>
+  <groupId>org.knowm.xchange</groupId>
   <artifactId>xchange-bitstamp</artifactId>
   <version>2.0.0</version>
 </dependency>
@@ -77,7 +77,7 @@ BTW, you probably want to use the SNAPSHOT dependencies, which are the cutting e
 
 ```xml
 <dependency>
-  <groupId>com.xeiam.xchange</groupId>
+  <groupId>org.knowm.xchange</groupId>
   <artifactId>xchange-bitstamp</artifactId>
   <version>2.1.0-SNAPSHOT</version>
 </dependency>
@@ -85,10 +85,10 @@ BTW, you probably want to use the SNAPSHOT dependencies, which are the cutting e
 
 6.	`Save pom.xml`
 7.  Optional if Eclipse is being stubborn: Right-click on project and choose Maven -> Update Project… and select "Force Update" before you hit OK.
-8.	Now create your first app. The easiest thing to do is copy an existing example class from the `xchange-examples` module in XChange. Each class has a main method and demonstrates some feature of XChange. Just copy a `.java` file into the `src/main/java` folder. For example, `com.xeiam.xchange.examples.bitstamp.marketdata.TickerDemo.java` as described above.
+8.	Now create your first app. The easiest thing to do is copy an existing example class from the `xchange-examples` module in XChange. Each class has a main method and demonstrates some feature of XChange. Just copy a `.java` file into the `src/main/java` folder. For example, `org.knowm.xchange.examples.bitstamp.marketdata.TickerDemo.java` as described above.
 9. Run in within Eclipse by right-clicking on it in the tree view and choosing Run As --> Java Application. Look for output in the console within Eclipse.
 
-You should take the time to read up on how a Maven project is structured and why. Most importantly, all Maven projects folow the following structure:
+You should take the time to read up on how a Maven project is structured and why. Most importantly, all Maven projects follow the following structure:
 
 * `src/main/java`
 * `src/main/resources`
