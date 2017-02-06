@@ -14,7 +14,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [ANXv2](https://anxpro.com) | BTC, altcoins | Y | Y | Y 
 [ANXv3](https://anxpro.com) | BTC, altcoins | N | N | N 
 [Atlas ATS](https://atlasats.com) | BTC, altcoins | N | N | N | partial implementation only
-[Bitbay](https://bitbay.pl/) | Bitcoin, LTC | Y | N | N | no unit tests
+[Bitbay](https://bitbay.pl/) | Bitcoin, LTC | Y | Y | Y | no unit tests
 [bitcoin.de](https://bitcoin.de) | Bitcoin, LTC | Y | N | N | no unit tests
 [Bitcurex](https://bitcurex.com/) | Bitcoin | Y | N | N  
 [Bitfinex](https://bitfinex.com/) | BTC, LTC | Y | Y | Y | missing some demos, unit tests
@@ -67,17 +67,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Yacuna](https://yacuna.com/) | Bitcoin, altcoins | Y | N | N | Public market data only
 
 ## Exchanges (Streaming API)
-Exchange | Type | Market Data (Streaming) | Trading (Streaming) | Account (Streaming) 
-------------- | ------------- | ------------- | ------------- | ------------- | -------------   
-[ANXv3](https://anxpro.com) | BTC, altcoins | N | N | N
-[Bitfinex](https://bitfinex.com/) | BTC, LTC | N | N | X |
-[Bitstamp](https://www.bitstamp.net/) | Bitcoin | Y | X | X |
-[BTCChina](https://btcchina.com/) | BTCCNY, LTCCNY, LTCBTC | Y(Ticker, Trade, Depth) | Y(Order Status Only) | Y(Account Balance)  
-[Coinfloor](http://coinfloor.co.uk/) | Bitcoin, altcoins | Y | Y | Y |
-[Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | N | X | X | 
-[HitBTC](https://hitbtc.com/) | Bitcoin, altcoins | N(partial) | N | X
-[LakeBTC](https://lakebtc.com/) | Bitcoin, altcoins | N | X | X | 
-[meXBT](https://mexbt.com/) | Bitcoin | Y | X | X | 
+Use library [xchange-stream](https://github.com/bitrich-info/xchange-stream) for WebSocket API.
 
 ## Data Providers
 Provider | Type | Implemented?  
