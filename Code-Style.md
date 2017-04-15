@@ -16,8 +16,9 @@ The main code formatting aspects are as follows:
 | line length | 150 columns |
 | line breaks | Unix (\n) |
 | Continuation indent | 4 |
+| Import in same package to collapse import statement | 99 |
 
 ## Instructions
 ### IntelliJ IDEA
 
-In Idea, set formatter in Preferences - > Editor -> Code Style - > Java to `XChange_Idea_2014_12.xml`.
+In Idea, set formatter in Preferences - > Editor -> Code Style - > Java to `XChange_Idea_2017_04.xml`.
