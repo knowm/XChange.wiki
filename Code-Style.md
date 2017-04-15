@@ -19,4 +19,5 @@ The main code formatting aspects are as follows:
 
 ## Instructions
 ### IntelliJ IDEA
-Copy the file XChange_Idea_2014_12.xml to the config/codestyles subfolder of your Idea home directory.  Restart Idea, and set this scheme in File -> Settings -> Editor -> Code Style.
+
+In Idea, set formatter in Preferences - > Editor -> Code Style - > Java to `XChange_Idea_2014_12.xml`.
