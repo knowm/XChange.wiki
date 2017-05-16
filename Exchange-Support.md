@@ -45,6 +45,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Crypto Facilities](https://www.cryptofacilities.com) | Bitcoin, derivatives | Y | Y | Y |
 [Cryptonit](https://cryptonit.net) | Bitcoin | Y | N | N |
 [Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | Y | Y | Y | Exchange is offline.
+[DSX](https://www.dsx.uk/) | Bitcoin, LTC | Y | Y | Y |
 [EmpoEX](https://empoex.com/) | Bitcoin, LTC | Y | Y | Y | 
 [GateCoin](https://gatecoin.com/) | Bitcoin | Y | Y | Y | 
 [HitBTC](https://hitbtc.com/) | Bitcoin, altcoins | Y | Y | Y | 
