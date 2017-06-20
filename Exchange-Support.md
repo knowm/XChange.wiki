@@ -36,8 +36,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [C-CEX](https://c-cex.com/) | Bitcoin, altcoins | Y | Y | Y | missing unit tests 
 [cex.io](https://cex.io/) | Bitcoin, altcoins | Y | Y | Y | missing unit tests
 [Clevercoin](https://clevercoin.com/) | Bitcoin, altcoins | Y | Y | Y | missing unit tests
-[Coinbase](https://coinbase.com) | Bitcoin | Y | Y | Y |
-[Coinbase Exchange](https://coinbase.com) | Bitcoin | Y | Y | Y |
+[Coinbase](https://coinbase.com) | Bitcoin, altcoins | Y | Y | Y |
 [Coinfloor](https://coinfloor.co.uk/) | Bitcoin | Y | Y | Y |
 [Coinmate](https://coinmate.io) | Bitcoin | Y | Y | Y |
 [Coinsetter](https://www.coinsetter.com/) | Bitcoin | Y | Y | Y |
@@ -48,6 +47,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [DSX](https://www.dsx.uk/) | Bitcoin, LTC | Y | Y | Y |
 [EmpoEX](https://empoex.com/) | Bitcoin, LTC | Y | Y | Y | 
 [GateCoin](https://gatecoin.com/) | Bitcoin | Y | Y | Y | 
+[GDAX](https://gdax.com) | Bitcoin, altcoins | Y | Y | Y |
 [HitBTC](https://hitbtc.com/) | Bitcoin, altcoins | Y | Y | Y | 
 [Huobi](https://www.huobi.com/) | Bitcoin | Y | Y | Y | 
 [Independent Reserve](https://www.independentreserve.com/) | Bitcoin | Y | Y | Y | 
