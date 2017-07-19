@@ -81,20 +81,20 @@ BTW, you probably want to use the SNAPSHOT dependencies, which are the cutting e
   <artifactId>xchange-bitstamp</artifactId>
   <version>2.1.0-SNAPSHOT</version>
 </dependency>
-```xml
+```
 
 Note: to add the Sonatype repository, you'll need to add a `<repositories>` tag in your `pom.xml` file, like so:
 ```xml
-<repositories>
-    <repository>
-        <id>sonatype-oss-snapshot</id>
-        <name>sonatype-oss-snapshot</name>
-        <url>https://oss.sonatype.org/content/repositories/snapshots</url>
-    </repository>
-</repositories>
-```xml
+    <repositories>
+        <repository>
+            <id>sonatype-oss-snapshot</id>
+            <name>sonatype-oss-snapshot</name>
+            <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+        </repository>
+    </repositories>
+```
 
-6.	`Save pom.xml`
+6.  Save `pom.xml`
 7.  Optional if Eclipse is being stubborn: Right-click on project and choose Maven -> Update Project… and select "Force Update" before you hit OK.
 8.	Now create your first app. The easiest thing to do is copy an existing example class from the `xchange-examples` module in XChange. Each class has a main method and demonstrates some feature of XChange. Just copy a `.java` file into the `src/main/java` folder. For example, `org.knowm.xchange.examples.bitstamp.marketdata.TickerDemo.java` as described above.
 9. Run in within Eclipse by right-clicking on it in the tree view and choosing Run As --> Java Application. Look for output in the console within Eclipse.
