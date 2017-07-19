@@ -81,7 +81,8 @@ BTW, you probably want to use the SNAPSHOT dependencies, which are the cutting e
   <artifactId>xchange-bitstamp</artifactId>
   <version>2.1.0-SNAPSHOT</version>
 </dependency>
-```
+```xml
+
 Note: to add the Sonatype repository, you'll need to add a `<repositories>` tag in your `pom.xml` file, like so:
 ```xml
 <repositories>
