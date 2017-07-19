@@ -85,13 +85,13 @@ BTW, you probably want to use the SNAPSHOT dependencies, which are the cutting e
 
 Note: to add the Sonatype repository, you'll need to add a `<repositories>` tag in your `pom.xml` file, like so:
 ```xml
-    <repositories>
-        <repository>
-            <id>sonatype-oss-snapshot</id>
-            <name>sonatype-oss-snapshot</name>
-            <url>https://oss.sonatype.org/content/repositories/snapshots</url>
-        </repository>
-    </repositories>
+<repositories>
+    <repository>
+        <id>sonatype-oss-snapshot</id>
+        <name>sonatype-oss-snapshot</name>
+        <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+    </repository>
+</repositories>
 ```
 
 6.  Save `pom.xml`
