@@ -82,6 +82,16 @@ BTW, you probably want to use the SNAPSHOT dependencies, which are the cutting e
   <version>2.1.0-SNAPSHOT</version>
 </dependency>
 ```
+Note: to add the Sonatype repository, you'll need to add a `<repositories>` tag in your `pom.xml` file, like so:
+```xml
+<repositories>
+    <repository>
+        <id>sonatype-oss-snapshot</id>
+        <name>sonatype-oss-snapshot</name>
+        <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+    </repository>
+</repositories>
+```xml
 
 6.	`Save pom.xml`
 7.  Optional if Eclipse is being stubborn: Right-click on project and choose Maven -> Update Project… and select "Force Update" before you hit OK.
