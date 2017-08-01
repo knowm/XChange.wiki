@@ -1,10 +1,9 @@
-Here is a table showing a list of exchanges and where we are in terms of supporting them. Where possible there is a listing to show when we expect to support them in terms of milestones.
+Here is a table showing a list of exchanges and where we are in terms of supporting them. Where possible there is a listing to show when we expect to support them in terms of milestones. This page is maintained by the community and may not be 100% accurate, so it's best to look at the code itself to see what is implemented or not.
 
 ## Key
 Symbol | Description 
 ------------- | ------------- 
 Y | Full support in the current release
-P (N) | Planned for milestone N (see [milestones](https://github.com/timmolter/XChange/wiki/Milestones))
 N | No support in place or planned (could be technical difficulty or workload)
 X | No support due to exchange limitations
 
@@ -78,54 +77,3 @@ Provider | Type | Implemented?
 [Bitcoinium Web Service](http://bitcoinium.com/) | Bitcoin Exchange Marketdata | Y 
 [Blockchain](http://blockchain.info/) | Bitcoin BlockChain Info | Y 
 [Open Exchange Rates](http://openexchangerates.org/) | Fiat Exchange Rates | Y 
-
-## Non-production Exchanges
-
-Exchanges in beta or next versions of existing APIs.
-
-Exchange | demo | docs | notes
------ | ---- | ----- | ------
-ANX v2 | [ANX v2](http://anxv2.apiary.io) | [docs](http://docs.anxv2.apiary.io/)  | not really a demo but a server mockup. Traffic inspector available after signing up to apiary.io
-ANX v3 | [ANX v3](http://anxv3.apiary.io/) | [docs](http://docs.anxv3.apiary.io/) | Server mockup for future release
-HitBTC | [Demo](http://demo-api.hitbtc.com/) |[docs](http://hitbtc-com.github.io/hitbtc-api/) | 
-Cryptsy | | [v2](https://www.cryptsy.com/pages/apiv2) | Beta
-
-## Potential Candidates
-
-### cointrader.net
-a promising new exchange from the folks who launched the world's first bitcoin ATM in Vancouver
-API Documentation at http://docs.cointrader.apiary.io/
-
-### bitcoin.de
-They don't seem to provide any kind of REST api. Since they don't hold traders' funds and fiat payments must be done via international bank transfers, they are probably a less interesting trading platform.
-
-There is a forum discussion [here](https://forum.bitcoin.de/technik-entwicklung-sicherheit/447-api.html) (in German).
-
-### VirWox  
-API documentation: https://www.virwox.com/developers.php
-
-### Intersango  
-https://intersango.com/api.php -- REST + streaming  
-Seems straightforward to implement at first glance.  
-
-### Kapiton (SEK, Sweden)  
-https://kapiton.se/api  
-REST. Seems very straightforward to implement.  
-
-### BitBox
-http://inbitbox.github.io/rest/
-
-### ICBIT
-Streaming API available: https://icbit.se/api
-
-### Crypto Facilities
-https://www.cryptofacilities.com/derivatives/HelpAPI
-
-### FoxBit
-https://foxbit.exchange/
-
-### c-cex.com 
-https://c-cex.com/t/api_pub.html?a=getmarkets
-
-### bit-x.com
-https://bit-x.com/guide/api
