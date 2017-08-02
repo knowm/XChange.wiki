@@ -1,9 +1,10 @@
+## What is the release cycle for XChange?
+
+XChange is a unique project in that the exchanges (over 60 now) are in constant flux. API endpoints can change, the returned JSON can change, entire API versions are rewritten, currency pairs are added/removed, etc. It happens without fail, that with days of an XChange release, some important API change occurs making the released jar obsolete. The fixes will come in through a pull request on the `develop` branch, and the only way to integrate the fix into your project is to make your project depend on the latest SNAPSHOT jars. As a compromise between this constant break/fix cycle and having stable releases, XChange is released arbitrarily on the first Tuesday of each month. Having a predictable date allows developers to better plan for integrating their important updates into the upcoming release.
+
 ## I'm getting "Invalid nonce" error
     
-    Usually happens when running a different implementations of the client API with the same API key.
-    Different implementations might use different nonce generation strategies. One client could generate higher nonce and after that another client could generate a lower value, but it must be always higher then any previous nonce for given API key.
-    To fix the problem generate a new API key. If you want to use different implementations interchangeably, keep both keys and let each app use its own key.
-    For more info about nonce generation see: <https://github.com/timmolter/XChange/wiki/Design-Notes>.
+Usually happens when running a different implementations of the client API with the same API key. Different implementations might use different nonce generation strategies. One client could generate higher nonce and after that another client could generate a lower value, but it must be always higher then any previous nonce for given API key. To fix the problem generate a new API key. If you want to use different implementations interchangeably, keep both keys and let each app use its own key. For more info about nonce generation see: <https://github.com/timmolter/XChange/wiki/Design-Notes>.
 
 ## Where, if anywhere, are the http read timeouts configured?
 
