@@ -42,6 +42,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Cointrader](https://www.cointrader.net/) | Bitcoin | Y | Y | Y |
 [Crypto Facilities](https://www.cryptofacilities.com) | Bitcoin, derivatives | Y | Y | Y |
 [Cryptonit](https://cryptonit.net) | Bitcoin | Y | N | N |
+[Cryptopia](https://www.cryptopia.co.nz) | Bitcoin, altcoins | Y | N | N | Public market data only
 [Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | Y | Y | Y | Exchange is offline.
 [DSX](https://www.dsx.uk/) | Bitcoin, LTC | Y | Y | Y |
 [EmpoEX](https://empoex.com/) | Bitcoin, LTC | Y | Y | Y | 
