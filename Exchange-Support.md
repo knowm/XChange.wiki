@@ -27,7 +27,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [BTC38](https://btc38.com/) | Bitcoin, altcoins | Y | N | N | Public market data only
 [BTCCentral](https://paymium.com/) | Bitcoin | Y | N | N  
 [BTCChina](https://btcchina.com/) | BTCCNY, LTCCNY, LTCBTC | Y | Y | Y  
-[BTC-E](https://btc-e.com/) | Bitcoin, altcoins | Y | Y | Y 
+[BTC-E](https://btc-e.com/) | Bitcoin, altcoins | Y | Y | Y | Exchange is offline
 [BTCTrade](https://www.btctrade.com/) | Bitcoin, altcoins | Y | Y | Y 
 [Bter](https://bter.com/) | Bitcoin, altcoins | Y | Y | Y |    
 [CampBX](https://campbx.com/) | Bitcoin | Y | Y | Y  
