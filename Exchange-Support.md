@@ -32,7 +32,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Bter](https://bter.com/) | Bitcoin, altcoins | Y | Y | Y |    
 [CampBX](https://campbx.com/) | Bitcoin | Y | Y | Y  
 [CaVirtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N  
-[C-CEX](https://c-cex.com/) | Bitcoin, altcoins | Y | Y | Y | missing unit tests 
+[C-CEX](https://c-cex.com/) | Bitcoin, altcoins | Y | N | N | missing unit tests 
 [cex.io](https://cex.io/) | Bitcoin, altcoins | Y | Y | Y | missing unit tests
 [Clevercoin](https://clevercoin.com/) | Bitcoin, altcoins | Y | Y | Y | missing unit tests
 [Coinbase](https://coinbase.com) | Bitcoin, altcoins | Y | Y | Y |
