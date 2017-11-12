@@ -1,6 +1,6 @@
 Here's how:
 
-1. Download and compile https://code.google.com/p/java-use-examples/source/browse/trunk/src/com/aw/ad/util/InstallCert.java
+1. Download and compile https://raw.githubusercontent.com/escline/InstallCert/master/InstallCert.java
 
 2. Run java InstallCert `<domain>` (e.g. btc-e.com)
 
