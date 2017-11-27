@@ -29,6 +29,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [BTCChina](https://btcchina.com/) | BTCCNY, LTCCNY, LTCBTC | Y | Y | Y  
 [BTC-E](https://btc-e.com/) | Bitcoin, altcoins | Y | Y | Y | Exchange is offline
 [BTCTrade](https://www.btctrade.com/) | Bitcoin, altcoins | Y | Y | Y 
+[BTC Turk](https://www.btcturk.com) | Bitcoin, Etherium | Y | N | N | Public market data only
 [Bter](https://bter.com/) | Bitcoin, altcoins | Y | Y | Y |    
 [CampBX](https://campbx.com/) | Bitcoin | Y | Y | Y  
 [CaVirtex](https://www.cavirtex.com/) | Bitcoin | Y | N | N  
