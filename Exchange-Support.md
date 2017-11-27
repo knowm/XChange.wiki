@@ -60,6 +60,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Mercado Bitcoin](https://www.mercadobitcoin.net) | BTC, LTC | Y | Y | Y |
 [meXBT](https://mexbt.com) | Bitcoin | Y | Y | Y |
 [OKCoin](https://www.okcoin.com/) | Bitcoin, altcoins | Y | Y | Y | missing demos, unit tests
+[Paribu](https://www.paribu.com/) | Bitcoin | Y | N | N | ticker only
 [Poloniex](https://poloniex.com/) | Altcoins | Y | Y | Y  
 [Quoine](https://www.quoine.com/) | Bitcoin | Y | Y | Y  
 [Ripple](https://ripple.com/) | Bitcoin, altcoins | Y | Y | Y  
