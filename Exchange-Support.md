@@ -54,6 +54,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Independent Reserve](https://www.independentreserve.com/) | Bitcoin | Y | Y | Y | 
 [itBit](https://www.itbit.com/) | Bitcoin, altcoins | Y | Y | Y | 
 [Jubi](http://www.jubi.com/) | Bitcoin, altcoins | Y | N | N | 
+[Koineks](https://www.koineks.com/) | Bitcoin, altcoins | Y | N | N | ticker only
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y |
 [LakeBTC](https://lakebtc.com/) | Bitcoin, altcoins | Y | N | N | 
 [LoyalBit](https://www.loyalbit.com/) | Bitcoin | Y | Y | Y | 
