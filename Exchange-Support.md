@@ -54,14 +54,14 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Independent Reserve](https://www.independentreserve.com/) | Bitcoin | Y | Y | Y | 
 [itBit](https://www.itbit.com/) | Bitcoin, altcoins | Y | Y | Y | 
 [Jubi](http://www.jubi.com/) | Bitcoin, altcoins | Y | N | N | 
-[Koineks](https://www.koineks.com/) | Bitcoin, altcoins | Y | N | N | ticker only
+[Koineks](https://www.koineks.com/) | Bitcoin, altcoins | Y | X | X | ticker only
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y |
 [LakeBTC](https://lakebtc.com/) | Bitcoin, altcoins | Y | N | N | 
 [LoyalBit](https://www.loyalbit.com/) | Bitcoin | Y | Y | Y | 
 [Mercado Bitcoin](https://www.mercadobitcoin.net) | BTC, LTC | Y | Y | Y |
 [meXBT](https://mexbt.com) | Bitcoin | Y | Y | Y |
 [OKCoin](https://www.okcoin.com/) | Bitcoin, altcoins | Y | Y | Y | missing demos, unit tests
-[Paribu](https://www.paribu.com/) | Bitcoin | Y | N | N | ticker only
+[Paribu](https://www.paribu.com/) | Bitcoin | Y | X | X | ticker only
 [Poloniex](https://poloniex.com/) | Altcoins | Y | Y | Y  
 [Quoine](https://www.quoine.com/) | Bitcoin | Y | Y | Y  
 [Ripple](https://ripple.com/) | Bitcoin, altcoins | Y | Y | Y  
