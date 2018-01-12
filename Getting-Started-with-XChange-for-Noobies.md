@@ -33,7 +33,7 @@ You need to install SourceTree (or some git client) on your computer. It install
 
 ### Cloning vs. Forking
 
-*Cloning* If you are a repo owner or committer (direct write access) or you are only interesting in reading the project's code, you should clone a repo. When you clone a repo, you're creating an exact copy of a remote repo on your local computer. Using a got client, you can `commit` your edits/updates to your local clone, and then `push` the commits to the remote repo. 
+*Cloning* If you are a repo owner or committer (direct write access) or you are only interesting in reading the project's code, you should clone a repo. When you clone a repo, you're creating an exact copy of a remote repo on your local computer. Using a git client, you can `commit` your edits/updates to your local clone, and then `push` the commits to the remote repo. 
 
 *Forking* If you are a contributor (no write access) and you plan on contributing changes back to the repo, you should fork a repo. When you fork a repo, you are creating an exact copy of the remote repo on GitHub. That repo is now yours, and separate for the original repo. You then need to clone your forked repo to create an exact copy of a remote repo on your local computer. To contribute code back to the original repo, you first need to push commits to your fork and then submit a pull request via the GitHub website. 
 
