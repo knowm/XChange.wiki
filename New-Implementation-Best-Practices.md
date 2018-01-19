@@ -6,12 +6,12 @@ If you'd like to add a new exchange, broker, or market data provider to XChange,
 Familiarize yourself with the data provider's API. What data is provided? What API do they have? In which format is the data returned? Do you need a login or key? Are there limitations on how often you can query the data? Create a file called api-specification.txt and take some notes.
 
 ## Step 2
-Create a new Maven module for the data provider. Update the pom.xml file using existing pom.xml files as a template.
+Create a new Maven module for the data provider. Update the `pom.xml` file using [existing `pom.xml` files](https://github.com/timmolter/XChange/search?utf8=%E2%9C%93&q=pom.xml&type=) as a template.
 
 ## Step 3
-Get actual data and store it in a file in the project under test/resources. For example, see example-ticker-data.json. You can use http://jsonformatter.curiousconcept.com/#jsonformatter to format it nice.
+Get actual data and store it in a file in the project under test/resources. For example, see example-ticker-data.json. You can use [JSON Formatter](http://jsonformatter.curiousconcept.com/#jsonformatter) to format it nicely.
 
-To get the raw JSON returned from an API endpoint through XChange you first need a `logback.xml` file on your classpath. You can find an example `logback.xml` file in the `xchange-examples` module here: <https://github.com/timmolter/XChange/blob/develop/xchange-examples/src/main/resources/logback.xml>. Make sure the following line is UNCOMMENTED:
+To get the raw JSON returned from an API endpoint through XChange you first need a `logback.xml` file on your classpath. You can find an example `logback.xml` file in the [`xchange-examples` module here](https://github.com/timmolter/XChange/blob/develop/xchange-examples/src/main/resources/logback.xml). Make sure the following line is UNCOMMENTED:
 
     <logger name="si.mazi.rescu" level="TRACE" />
 
@@ -21,30 +21,30 @@ You will then find the returned raw JSON logged to the console on the line begin
 
 
 ## Step 4
-For each data file, create a corresponding Java object (DTO) that will contain all the data in the file. You can use http://www.jsonschema2pojo.org/ to speed up the process. Oh, and make it immutable (see [BitstampTicker.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/com/xeiam/xchange/bitstamp/dto/marketdata/BitstampTicker.java)). There are examples of how to create DTOs that Jackson can unmarshall JSON into of varying complexity throughout the XChange project, so just look around for examples.
+For each data file, create a corresponding Java object (DTO) that will contain all the data in the file. You can use [JSON Schema 2 Pojo](http://www.jsonschema2pojo.org/) tool to speed up the process. Oh, and make it immutable (see [`BitstampTicker.java`](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/org/knowm/xchange/bitstamp/dto/marketdata/BitstampTicker.java) example). There are examples of how to create DTOs that Jackson can unmarshall JSON into of varying complexity throughout the XChange project, so just look around for examples.
 
 ## Step 5
-Create JUnit tests to verify that the raw JSON to unmarshalled DTO works. See [TickerJSONTest.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/test/java/com/xeiam/xchange/bitstamp/dto/marketdata/TickerJSONTest.java). The project uses FEST assertions, so please use these as well. [Here is a link](https://github.com/joel-costigliola/fest-examples/blob/master/src/test/java/org/fest/assertions/examples/BasicAssertionsExamples.java) which shows lots of FEST assertion examples.
+Create JUnit tests to verify that the raw JSON to unmarshalled DTO works. See [`TickerJSONTest.java`](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/test/java/org/knowm/xchange/bitstamp/dto/marketdata/TickerJSONTest.java). The project uses [AssertJ](https://joel-costigliola.github.io/assertj/), so please use these as well. [Here is a link](https://github.com/joel-costigliola/assertj-examples/blob/master/assertions-examples/src/test/java/org/assertj/examples/BasicAssertionsExamples.java) which shows lots of AssertJ assertion examples.
 
 Name all test classes with the following pattern: *"DTO class name"*Test.java, e.g. *CoinfloorOrderbook*Test.java.
 
 ## Step 6
-Then you create an adapter class to take the provider-specific DTO (a raw DTO) and convert it into an XChange DTO. See [BitstampAdapters.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/com/xeiam/xchange/bitstamp/BitstampAdapters.java).
+Then you create an adapter class to take the provider-specific DTO (a raw DTO) and convert it into an XChange DTO. See [`BitstampAdapters.java`](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/org/knowm/xchange/bitstamp/BitstampAdapters.java).
 
-And unit test that too (see [BitstampAdapterTest.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/test/java/com/xeiam/xchange/bitstamp/BitstampAdapterTest.java))!
+And unit test that too (see [`BitstampAdapterTest.java`](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/test/java/org/knowm/xchange/bitstamp/BitstampAdapterTest.java))!
 
 ## Step 7
-Put it all together in **two** exchange service classes, such as [BitstampMarketDataService.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/com/xeiam/xchange/bitstamp/service/polling/BitstampMarketDataService.java) and [BitstampMarketDataServiceRaw.java](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/com/xeiam/xchange/bitstamp/service/polling/BitstampMarketDataServiceRaw.java). The *Raw class should fetch the JSON and deserialize it into exchange-specific DTOs. The non-*Raw class should use the *Raw class to get the exchange-specific DTOs and convert them to XChange-specific DTOs using the `*Adapter` class created in an earlier step. Also catch all exchange-specific Exceptions in the *Raw class and re-throw them as ExchangeExceptions. Exchange-specific Exceptions should *NOT* be leaked out of the generic interface. Many examples of creating exchange-specific exceptions can be found in the project and a full explanation can be found on [Rescu's Wiki](https://github.com/mmazi/rescu/wiki/Exception-handling).
+Put it all together in **two** exchange service classes, such as [`BitstampMarketDataService.java`](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/org/knowm/xchange/bitstamp/service/polling/BitstampMarketDataService.java) and [`BitstampMarketDataServiceRaw.java`](https://github.com/timmolter/XChange/blob/develop/xchange-bitstamp/src/main/java/org/knowm/xchange/bitstamp/service/BitstampMarketDataServiceRaw.java). The *Raw class should fetch the JSON and deserialize it into exchange-specific DTOs. The non-*Raw class should use the *Raw class to get the exchange-specific DTOs and convert them to XChange-specific DTOs using the `*Adapter` class created in an earlier step. Also catch all exchange-specific Exceptions in the *Raw class and re-throw them as ExchangeExceptions. Exchange-specific Exceptions should *NOT* be leaked out of the generic interface. Many examples of creating exchange-specific exceptions can be found in the project and a full explanation can be found on [Rescu's Wiki](https://github.com/mmazi/rescu/wiki/Exception-handling).
 
 ## Step 8
 
-In the module "xchange-examples", add example classes to demo the new exchange API capabilities. See [TickerDemo.java](https://github.com/timmolter/XChange/blob/develop/xchange-examples/src/main/java/com/xeiam/xchange/examples/bitstamp/marketdata/BitstampTickerDemo.java).
+In the module [`xchange-examples`](https://github.com/timmolter/XChange/tree/develop/xchange-examples), add example classes to demo the new exchange API capabilities. See [TickerDemo.java](https://github.com/timmolter/XChange/blob/develop/xchange-examples/src/main/java/org/knowm/xchange/examples/bitstamp/marketdata/BitstampTickerDemo.java).
 
 ## Step 9
 
-Create a single integration test class with a minimum of one test method that polls for a ticker at the exchange. This acts as an integration test for the exchange and catches any problems with the exchange itself. When creating the test class, put `Integration` at the end of the class name (i.e. `AccountInfoFetchIntegration.java`). This is how to designate it as an integration test class. To run all unit tests WITHOUT running the integration test use `mvn clean test`. To run all unit tests WITH the integration test use `mvn clean verify -DskipIntegrationTests=false`.
+Create a single integration test class with a minimum of one test method that polls for a ticker at the exchange. This acts as an integration test for the exchange and catches any problems with the exchange itself. When creating the test class, put `Integration` at the end of the class name (i.e. [`AccountInfoFetchIntegration.java`](https://github.com/timmolter/XChange/blob/develop/xchange-bitmarket/src/test/java/org/knowm/xchange/bitmarket/service/account/AccountInfoFetchIntegration.java)). This is how to designate it as an integration test class. To run all unit tests WITHOUT running the integration test use `mvn clean test`. To run all unit tests WITH the integration test use `mvn clean verify -DskipIntegrationTests=false`.
 
-Name all integration test classes with the following pattern: *"DTO class name"*Integration.java, e.g. *CoinfloorOrderbook*Test.java.
+Name all integration test classes with the following pattern: *"DTO class name"*Integration.java, e.g. *CoinfloorOrderbook*Integration.java.
 
 ## Step 10
 
