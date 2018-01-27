@@ -83,6 +83,20 @@ BTW, you probably want to use the SNAPSHOT dependencies, which are the cutting e
 </dependency>
 ```
 
+Additional dependencies may be necessary. For example, you may need to add sf4j-simple as a dependency since this is used when logging output to the console. In that case, the most current version of this logger at the time of writing can be added as follows:
+
+```xml
+<dependency>
+  <groupId>org.slf4j</groupId>
+  <artifactId>slf4j-simple</artifactId>
+  <version>1.7.25</version>
+</dependency>
+```
+
+Visit https://mvnrepository.com/artifact/org.slf4j/slf4j-simple for the current version of the component.
+
+Note: You can easily search for dependencies from Eclipse as well by editing your project's pom.xml file and navigating to the 'Dependencies' tab. The search option allows you to easily add dependencies on XChange components.
+
 Note: to add the Sonatype repository, you'll need to add a `<repositories>` tag in your `pom.xml` file, like so:
 ```xml
 <repositories>
