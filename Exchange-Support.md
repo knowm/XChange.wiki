@@ -57,7 +57,6 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Jubi](http://www.jubi.com/) | Bitcoin, altcoins | Y | N | N | 
 [Koineks](https://www.koineks.com/) | Bitcoin, altcoins | Y | X | X | ticker only
 [Kraken](https://www.kraken.com/) | Bitcoin | Y | Y | Y |
-[Kucoin](https://www.kucoin.com/) | Altcoins | Y | Y | Y |
 [LakeBTC](https://lakebtc.com/) | Bitcoin, altcoins | Y | N | N | 
 [LoyalBit](https://www.loyalbit.com/) | Bitcoin | Y | Y | Y | 
 [Mercado Bitcoin](https://www.mercadobitcoin.net) | BTC, LTC | Y | Y | Y |
