@@ -21,4 +21,4 @@ The main code formatting aspects are as follows:
 ## Instructions
 ### IntelliJ IDEA
 
-In Idea, set formatter in Preferences - > Editor -> Code Style - > Java to `XChange_Idea_2017_04.xml`.
+In Idea, set formatter in Preferences - > Editor -> Code Style - > Java to `XChange_Idea_2018_03.xml`.
