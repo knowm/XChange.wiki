@@ -1,24 +1,15 @@
-In 2014, [a vote was held](https://github.com/timmolter/XChange/issues/758) to determine what the general preference was regarding the code format of XChange. After determining what code format to go with the second challenge was to create compatible code formatting profiles for the different IDEs. 
+#### Maven
 
-The resulting formatting profiles for the different IDEs can be found in `xchange-parent/etc`. 
+    mvn com.coveo:fmt-maven-plugin:format
+    
+Formats your code using [google-java-format](https://github.com/google/google-java-format) which follows [Google's code styleguide](https://google.github.io/styleguide/javaguide.html).
 
-If you would like to contribute a format profile for an IDE not yet available, it would be greatly appreciated. If you find any inconsistencies, please either mention them in the above referenced issue or submit a patch to the formatting profile directly. 
+If you want your IDE to stick to the same format, check out the available configuration plugins:
 
-The main code formatting aspects are as follows:
+#### Eclipse
 
-| Style | Value |
-|---|---|
-| Indentation | 2 spaces |
-| Max empty lines | 1 |
-| Line after method declaration | minimum of zero |
-| import ordering | static, java, javax, org, com, other |
-| import spacing | spaces between import groups |
-| line length | 150 columns |
-| line breaks | Unix (\n) |
-| Continuation indent | 4 |
-| Import in same package to collapse import statement | 99 |
+Download [`google-java-format-eclipse-plugin_*.jar`](https://github.com/google/google-java-format/releases) and place in `/Applications/Eclipse Java.app/Contents/Eclipse/dropins`. Restart Eclipse. Select the plugin in `Preferences > Java > Code Style > Formatter > Formatter Implementation`. 
 
-## Instructions
-### IntelliJ IDEA
+#### IntelliJ
 
-In Idea, set formatter in Preferences - > Editor -> Code Style - > Java to `XChange_Idea_2018_03.xml`.
+In the plugins section in IntelliJ search for `google-java-format` and install the plugin. Restart IntelliJ.
