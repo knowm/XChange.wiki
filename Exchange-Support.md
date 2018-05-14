@@ -41,7 +41,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Coinbase](https://coinbase.com) | Bitcoin, altcoins | Y | Y | Y |
 [Coinfloor](https://coinfloor.co.uk/) | Bitcoin | Y | Y | Y |
 [Coinmate](https://coinmate.io) | Bitcoin | Y | Y | Y |
-[Coinone](https://coinone.co.kr) | Bitcoin, altcoins | Y | N | N |
+[Coinone](https://coinone.co.kr) | Bitcoin, altcoins | Y | Y | N | Account balance only
 [Coinsetter](https://www.coinsetter.com/) | Bitcoin | Y | Y | Y |
 [Cointrader](https://www.cointrader.net/) | Bitcoin | Y | Y | Y |
 [Crypto Facilities](https://www.cryptofacilities.com) | Bitcoin, derivatives | Y | Y | Y |
