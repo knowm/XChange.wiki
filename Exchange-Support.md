@@ -44,6 +44,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Coinone](https://coinone.co.kr) | Bitcoin, altcoins | Y | Y | Y | Account balance only, Trade limit order only
 [Coinsetter](https://www.coinsetter.com/) | Bitcoin | Y | Y | Y |
 [Cointrader](https://www.cointrader.net/) | Bitcoin | Y | Y | Y |
+[Coingi](https://coingi.com) | Bitcoin, altcoins | Y | Y | Y |
 [Crypto Facilities](https://www.cryptofacilities.com) | Bitcoin, derivatives | Y | Y | Y |
 [Cryptonit](https://cryptonit.net) | Bitcoin | Y | N | N |
 [Cryptopia](https://www.cryptopia.co.nz) | Bitcoin, altcoins | Y | N | N | Public market data only
