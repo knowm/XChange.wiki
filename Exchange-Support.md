@@ -72,6 +72,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Ripple](https://ripple.com/) | Bitcoin, altcoins | Y | Y | Y  
 [Taurus](https://www.taurusexchange.com/) | Bitcoin | Y | Y | Y  
 [The Rock](https://www.therocktrading.com/) | Bitcoin, altcoins | Y | Y | Y  
+[Upbit](https://upbit.com/) | Bitcoin, altcoins | Y | N | N | trades, ticker, orderbook  
 [Vircurex](https://vircurex.com/) | Bitcoin, altcoins | Y | Y | Y | missing demos, unit tests
 [Yacuna](https://yacuna.com/) | Bitcoin, altcoins | Y | N | N | Public market data only
 
