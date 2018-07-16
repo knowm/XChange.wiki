@@ -39,6 +39,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [cex.io](https://cex.io/) | Bitcoin, altcoins | Y | Y | Y | missing unit tests
 [Clevercoin](https://clevercoin.com/) | Bitcoin, altcoins | Y | Y | Y | missing unit tests
 [Coinbase](https://coinbase.com) | Bitcoin, altcoins | Y | Y | Y |
+[Coindirect](https://www.coindirect.com) | Bitcoin, altcoins | Y | Y | Y | Account balances only
 [Coinfloor](https://coinfloor.co.uk/) | Bitcoin | Y | Y | Y |
 [Coinmate](https://coinmate.io) | Bitcoin | Y | Y | Y |
 [Coinone](https://coinone.co.kr) | Bitcoin, altcoins | Y | Y | Y | Account balance only, Trade limit order only
