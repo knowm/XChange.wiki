@@ -9,7 +9,7 @@ Exchange | [Replace / Modify order](https://github.com/knowm/XChange/issues/2818
 [Bitbay](https://bitbay.pl/) | ❌ 
 [Bitcointoyou](https://www.bitcointoyou.com/) | ?
 [Bitfinex](https://bitfinex.com/) | ✔️ ([replace](https://docs.bitfinex.com/v1/reference#rest-auth-replace-order))
-[BitMarket](https://bitmarket.pl) | ?
+[BitMarket](https://bitmarket.pl) | ❌ ([only mod. margin rate](https://github.com/bitmarket-net/api#marginmodify---modify-position-parameters))
 [Bitmex](https://www.bitmex.com) | ✔️ ([modify](https://www.bitmex.com/api/explorer/#!/Order/Order_amend))
 [Bitstamp](https://www.bitstamp.net/) | ?
 [Bittrex](https://www.bittrex.com/) | ❌ 
@@ -31,23 +31,24 @@ Exchange | [Replace / Modify order](https://github.com/knowm/XChange/issues/2818
 [Coinsetter](https://www.coinsetter.com/) | ?
 [Cointrader](https://www.cointrader.net/) | ?
 [Coingi](https://coingi.com) | ?
+[Coinroom](https://coinroom.com) | ❌ 
 [Crypto Facilities](https://www.cryptofacilities.com) | ?
 [Cryptsy](https://www.cryptsy.com/) | ?
 [DSX](https://www.dsx.uk/) | ?
 [EmpoEX](https://empoex.com/) | ?
 [GateCoin](https://gatecoin.com/) | ?
-[GDAX](https://gdax.com) | ?
+[GDAX](https://gdax.com) | ❌ 
 [HitBTC](https://hitbtc.com/) | ?
 [Huobi](https://www.huobi.com/) | ?
 [Independent Reserve](https://www.independentreserve.com/) | ?
 [itBit](https://www.itbit.com/) | ?
-[Kraken](https://www.kraken.com/) | ?
+[Kraken](https://www.kraken.com/) | ❌ 
 [Kucoin](https://www.kucoin.com//) | ?
 [LoyalBit](https://www.loyalbit.com/) | ?
 [Mercado Bitcoin](https://www.mercadobitcoin.net) | ?
 [meXBT](https://mexbt.com) | ?
 [OKCoin](https://www.okcoin.com/) | ?
-[Poloniex](https://poloniex.com/) | ?
+[Poloniex](https://poloniex.com/) | ✔️ (replace)
 [Quoine](https://www.quoine.com/) | ✔️ ([modify](https://developers.quoine.com/#edit-a-live-order))
 [Ripple](https://ripple.com/) | ?
 [Taurus](https://www.taurusexchange.com/) | ?
