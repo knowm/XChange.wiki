@@ -2,8 +2,8 @@ In this section we list features that are candidates to be added to our generic 
 Features that are not common among most of exchanges should stawy in *ServiceRaw classes and exchange specific DTOs.
 
 ## Trading API
-Exchange | [Replace / Modify order](https://github.com/knowm/XChange/issues/2818)
-------------- | -------------
+Exchange | [Replace / Modify order](https://github.com/knowm/XChange/issues/2818) | another feature ...
+------------- | ------------- | -------------
 [ANXv2](https://anxpro.com) | ✔️ ([replace](https://anxv3.docs.apiary.io/#reference/trading/ordernew))
 [Binance](https://binance.com) | ❌ 
 [Bitbay](https://bitbay.pl/) | ❌ 
