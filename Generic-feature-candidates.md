@@ -2,16 +2,17 @@ In this section we list features that are candidates to be added to our generic 
 Features that are not common among most of exchanges should stawy in *ServiceRaw classes and exchange specific DTOs.
 
 ## Trading API
-Exchange | Modify or replace order 
+Exchange | [Replace / Modify order](https://github.com/knowm/XChange/issues/2818)
 ------------- | -------------
-[ANXv2](https://anxpro.com) | ?
-[Binance](https://binance.com) | ?
-[Bitbay](https://bitbay.pl/) | ?
+[ANXv2](https://anxpro.com) | ✔️ ([replace](https://anxv3.docs.apiary.io/#reference/trading/ordernew))
+[Binance](https://binance.com) | ❌ 
+[Bitbay](https://bitbay.pl/) | ❌ 
 [Bitcointoyou](https://www.bitcointoyou.com/) | ?
-[Bitfinex](https://bitfinex.com/) | ?
+[Bitfinex](https://bitfinex.com/) | ✔️ ([replace](https://docs.bitfinex.com/v1/reference#rest-auth-replace-order))
 [BitMarket](https://bitmarket.pl) | ?
+[Bitmex](https://www.bitmex.com) | ✔️ ([modify](https://www.bitmex.com/api/explorer/#!/Order/Order_amend))
 [Bitstamp](https://www.bitstamp.net/) | ?
-[Bittrex](https://www.bittrex.com/) | ?
+[Bittrex](https://www.bittrex.com/) | ❌ 
 [BitVC](https://www.bitvc.com/) | ?
 [Bleutrade](https://bleutrade.com/) | ?
 [BTCChina](https://btcchina.com/) | ? 
@@ -19,11 +20,12 @@ Exchange | Modify or replace order
 [BTCTrade](https://www.btctrade.com/) | ?
 [Bter](https://bter.com/) | ?    
 [CampBX](https://campbx.com/) | ?
-[cex.io](https://cex.io/) | ✔️ (replace)
+[cex.io](https://cex.io/) | ✔️ ([replace](https://cex.io/rest-api#cancel-replace-order))
 [Clevercoin](https://clevercoin.com/) | ?
 [Coinbase](https://coinbase.com) | ?
 [Coindirect](https://www.coindirect.com) | ?
 [Coinfloor](https://coinfloor.co.uk/) | ?
+[Coinhood](https://cobinhood.com/) | ✔️ ([modify](https://cobinhood.github.io/api-public/#modify-order))
 [Coinmate](https://coinmate.io) | ?
 [Coinone](https://coinone.co.kr) | ?
 [Coinsetter](https://www.coinsetter.com/) | ?
@@ -46,9 +48,8 @@ Exchange | Modify or replace order
 [meXBT](https://mexbt.com) | ?
 [OKCoin](https://www.okcoin.com/) | ?
 [Poloniex](https://poloniex.com/) | ?
-[Quoine](https://www.quoine.com/) | ?
+[Quoine](https://www.quoine.com/) | ✔️ ([modify](https://developers.quoine.com/#edit-a-live-order))
 [Ripple](https://ripple.com/) | ?
 [Taurus](https://www.taurusexchange.com/) | ?
 [The Rock](https://www.therocktrading.com/) | ?
 [Vircurex](https://vircurex.com/) | ?
-[Bitmex](https://www.bitmex.com) | ✔️ (modify)
