@@ -11,7 +11,7 @@ Exchange | [Replace / Modify order](https://github.com/knowm/XChange/issues/2818
 [Bitfinex](https://bitfinex.com/) | ✔️ ([replace](https://docs.bitfinex.com/v1/reference#rest-auth-replace-order))
 [BitMarket](https://bitmarket.pl) | ❌ ([only mod. margin rate](https://github.com/bitmarket-net/api#marginmodify---modify-position-parameters))
 [Bitmex](https://www.bitmex.com) | ✔️ ([modify](https://www.bitmex.com/api/explorer/#!/Order/Order_amend))
-[Bitstamp](https://www.bitstamp.net/) | ?
+[Bitstamp](https://www.bitstamp.net/) | ❌ 
 [Bittrex](https://www.bittrex.com/) | ❌ 
 [BitVC](https://www.bitvc.com/) | ?
 [Bleutrade](https://bleutrade.com/) | ?
