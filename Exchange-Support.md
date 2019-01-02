@@ -52,7 +52,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Cryptopia](https://www.cryptopia.co.nz) | Bitcoin, altcoins | Y | N | N | Public market data only
 [Cryptsy](https://www.cryptsy.com/) | Bitcoin, altcoins | Y | Y | Y | Exchange is offline.
 [DSX](https://www.dsx.uk/) | Bitcoin, LTC | Y | Y | Y |
-[DVChain](https://www.dvtrading.co/dv-chain/) | Bitcoin, altcoins | Y | Y | N |
+[DV Chain](https://www.dvtrading.co/dv-chain/) | Bitcoin, altcoins | Y | Y | N |
 [EmpoEX](https://empoex.com/) | Bitcoin, LTC | Y | Y | Y | 
 [GateCoin](https://gatecoin.com/) | Bitcoin | Y | Y | Y | 
 [GDAX](https://gdax.com) | Bitcoin, altcoins | Y | Y | Y |
