@@ -61,6 +61,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [evdubs](https://github.com/evdubs) Contributor
 * [semihunaldi](https://github.com/semihunaldi) Contributor
 * [ahmetoz](https://github.com/ahmetoz) Contributor
+* [mertguner](https://github.com/mertguner) Contributor
 
 Note: We've stopped maintaining this manual list of authors and now auto-generate the list from the git history. Please see the [AUTHORS](https://github.com/timmolter/XChange/blob/develop/AUTHORS) file for a complete list and the command to generate it.
 
