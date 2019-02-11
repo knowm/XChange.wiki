@@ -19,6 +19,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Bitcointoyou](https://www.bitcointoyou.com/) | Bitcoin, LTC | Y | Y | Y | 
 [Bitcurex](https://bitcurex.com/) | Bitcoin | Y | N | N  
 [Bitfinex](https://bitfinex.com/) | BTC, LTC | Y | Y | Y | missing some demos, unit tests
+[Bithumb](https://www.bithumb.com/) | Bitcoin, altcoins | Y | Y | Y | 
 [BitKonan](https://bitkonan.com/) | Bitcoin | Y | N | N | 
 [BitMarket](https://bitmarket.pl) | Bitcoin | Y | Y | Y | missing some demos, unit tests
 [Bitmex](https://www.bitmex.com) | BTC, altcoins | Y | Y | Y
