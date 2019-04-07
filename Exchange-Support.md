@@ -1,3 +1,5 @@
+**NOTICE:** This list is not currently maintained and 100% accurate. Take a look at the source code to know exactly what is and is not currently supported.
+
 Here is a table showing a list of exchanges and where we are in terms of supporting them. Where possible there is a listing to show when we expect to support them in terms of milestones. This page is maintained by the community and may not be 100% accurate, so it's best to look at the code itself to see what is implemented or not.
 
 ## Key
