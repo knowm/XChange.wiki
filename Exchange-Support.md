@@ -18,8 +18,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Atlas ATS](https://atlasats.com) | BTC, altcoins | N | N | N | partial implementation only
 [Bitbay](https://bitbay.pl/) | Bitcoin, LTC | Y | Y | Y | no unit tests
 [bitcoin.de](https://bitcoin.de) | Bitcoin, LTC | Y | N | N | no unit tests
-[Bitcointoyou](https://www.bitcointoyou.com/) | Bitcoin, LTC | Y | Y | Y | 
-[Bitcurex](https://bitcurex.com/) | Bitcoin | Y | N | N  
+[Bitcointoyou](https://www.bitcointoyou.com/) | Bitcoin, LTC | Y | Y | Y |   
 [Bitfinex](https://bitfinex.com/) | BTC, LTC | Y | Y | Y | missing some demos, unit tests
 [Bithumb](https://www.bithumb.com/) | Bitcoin, altcoins | Y | Y | Y | 
 [BitKonan](https://bitkonan.com/) | Bitcoin | Y | N | N | 
