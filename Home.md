@@ -74,6 +74,7 @@ Note: We've stopped maintaining this manual list of authors and now auto-generat
 * [zTrader](https://play.google.com/store/apps/details?id=co.bandicoot.ztrader )
 * [BTCAvgWidget](https://play.google.com/store/apps/details?id=com.jmaciak.btcavgwidget)
 * [TraderPlan](https://traderplan.io)
+* [cassandre-trading-bot](https://github.com/cassandre-tech/cassandre-trading-bot)
 
 ## Bounties
 
