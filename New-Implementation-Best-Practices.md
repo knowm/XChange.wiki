@@ -63,6 +63,19 @@ Submit a pull request against the **develop** branch.
 ## Step 12
 Update the [Exchange Support](https://github.com/timmolter/XChange/wiki/Exchange-Support) page.
 
+## Step 13
+Now you have a completed and documented polling API implementation, if the exchange has a websocket or other similar "push" data API, you may wish to consider implementing some or more of the `StreamingExchange` API.
+
+**It is strongly recommended that you do this _after_ creating the core polling implementation**. Streaming implementations are fully dependent on a functioning polling implementation and can usually share a great deal of code (particularly where exchanges use the same data structures on their polling and websocket APIs).
+
+For this, follow a similar process, creating a new `xchange-stream-XYZ` module and referring to existing examples.  **Binance** and **Bitfinex** have particularly complete and well-tested implementations.
+
+Some important things to note:
+
+ - Standards may differ between the streaming code and polling code examples you may look at. This is because they are the results of two different merged projects. The streaming code is being slowly changed to match the polling code's standards. If in doubt, use the approach in the polling code.
+ - The streaming API is intended to be highly concurrent. You should have a good understanding of concurrency; in particular the risks of using non-threadsafe objects such as `HashMap`s to maintain state that may be viewed by multiple threads.
+ - Spend some time familiarizing yourself with the [ReactiveX](http://reactivex.io/documentation) documentation. It may also help to read up on non-blocking code in Java in general: `CompletableFuture` and the principle of [promise chaining](https://javascript.info/promise-chaining) it borrows from languages like Javascript.
+
 # A Note About Error Handling
 
 The REST client that XChange uses (ResCU) provides a nice mechanism for handling returned JSON that has a different format than the expected valid JSON. See [this Wiki page](https://github.com/mmazi/rescu/wiki/Exception-handling) for more information.
