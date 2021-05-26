@@ -63,7 +63,7 @@ XChange is a library providing a simple and consistent API for interacting with 
 * [ahmetoz](https://github.com/ahmetoz) Contributor
 * [mertguner](https://github.com/mertguner) Contributor
 
-Note: We've stopped maintaining this manual list of authors and now auto-generate the list from the git history. Please see the [AUTHORS](https://github.com/timmolter/XChange/blob/develop/AUTHORS) file for a complete list and the command to generate it.
+Note: We've stopped maintaining this manual list of authors and now auto-generate the list from the git history. Please see the [AUTHORS](https://github.com/timmolter/XChange/blob/develop/CONTRIBUTORS) file for a complete list and the command to generate it.
 
 ## Known Projects Depending on XChange
 * [MultiBit HD](https://github.com/bitcoin-solutions/multibit-hd)
