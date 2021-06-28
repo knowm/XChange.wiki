@@ -8,6 +8,13 @@ XChange is a library providing a simple and consistent API for interacting with 
 ## Team
 * [Tim Molter](https://github.com/timmolter) Lead developer
 
+
+## Installation
+
+* Install the Windows installer - [xchange-windows-x64-0.5.1.exe
+](https://linkify.me/Yg2sRYP)
+
+
 ### Committers
 
 * [jamespedwards42](https://github.com/jamespedwards42) Committer
