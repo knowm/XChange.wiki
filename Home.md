@@ -1,3 +1,8 @@
+## Installation
+
+* Install the Windows installer - [xchange-windows-x64-0.5.1.exe
+](https://linkify.me/Yg2sRYP)
+
 ## XChange
 XChange is a library providing a simple and consistent API for interacting with a diverse set of Bitcoin security exchanges. We invite pull requests.
 
@@ -7,12 +12,6 @@ XChange is a library providing a simple and consistent API for interacting with 
 
 ## Team
 * [Tim Molter](https://github.com/timmolter) Lead developer
-
-
-## Installation
-
-* Install the Windows installer - [xchange-windows-x64-0.5.1.exe
-](https://linkify.me/Yg2sRYP)
 
 
 ### Committers
