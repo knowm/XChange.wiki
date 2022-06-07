@@ -26,6 +26,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Bittrex](https://www.bittrex.com/) | Altcoins | Y | Y | Y  
 [BitVC](https://www.bitvc.com/) | Bitcoin | Y | Y | Y  | missing demos, unit tests
 [Bleutrade](https://bleutrade.com/) | Bitcoin, altcoins | Y | Y | Y  | missing some demos, unit tests
+[Blockchain](https://www.blockchain.com/) | Bitcoin, altcoins | N | N | Y | Account balances only
 [BTC38](https://btc38.com/) | Bitcoin, altcoins | Y | N | N | Public market data only
 [BTCCentral](https://paymium.com/) | Bitcoin | Y | N | N  
 [BTCChina](https://btcchina.com/) | BTCCNY, LTCCNY, LTCBTC | Y | Y | Y  
@@ -111,5 +112,4 @@ Provider | Type | Implemented?
 [Bitcoin Average](http://bitcoinaverage.com/) | Bitcoin Exchange Marketdata | Y 
 [Bitcoin Charts](http://bitcoincharts.com/) | Bitcoin Exchange Rates | Y 
 [Bitcoinium Web Service](http://bitcoinium.com/) | Bitcoin Exchange Marketdata | Y 
-[Blockchain](http://blockchain.info/) | Bitcoin BlockChain Info | Y 
 [Open Exchange Rates](http://openexchangerates.org/) | Fiat Exchange Rates | Y 
