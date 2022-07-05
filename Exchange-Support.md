@@ -26,7 +26,7 @@ Exchange | Type | Market Data | Trading  | Account | Notes
 [Bittrex](https://www.bittrex.com/) | Altcoins | Y | Y | Y  
 [BitVC](https://www.bitvc.com/) | Bitcoin | Y | Y | Y  | missing demos, unit tests
 [Bleutrade](https://bleutrade.com/) | Bitcoin, altcoins | Y | Y | Y  | missing some demos, unit tests
-[Blockchain](https://www.blockchain.com/) | Bitcoin, altcoins | N | N | Y 
+[Blockchain](https://www.blockchain.com/) | Bitcoin, altcoins | Y | Y | Y | some methods for market data are missing, they will be completed in the next version.
 [BTC38](https://btc38.com/) | Bitcoin, altcoins | Y | N | N | Public market data only
 [BTCCentral](https://paymium.com/) | Bitcoin | Y | N | N  
 [BTCChina](https://btcchina.com/) | BTCCNY, LTCCNY, LTCBTC | Y | Y | Y  
