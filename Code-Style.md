@@ -1,8 +1,8 @@
 #### Maven
 
-We use the [fmt-maven-plugin](https://github.com/coveo/fmt-maven-plugin), which can be invoked at the command line via: 
+We use the [fmt-maven-plugin](https://github.com/spotify/fmt-maven-plugin), which can be invoked at the command line via: 
 
-    mvn com.coveo:fmt-maven-plugin:format
+    mvn com.spotify.fmt:fmt-maven-plugin:format
     
 Formats your code using [google-java-format](https://github.com/google/google-java-format) which follows [Google's code styleguide](https://google.github.io/styleguide/javaguide.html).
 
